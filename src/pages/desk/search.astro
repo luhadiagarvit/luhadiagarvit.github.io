@@ -1,0 +1,11 @@
+---
+import SearchBox from "@/components/desk/SearchBox.astro";
+import PageLayout from "@/layouts/Base.astro";
+
+const meta = { title: "Desk search", description: "Search the texts tracked by Desk." };
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-4 text-2xl">Search</h1>
+	<SearchBox />
+</PageLayout>

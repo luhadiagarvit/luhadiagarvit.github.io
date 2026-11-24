@@ -1017,3 +1017,11 @@
 .desk-daterec { margin: 0 0 0.75rem; }
 .desk-daterec__dates { margin: 0 0 0.25rem; }
 .desk-digest section { margin-bottom: 2rem; }
+.desk-search__label { display: block; margin-bottom: 0.25rem; }
+.desk-search__input { width: 100%; padding: 0.4rem 0.6rem; border: 1px solid var(--color-rule); background: var(--color-bg); color: inherit; font: inherit; }
+.desk-search__input:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
+.desk-search__status { margin: 0.75rem 0; color: var(--color-muted); min-height: 1.5em; }
+.desk-search__results { padding: 0; list-style: none; }
+.desk-search__item { padding: 0.5rem 0; border-bottom: 1px dashed var(--color-rule); }
+.desk-search__snippet { margin: 0.25rem 0 0; color: var(--color-muted); }
+.desk-search__snippet mark { background: var(--color-card); color: inherit; }

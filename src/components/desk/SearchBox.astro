@@ -1,0 +1,116 @@
+---
+const mode = process.env.DESK_FROZEN === "1" ? "pagefind" : "worker";
+---
+
+<div class="desk-search" data-mode={mode}>
+	<form class="desk-search__form" role="search" onsubmit="return false">
+		<label for="desk-q" class="desk-search__label">Search the texts</label>
+		<input id="desk-q" class="desk-search__input" type="search" name="q" autocomplete="off" />
+	</form>
+	<p class="desk-search__status" aria-live="polite"></p>
+	<ol class="desk-search__results"></ol>
+	<noscript><p>Search needs JavaScript.</p></noscript>
+</div>
+
+<script>
+	const root = document.querySelector<HTMLElement>(".desk-search");
+	if (root) {
+		const input = root.querySelector<HTMLInputElement>("input")!;
+		const status = root.querySelector<HTMLElement>(".desk-search__status")!;
+		const list = root.querySelector<HTMLElement>(".desk-search__results")!;
+		const mode = root.dataset.mode;
+		const ENDPOINT = import.meta.env.DEV
+			? "https://luhadiagarvit.me/api/desk/search"
+			: "/api/desk/search";
+		const UNAVAILABLE = "Search is unavailable right now.";
+		let timer: ReturnType<typeof setTimeout> | undefined;
+		let ctrl: AbortController | undefined;
+		let seq = 0;
+
+		const clear = (msg = "") => {
+			list.replaceChildren();
+			status.textContent = msg;
+		};
+		const count = (n: number) => (n === 0 ? "No results." : n === 1 ? "1 result." : `${n} results.`);
+
+		// Pagefind excerpts carry <mark> tags. Parse inertly and rebuild only text and <mark>
+		// nodes, so no markup from the index reaches the live DOM.
+		const excerptNodes = (html: string): Node[] => {
+			const doc = new DOMParser().parseFromString(html, "text/html");
+			const out: Node[] = [];
+			const walk = (n: Node, into: Node[]) => {
+				n.childNodes.forEach((c) => {
+					if (c.nodeType === Node.TEXT_NODE) into.push(document.createTextNode(c.textContent ?? ""));
+					else if (c.nodeName === "MARK") {
+						const m = document.createElement("mark");
+						m.textContent = c.textContent ?? "";
+						into.push(m);
+					} else walk(c, into);
+				});
+			};
+			walk(doc.body, out);
+			return out;
+		};
+
+		const li = (href: string, head: string, snippet: Node[] | string) => {
+			const item = document.createElement("li");
+			item.className = "desk-search__item";
+			const a = document.createElement("a");
+			a.className = "cactus-link";
+			a.href = href;
+			a.textContent = head;
+			const p = document.createElement("p");
+			p.className = "desk-search__snippet";
+			if (typeof snippet === "string") p.textContent = snippet;
+			else p.append(...snippet);
+			item.append(a, p);
+			return item;
+		};
+
+		type WorkerResult = { locator: string; document_label: string; url: string; snippet: string };
+		type PagefindResult = { data: () => Promise<{ url: string; excerpt: string; meta?: { title?: string } }> };
+		type Pagefind = { search: (q: string) => Promise<{ results: PagefindResult[] }> };
+		let pf: Pagefind | undefined;
+
+		const run = async (q: string, mySeq: number) => {
+			ctrl?.abort();
+			ctrl = new AbortController();
+			try {
+				const items: HTMLElement[] = [];
+				if (mode === "pagefind") {
+					if (!pf) {
+						const path = ["", "pagefind", "pagefind.js"].join("/");
+						pf = (await import(/* @vite-ignore */ path)) as Pagefind;
+					}
+					const res = await pf.search(q);
+					const top = await Promise.all(res.results.slice(0, 10).map((r) => r.data()));
+					for (const d of top) items.push(li(d.url, d.meta?.title ?? d.url, excerptNodes(d.excerpt)));
+				} else {
+					const r = await fetch(`${ENDPOINT}?q=${encodeURIComponent(q)}`, { signal: ctrl.signal });
+					if (!r.ok) throw new Error(String(r.status));
+					const body = (await r.json()) as { results: WorkerResult[] };
+					for (const x of body.results) {
+						items.push(li(x.url, `${x.locator} — ${x.document_label}`, x.snippet));
+					}
+				}
+				if (mySeq !== seq) return;
+				list.replaceChildren(...items);
+				status.textContent = count(items.length);
+			} catch (e) {
+				if ((e as Error).name === "AbortError" || mySeq !== seq) return;
+				clear(UNAVAILABLE);
+			}
+		};
+
+		input.addEventListener("input", () => {
+			clearTimeout(timer);
+			const q = input.value.trim();
+			seq++;
+			ctrl?.abort();
+			if (q.length < 2) return clear();
+			if (q.length > 200) return clear("That query is too long. Use 200 characters or fewer.");
+			const mySeq = seq;
+			timer = setTimeout(() => run(q, mySeq), 250);
+		});
+	}
+</script>

@@ -1,0 +1,75 @@
+---
+import PageLayout from "@/layouts/Base.astro";
+import { getCorrections, getManifest } from "@/utils/desk/data";
+
+const gaps = getManifest().coverage_gaps;
+const corrections = getCorrections();
+const meta = { title: "Desk method", description: "How Desk compares texts and checks its summaries." };
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-4 text-2xl">Method</h1>
+
+	<h2 class="title mb-2 text-lg">What Desk does</h2>
+	<p class="mb-6">
+		Desk compares the published texts of EU AI legislation clause by clause and records what changed between
+		them. The comparison is computed from the texts themselves. Short summaries of the changes are drafted by a
+		model and then checked.
+	</p>
+
+	<h2 class="title mb-2 text-lg">How each sentence is checked</h2>
+	<p class="mb-2">A drafted sentence is kept only if it passes all five checks.</p>
+	<ol class="mb-6 ml-6 list-decimal">
+		<li>Every sentence must cite a stored passage.</li>
+		<li>The cited passage must exist.</li>
+		<li>Quoted words must match the source exactly.</li>
+		<li>Every date and number must appear in the cited source.</li>
+		<li>No opinion words.</li>
+	</ol>
+
+	<h2 class="title mb-2 text-lg">The model label</h2>
+	<p class="mb-6">
+		The label means a model drafted the sentences and each one was checked as above. The number of sentences
+		withheld because they failed a check is shown. The withheld sentences are not.
+	</p>
+
+	<h2 class="title mb-2 text-lg">Amendment markers</h2>
+	<p class="mb-6">
+		"Amended by" links come from the markers in the EU's consolidated text and from the amending act's
+		instructions. Some edits carry no marker, so a clause can change without such a link.
+	</p>
+
+	<h2 class="title mb-2 text-lg">Coverage gaps</h2>
+	{
+		gaps.length === 0 ? (
+			<p class="mb-6">Nothing was missed in the latest run.</p>
+		) : (
+			<ul class="mb-6 ml-6 list-disc">
+				{gaps.map((g) => (
+					<li>
+						{g.source}: {g.reason}
+					</li>
+				))}
+			</ul>
+		)
+	}
+
+	<h2 class="title mb-2 text-lg">Corrections</h2>
+	{
+		corrections.length === 0 ? (
+			<p class="mb-6">No corrections yet.</p>
+		) : (
+			<ul class="mb-6 ml-6 list-disc">
+				{corrections.map((c) => (
+					<li>
+						{c.date}: {c.what} (fixed in {c.fixed_in})
+					</li>
+				))}
+			</ul>
+		)
+	}
+
+	<h2 class="title mb-2 text-lg">Sources</h2>
+	<!-- owner: confirm wording against the EUR-Lex legal notice -->
+	<p>Source texts: © European Union, via EUR-Lex and the EU Publications Office (Cellar), reused under Commission Decision 2011/833/EU.</p>
+</PageLayout>
