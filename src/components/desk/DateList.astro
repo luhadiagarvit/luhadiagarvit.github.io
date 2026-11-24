@@ -7,10 +7,11 @@ import Redline from "./Redline.astro";
 
 interface Props {
 	records: DateRecord[];
-	level?: 2 | 3;
+	level?: 2 | 3 | 4;
 }
 const { records, level = 2 } = Astro.props;
-const H = `h${level + 1}` as "h3" | "h4";
+const G = `h${level}` as "h2" | "h3" | "h4";
+const H = `h${level + 1}` as "h3" | "h4" | "h5";
 const groups = groupDates(records);
 const list = (d: string[]) => (d.length ? d.map(formatDate).join(", ") : "none");
 const ref = (c: ClauseRef | null, line: string) => {
@@ -22,11 +23,7 @@ const ref = (c: ClauseRef | null, line: string) => {
 {
 	STATUS_ORDER.filter((s) => groups[s].length > 0).map((s) => (
 		<section class="desk-dategroup">
-			{level === 2 ? (
-				<h2 class="title mb-3 text-xl">{STATUS_LABEL[s]} ({groups[s].length})</h2>
-			) : (
-				<h3 class="title mb-3 text-lg">{STATUS_LABEL[s]} ({groups[s].length})</h3>
-			)}
+			<G class="title mb-3 text-lg">{STATUS_LABEL[s]} ({groups[s].length})</G>
 			{groups[s].map((b) => (
 				<article class="desk-dateblock">
 					<H class="desk-dateblock__head">{b.heading}</H>
