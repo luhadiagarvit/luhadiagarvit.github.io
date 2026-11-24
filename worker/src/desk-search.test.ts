@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { deskCorsHeaders, newestUnitPerHash, rrfMerge, sanitizeFtsQuery } from "./desk-search";
+import { dedupeByHash, deskCorsHeaders, newestUnitPerHash, resolveNewestIds, rrfMerge, sanitizeFtsQuery } from "./desk-search";
 
 describe("sanitizeFtsQuery", () => {
 	it("strips operators and quotes tokens", () => {
@@ -46,5 +46,28 @@ describe("deskCorsHeaders", () => {
 	it("omits the header for other or missing origins", () => {
 		expect("Access-Control-Allow-Origin" in deskCorsHeaders("https://evil.example")).toBe(false);
 		expect("Access-Control-Allow-Origin" in deskCorsHeaders(null)).toBe(false);
+	});
+});
+
+describe("duplicate text across versions", () => {
+	it("old-version keyword hit + new-version semantic hit collapse to the newest unit", () => {
+		const idToHash = new Map([["old", "h1"], ["other", "h2"]]);
+		const newest = new Map([["h1", "new"], ["h2", "other"]]);
+		const keyword = resolveNewestIds(["old", "other"], idToHash, newest);
+		expect(keyword).toEqual(["new", "other"]);
+		const merged = rrfMerge([keyword, ["new"]]);
+		expect(merged).toEqual(["new", "other"]);
+	});
+	it("resolveNewestIds drops identical text under several documents", () => {
+		const idToHash = new Map([["a", "h"], ["b", "h"]]);
+		expect(resolveNewestIds(["a", "b"], idToHash, new Map([["h", "a"]]))).toEqual(["a"]);
+	});
+	it("dedupeByHash keeps the first row per hash", () => {
+		const rows = [
+			{ unit_id: "new", text_hash: "h1" },
+			{ unit_id: "old", text_hash: "h1" },
+			{ unit_id: "x", text_hash: "h2" },
+		];
+		expect(dedupeByHash(rows).map((r) => r.unit_id)).toEqual(["new", "x"]);
 	});
 });
