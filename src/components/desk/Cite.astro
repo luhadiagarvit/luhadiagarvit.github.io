@@ -1,0 +1,15 @@
+---
+import { getCorpus } from "@/utils/desk/data";
+import type { Unit } from "@/utils/desk/types";
+
+interface Props {
+	unit: Unit;
+}
+const { unit } = Astro.props;
+const doc = getCorpus().documents.find((d) => d.id === unit.document_id);
+---
+
+<cite class="desk-cite">
+	{unit.locator}
+	{doc && <>, <a class="cactus-link" href={doc.human_url} rel="noreferrer">{doc.label}</a></>}
+</cite>

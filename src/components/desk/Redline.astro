@@ -1,0 +1,16 @@
+---
+import type { DiffOp } from "@/utils/desk/types";
+
+interface Props {
+	ops: DiffOp[];
+}
+const { ops } = Astro.props;
+---
+
+<p class="desk-redline">
+	{
+		ops.map(([kind, text]) =>
+			kind === "del" ? <del>{text}</del> : kind === "ins" ? <ins>{text}</ins> : <span>{text}</span>,
+		)
+	}
+</p>

@@ -989,3 +989,26 @@
 		display: none !important;
 	}
 }
+
+/* desk — line reader and provision pages */
+.desk-redline { margin: 0 0 0.75rem; line-height: 1.6; }
+.desk-redline del { text-decoration: line-through; color: var(--color-muted); }
+.desk-redline ins { text-decoration: underline; text-decoration-thickness: 2px; background: var(--color-card); }
+.desk-unit { margin: 0 0 1rem; }
+.desk-unit__text { margin: 0 0 0.25rem; line-height: 1.6; }
+.desk-cite { color: var(--color-muted); font-style: normal; font-size: 0.8em; }
+.desk-reuse { margin-top: 0.25rem; font-size: 0.8em; }
+.desk-reuse summary { cursor: pointer; color: var(--color-muted); }
+.desk-switcher { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0 0 1.5rem; padding: 0.5rem 0.75rem; border: 1px solid var(--color-rule); }
+.desk-switcher[hidden], .desk-panel[hidden] { display: none; }
+.desk-switcher legend { padding: 0 0.25rem; color: var(--color-muted); }
+.desk-switcher label { display: inline-flex; gap: 0.4rem; align-items: center; cursor: pointer; }
+.desk-switcher input:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
+.desk-panel { margin-bottom: 2rem; }
+.desk-pair--added, .desk-pair--deleted { border-left: 2px solid var(--color-rule); padding-left: 0.5rem; }
+.desk-note { margin: 0.25rem 0 0; color: var(--color-muted); }
+.desk-provisions { padding: 0; list-style: none; }
+.desk-provisions li { padding: 0.25rem 0; border-bottom: 1px dashed var(--color-rule); }
+.desk-provisions__key { color: var(--color-muted); }
+.desk-badge { margin-left: 0.5rem; padding: 0 0.4rem; border: 1px solid var(--color-rule); font-size: 0.75em; }
+@media print { .desk-switcher { display: none; } .desk-panel[hidden] { display: block; } }

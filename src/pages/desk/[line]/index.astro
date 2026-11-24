@@ -1,0 +1,70 @@
+---
+import PageLayout from "@/layouts/Base.astro";
+import { getCorpus, getProvisions } from "@/utils/desk/data";
+import type { Provision } from "@/utils/desk/types";
+
+export function getStaticPaths() {
+	return getCorpus().lines.map((line) => ({ params: { line: line.id }, props: { line } }));
+}
+
+const { line } = Astro.props;
+const corpus = getCorpus();
+const docs = line.documents
+	.map((id) => corpus.documents.find((d) => d.id === id))
+	.filter((d) => !!d);
+const provisions = getProvisions(line.id);
+
+function badge(p: Provision): string | null {
+	const last = p.comparisons[p.comparisons.length - 1];
+	if (!last) return null;
+	const changed = last.pairs.filter((x) => x.status !== "unchanged");
+	if (changed.length === 0) return null;
+	if (last.pairs.every((x) => x.status === "added")) return "added";
+	if (last.pairs.every((x) => x.status === "deleted")) return "removed";
+	return "changed";
+}
+
+const meta = { title: line.title, description: `${line.title}, paragraph by paragraph.` };
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-4 text-2xl">{line.title}</h1>
+	<section class="desk-docs" aria-labelledby="desk-docs-h">
+		<h2 id="desk-docs-h" class="mb-2 text-lg">Documents</h2>
+		<ol>
+			{
+				docs.map((d) => (
+					<li>
+						<span>{d.label}</span> <time datetime={d.date}>{d.date}</time>
+						{!d.parsed && (
+							<p class="desk-note">
+								Not parsed. Read the original.{" "}
+								<a class="cactus-link" href={d.human_url} rel="noreferrer">
+									{d.label}
+								</a>
+							</p>
+						)}
+					</li>
+				))
+			}
+		</ol>
+	</section>
+	<section aria-labelledby="desk-prov-h" class="mt-8">
+		<h2 id="desk-prov-h" class="mb-2 text-lg">Provisions</h2>
+		<ol class="desk-provisions">
+			{
+				provisions.map((p) => {
+					const b = badge(p);
+					return (
+						<li>
+							<a class="cactus-link" href={`/desk/${line.id}/${p.key}/`}>
+								<span class="desk-provisions__key">{p.key}</span> {p.title}
+							</a>
+							{b && <span class={`desk-badge desk-badge--${b}`}>{b}</span>}
+						</li>
+					);
+				})
+			}
+		</ol>
+	</section>
+</PageLayout>

@@ -1,0 +1,111 @@
+---
+import Cite from "@/components/desk/Cite.astro";
+import Redline from "@/components/desk/Redline.astro";
+import UnitText from "@/components/desk/UnitText.astro";
+import VersionSwitcher from "@/components/desk/VersionSwitcher.astro";
+import PageLayout from "@/layouts/Base.astro";
+import { getCorpus, getLinks, getProvisions, getUnit, unitHref } from "@/utils/desk/data";
+import type { Unit } from "@/utils/desk/types";
+
+export function getStaticPaths() {
+	return getCorpus().lines.flatMap((line) =>
+		getProvisions(line.id).map((provision) => ({
+			params: { line: line.id, provision: provision.key },
+			props: { line, provision },
+		})),
+	);
+}
+
+const { line, provision } = Astro.props;
+const corpus = getCorpus();
+const label = (id: string) => corpus.documents.find((d) => d.id === id)?.label ?? id;
+const units = (ids: string[]) => ids.map((id) => getUnit(id)).filter((u): u is Unit => !!u);
+
+const versionIds = line.documents.filter((id) => (provision.versions[id] ?? []).length > 0);
+const lastComparison = provision.comparisons[provision.comparisons.length - 1];
+const hasChanges = !!lastComparison?.pairs.some((p) => p.status !== "unchanged");
+const newest = versionIds[versionIds.length - 1];
+const selected = hasChanges ? "changes" : (newest ?? "");
+const options = [
+	...(provision.comparisons.length > 0 ? [{ value: "changes", label: "Changes" }] : []),
+	...versionIds.map((id) => ({ value: id, label: label(id) })),
+];
+
+const amended = getLinks().filter(
+	(l) => l.target_line === line.id && l.target.split("/")[0] === provision.key,
+);
+const adopted = units(amended.flatMap((l) => l.adopted));
+const proposed = units(amended.flatMap((l) => l.proposed));
+
+const meta = { title: `${provision.key} ${provision.title}`, description: provision.title };
+---
+
+<PageLayout meta={meta}>
+	<p class="text-muted mb-2 text-sm">
+		<a class="cactus-link" href={`/desk/${line.id}/`}>{line.title}</a>
+	</p>
+	<main data-pagefind-body>
+		<h1 class="title mb-4 text-2xl">{provision.key} {provision.title}</h1>
+		{options.length > 1 && <VersionSwitcher options={options} selected={selected} />}
+
+		{
+			provision.comparisons.length > 0 && (
+				<section class="desk-panel" data-desk-panel="changes" hidden={selected !== "changes"} aria-labelledby="desk-h-changes">
+					<h2 id="desk-h-changes" class="mb-2 text-lg">Changes</h2>
+					{provision.comparisons.map((c) => (
+						<div class="desk-comparison">
+							<h3 class="text-muted mb-2">
+								{label(c.from_doc)} to {label(c.to_doc)}
+							</h3>
+							{c.pairs.map((p) => (
+								<div class={`desk-pair desk-pair--${p.status}`}>
+									<Redline ops={p.ops} />
+								</div>
+							))}
+						</div>
+					))}
+				</section>
+			)
+		}
+
+		{
+			versionIds.map((id) => (
+				<section class="desk-panel" data-desk-panel={id} hidden={selected !== id} aria-labelledby={`desk-h-${id}`}>
+					<h2 id={`desk-h-${id}`} class="mb-2 text-lg">{label(id)}</h2>
+					{units(provision.versions[id] ?? []).map((u) => (
+						<UnitText unit={u} line={line.id} />
+					))}
+				</section>
+			))
+		}
+
+		{
+			(adopted.length > 0 || proposed.length > 0) && (
+				<section class="desk-amended mt-8" aria-labelledby="desk-h-amended">
+					<h2 id="desk-h-amended" class="mb-2 text-lg">Amended by</h2>
+					{adopted.length > 0 && (
+						<div>
+							{adopted.map((u) => (
+								<div class="desk-unit">
+									<p class="desk-unit__text"><a class="cactus-link" href={unitHref(u, line.id)}>{u.text}</a></p>
+									<Cite unit={u} />
+								</div>
+							))}
+						</div>
+					)}
+					{proposed.length > 0 && (
+						<div>
+							<h3 class="text-muted mt-4 mb-2">As proposed</h3>
+							{proposed.map((u) => (
+								<div class="desk-unit">
+									<p class="desk-unit__text"><a class="cactus-link" href={unitHref(u, line.id)}>{u.text}</a></p>
+									<Cite unit={u} />
+								</div>
+							))}
+						</div>
+					)}
+				</section>
+			)
+		}
+	</main>
+</PageLayout>

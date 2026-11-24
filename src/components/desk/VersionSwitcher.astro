@@ -1,0 +1,49 @@
+---
+interface Props {
+	options: { value: string; label: string }[];
+	selected: string;
+}
+const { options, selected } = Astro.props;
+---
+
+<fieldset class="desk-switcher" hidden data-desk-switcher>
+	<legend>Show</legend>
+	{
+		options.map((o) => (
+			<label>
+				<input type="radio" name="desk-version" value={o.value} checked={o.value === selected} />
+				{o.label}
+			</label>
+		))
+	}
+</fieldset>
+
+<script>
+	function init() {
+		const group = document.querySelector<HTMLFieldSetElement>("[data-desk-switcher]");
+		if (!group) return;
+		const panels = Array.from(document.querySelectorAll<HTMLElement>("[data-desk-panel]"));
+		const apply = (value: string) => {
+			for (const p of panels) p.hidden = p.dataset.deskPanel !== value;
+		};
+		group.hidden = false;
+		const checked = group.querySelector<HTMLInputElement>("input:checked");
+		apply(checked?.value ?? "");
+		group.addEventListener("change", (e) => apply((e.target as HTMLInputElement).value));
+		// A unit anchor lives in a version panel; reveal it if the hash targets a hidden one.
+		const reveal = () => {
+			const el = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+			const panel = el?.closest<HTMLElement>("[data-desk-panel]");
+			if (panel?.hidden) {
+				const v = panel.dataset.deskPanel ?? "";
+				const input = group.querySelector<HTMLInputElement>(`input[value="${v}"]`);
+				if (input) input.checked = true;
+				apply(v);
+				el?.scrollIntoView();
+			}
+		};
+		reveal();
+		window.addEventListener("hashchange", reveal);
+	}
+	init();
+</script>
