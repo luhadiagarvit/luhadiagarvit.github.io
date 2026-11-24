@@ -1,12 +1,12 @@
 ---
-import { getCorpus } from "@/utils/desk/data";
+import { documentById } from "@/utils/desk/data";
 import type { Unit } from "@/utils/desk/types";
 
 interface Props {
 	unit: Unit;
 }
 const { unit } = Astro.props;
-const doc = getCorpus().documents.find((d) => d.id === unit.document_id);
+const doc = documentById(unit.document_id);
 ---
 
 <cite class="desk-cite">

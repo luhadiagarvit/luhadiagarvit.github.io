@@ -5,6 +5,7 @@ import type {
 	Corpus,
 	Correction,
 	DateRecord,
+	DeskDocument,
 	Digest,
 	Edge,
 	Manifest,
@@ -108,3 +109,26 @@ export const unitHref = (u: Unit, lineId: string): string => {
 	const prov = hit?.provision ?? u.provision;
 	return `/desk/${line}/${prov}/#u-${u.id}`;
 };
+
+let edgeIndex: Map<string, Edge[]> | null = null;
+
+export function edgesOfUnit(id: string): Edge[] {
+	if (!edgeIndex) {
+		edgeIndex = new Map();
+		for (const e of getEdges()) {
+			for (const uid of new Set([e.from_unit, e.to_unit])) {
+				const list = edgeIndex.get(uid);
+				if (list) list.push(e);
+				else edgeIndex.set(uid, [e]);
+			}
+		}
+	}
+	return edgeIndex.get(id) ?? [];
+}
+
+let docIndex: Map<string, DeskDocument> | null = null;
+
+export function documentById(id: string): DeskDocument | undefined {
+	if (!docIndex) docIndex = new Map(getCorpus().documents.map((d) => [d.id, d]));
+	return docIndex.get(id);
+}

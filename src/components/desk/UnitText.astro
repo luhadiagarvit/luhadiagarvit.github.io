@@ -1,5 +1,5 @@
 ---
-import { getCorpus, getEdges, getUnit, unitHref } from "@/utils/desk/data";
+import { documentById, edgesOfUnit, getUnit, unitHref } from "@/utils/desk/data";
 import type { Unit } from "@/utils/desk/types";
 import Cite from "./Cite.astro";
 
@@ -8,9 +8,7 @@ interface Props {
 	line: string;
 }
 const { unit, line } = Astro.props;
-const docs = new Map(getCorpus().documents.map((d) => [d.id, d.label]));
-const reuse = getEdges()
-	.filter((e) => e.from_unit === unit.id || e.to_unit === unit.id)
+const reuse = edgesOfUnit(unit.id)
 	.map((e) => getUnit(e.from_unit === unit.id ? e.to_unit : e.from_unit))
 	.filter((u): u is Unit => !!u)
 	.slice(0, 5);
@@ -27,7 +25,7 @@ const reuse = getEdges()
 					{reuse.map((o) => (
 						<li>
 							<a class="cactus-link" href={unitHref(o, line)}>
-								{o.locator}, {docs.get(o.document_id) ?? o.document_id}
+								{o.locator}, {documentById(o.document_id)?.label ?? o.document_id}
 							</a>
 						</li>
 					))}

@@ -44,13 +44,13 @@ const meta = { title: `${provision.key} ${provision.title}`, description: provis
 	<p class="text-muted mb-2 text-sm">
 		<a class="cactus-link" href={`/desk/${line.id}/`}>{line.title}</a>
 	</p>
-	<main data-pagefind-body>
+	<article data-pagefind-body>
 		<h1 class="title mb-4 text-2xl">{provision.key} {provision.title}</h1>
 		{options.length > 1 && <VersionSwitcher options={options} selected={selected} />}
 
 		{
 			provision.comparisons.length > 0 && (
-				<section class="desk-panel" data-desk-panel="changes" hidden={selected !== "changes"} aria-labelledby="desk-h-changes">
+				<section class="desk-panel" data-desk-panel="changes" aria-labelledby="desk-h-changes">
 					<h2 id="desk-h-changes" class="mb-2 text-lg">Changes</h2>
 					{provision.comparisons.map((c) => (
 						<div class="desk-comparison">
@@ -70,7 +70,7 @@ const meta = { title: `${provision.key} ${provision.title}`, description: provis
 
 		{
 			versionIds.map((id) => (
-				<section class="desk-panel" data-desk-panel={id} hidden={selected !== id} aria-labelledby={`desk-h-${id}`}>
+				<section class="desk-panel" data-desk-panel={id} aria-labelledby={`desk-h-${id}`}>
 					<h2 id={`desk-h-${id}`} class="mb-2 text-lg">{label(id)}</h2>
 					{units(provision.versions[id] ?? []).map((u) => (
 						<UnitText unit={u} line={line.id} />
@@ -107,5 +107,5 @@ const meta = { title: `${provision.key} ${provision.title}`, description: provis
 				</section>
 			)
 		}
-	</main>
+	</article>
 </PageLayout>
