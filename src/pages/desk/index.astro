@@ -1,0 +1,20 @@
+---
+import PageLayout from "@/layouts/Base.astro";
+import { getCorpus, getDigests, getProvisions, getUnits } from "@/utils/desk/data";
+
+const corpus = getCorpus();
+const totalUnits = corpus.documents.reduce((n, d) => n + getUnits(d.id).length, 0);
+const perLine = corpus.lines.map((l) => ({ id: l.id, count: getProvisions(l.id).length }));
+const digests = getDigests();
+const meta = { title: "desk", description: "desk (temporary index)" };
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-4 text-2xl">desk</h1>
+	<ul>
+		<li>documents: <span id="n-docs">{corpus.documents.length}</span></li>
+		<li>units: <span id="n-units">{totalUnits}</span></li>
+		{perLine.map((l) => <li>provisions in {l.id}: {l.count}</li>)}
+		<li>digests: <span id="n-digests">{digests.length}</span></li>
+	</ul>
+</PageLayout>

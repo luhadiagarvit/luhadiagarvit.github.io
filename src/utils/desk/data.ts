@@ -1,0 +1,83 @@
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import type {
+	AmendmentLink,
+	Corpus,
+	Correction,
+	DateRecord,
+	Digest,
+	Edge,
+	Manifest,
+	Provision,
+	Unit,
+	UnitsFile,
+} from "./types";
+
+const ROOT = resolve("./src/data/desk");
+
+const cache = new Map<string, unknown>();
+
+function load<T>(rel: string): T {
+	if (cache.has(rel)) return cache.get(rel) as T;
+	const data = JSON.parse(readFileSync(resolve(ROOT, rel), "utf8")) as { schema?: number };
+	if (data.schema !== 1) throw new Error(`desk data schema mismatch: ${rel}`);
+	cache.set(rel, data);
+	return data as T;
+}
+
+function jsonIn(dir: string): string[] {
+	const p = resolve(ROOT, dir);
+	if (!existsSync(p)) return [];
+	return readdirSync(p)
+		.filter((f) => f.endsWith(".json"))
+		.sort()
+		.map((f) => `${dir}/${f}`);
+}
+
+let unitIndex: Map<string, Unit> | null = null;
+
+export const getCorpus = (): Corpus => load<Corpus>("corpus.json");
+
+export const getUnits = (docId: string): Unit[] => {
+	const rel = `units/${docId}.json`;
+	if (!existsSync(resolve(ROOT, rel))) return [];
+	return load<UnitsFile>(rel).units;
+};
+
+export function getUnit(id: string): Unit | undefined {
+	if (!unitIndex) {
+		unitIndex = new Map();
+		for (const rel of jsonIn("units")) {
+			for (const u of load<UnitsFile>(rel).units) unitIndex.set(u.id, u);
+		}
+	}
+	return unitIndex.get(id);
+}
+
+export const getProvisions = (lineId: string): Provision[] => {
+	const rel = `provisions/${lineId}.json`;
+	if (!existsSync(resolve(ROOT, rel))) return [];
+	return load<{ provisions: Provision[] }>(rel).provisions;
+};
+
+export const getLinks = (): AmendmentLink[] => load<{ links: AmendmentLink[] }>("links.json").links;
+
+export const getEdges = (): Edge[] => load<{ edges: Edge[] }>("edges.json").edges;
+
+export const getDates = (): DateRecord[] =>
+	load<{ records: DateRecord[] }>("dates.json").records;
+
+export const getDigests = (): Digest[] =>
+	jsonIn("digests")
+		.map((rel) => load<Digest>(rel))
+		.sort((a, b) => (a.id < b.id ? 1 : a.id > b.id ? -1 : 0));
+
+export const getManifest = (): Manifest => load<Manifest>("manifest.json");
+
+export const getCorrections = (): Correction[] => {
+	if (!existsSync(resolve(ROOT, "corrections.json"))) return [];
+	return load<{ entries: Correction[] }>("corrections.json").entries;
+};
+
+export const unitHref = (u: Unit, lineId: string): string =>
+	`/desk/${lineId}/${u.provision}/#u-${u.id}`;
