@@ -1,6 +1,7 @@
 import { EmailMessage } from "cloudflare:email";
 import { createMimeMessage } from "mimetext";
 import { PGP_PUBLIC_KEY } from "./pgp";
+import { handleDeskSearch } from "./desk-search";
 
 interface Env {
 	TURNSTILE_SECRET_KEY: string;
@@ -9,6 +10,9 @@ interface Env {
 	MAIL: SendEmail;
 	PORTFOLIO_KV: KVNamespace;
 	TRAILS_TOKEN: string;
+	DESK_DB: D1Database;
+	DESK_VEC: VectorizeIndex;
+	AI: Ai;
 }
 
 interface SendEmail {
@@ -23,10 +27,11 @@ type HabitName = (typeof HABIT_NAMES)[number];
 
 export default {
 	async fetch(request: Request, env: Env): Promise<Response> {
+		const url = new URL(request.url);
+		if (url.pathname === "/api/desk/search") return handleDeskSearch(request, env);
 		if (request.method === "OPTIONS") {
 			return new Response(null, { headers: corsHeaders() });
 		}
-		const url = new URL(request.url);
 		if (url.pathname === "/api/contact") return handleContact(request, env);
 		if (url.pathname === "/api/trails") return handleTrails(request, env);
 		if (url.pathname === "/api/streak") return handleStreak(request, env);

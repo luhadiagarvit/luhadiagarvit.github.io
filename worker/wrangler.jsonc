@@ -28,6 +28,10 @@
 		{
 			"pattern": "luhadiagarvit.me/api/event",
 			"zone_name": "luhadiagarvit.me"
+		},
+		{
+			"pattern": "luhadiagarvit.me/api/desk/search",
+			"zone_name": "luhadiagarvit.me"
 		}
 	],
 	"send_email": [
@@ -42,6 +46,22 @@
 			"id": "3fc08d2d5d3340a485d5b255cd15ce5d"
 		}
 	],
+	"d1_databases": [
+		{
+			"binding": "DESK_DB",
+			"database_name": "desk",
+			"database_id": "9748fb38-98eb-4398-8fce-4db0b9756233"
+		}
+	],
+	"vectorize": [
+		{
+			"binding": "DESK_VEC",
+			"index_name": "desk-units"
+		}
+	],
+	"ai": {
+		"binding": "AI"
+	},
 	"vars": {
 		"FROM_EMAIL": "form@luhadiagarvit.me",
 		"TO_EMAIL": "crf7fpzw5p@privaterelay.appleid.com"
