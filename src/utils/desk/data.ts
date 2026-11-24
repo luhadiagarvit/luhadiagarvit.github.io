@@ -79,5 +79,32 @@ export const getCorrections = (): Correction[] => {
 	return load<{ entries: Correction[] }>("corrections.json").entries;
 };
 
-export const unitHref = (u: Unit, lineId: string): string =>
-	`/desk/${lineId}/${u.provision}/#u-${u.id}`;
+let provIndex: Map<string, { line: string; provision: string }> | null = null;
+
+/** Which provision page (line + key) renders a unit, per provisions/*.json `versions`. */
+export function provisionOfUnit(id: string): { line: string; provision: string } | undefined {
+	if (!provIndex) {
+		provIndex = new Map();
+		for (const rel of jsonIn("provisions")) {
+			const f = load<{ line: string; provisions: Provision[] }>(rel);
+			for (const p of f.provisions) {
+				for (const ids of Object.values(p.versions)) {
+					for (const uid of ids) {
+						if (!provIndex.has(uid)) provIndex.set(uid, { line: f.line, provision: p.key });
+					}
+				}
+			}
+		}
+	}
+	return provIndex.get(id);
+}
+
+// The unit's own `provision` key can differ from the page that lists it (renumbering),
+// so link to the attached provision. If the index names a different line than `lineId`,
+// the index wins (it matches the engine's search index URLs).
+export const unitHref = (u: Unit, lineId: string): string => {
+	const hit = provisionOfUnit(u.id);
+	const line = hit?.line ?? lineId;
+	const prov = hit?.provision ?? u.provision;
+	return `/desk/${line}/${prov}/#u-${u.id}`;
+};
