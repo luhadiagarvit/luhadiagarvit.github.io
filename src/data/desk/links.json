@@ -1,0 +1,458 @@
+{
+ "schema": 1,
+ "links": [
+  {
+   "target_line": "ai-act",
+   "target": "anx-i",
+   "adopted": [
+    "0d36f3b00c539c17"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "anx-viii",
+   "adopted": [
+    "75d0974f480c021f"
+   ],
+   "proposed": [
+    "deeca28738bf4f22"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "anx-xiv",
+   "adopted": [
+    "aa7c1192151f559f"
+   ],
+   "proposed": [
+    "af666fac24fc5adb"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-1/2",
+   "adopted": [
+    "c174337adc363487"
+   ],
+   "proposed": [
+    "e854bcc2413dc3e3"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-2",
+   "adopted": [
+    "f63561be48fb43cc",
+    "7c0d2ad711397bda"
+   ],
+   "proposed": [
+    "894d42aaae44e7a8"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-3",
+   "adopted": [
+    "925adb416bc9d418"
+   ],
+   "proposed": [
+    "dfdee2f08ff06a78"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-4",
+   "adopted": [
+    "1ce286fc1d10552f"
+   ],
+   "proposed": [
+    "6ba4b79403c9c0fc"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-4a",
+   "adopted": [
+    "e386b597d0b9c76e"
+   ],
+   "proposed": [
+    "a77c0bd308159fb8"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-5",
+   "adopted": [
+    "ff78680878b8cb30"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-6",
+   "adopted": [
+    "2ab6b4dc1215e512"
+   ],
+   "proposed": [
+    "1146499eead73644"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-6/4",
+   "adopted": [
+    "43324579699f38a1"
+   ],
+   "proposed": [
+    "9dd9a38c0138c4c9"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-10",
+   "adopted": [
+    "a7545ef3d77855cc"
+   ],
+   "proposed": [
+    "811a8a2585e1afb4"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-11/1",
+   "adopted": [
+    "9b8a1955db37fa76"
+   ],
+   "proposed": [
+    "ff00d522f5268e4f"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-17",
+   "adopted": [
+    "29830814eaea3b0f"
+   ],
+   "proposed": [
+    "45f244ccec7de0a0"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-25",
+   "adopted": [
+    "8519b6cec037cb50"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-27",
+   "adopted": [
+    "b610518adee2623c"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-28",
+   "adopted": [
+    "050a28a176d9cb5b"
+   ],
+   "proposed": [
+    "1b14be7ceaa930e9"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-29",
+   "adopted": [
+    "90aee35a2868e285"
+   ],
+   "proposed": [
+    "946951a62e553b1f"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-30",
+   "adopted": [
+    "eb8e56a4f14a508f"
+   ],
+   "proposed": [
+    "a287391d6a1f09bc"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-40/2",
+   "adopted": [
+    "fd3678a8c2818528"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-42",
+   "adopted": [
+    "c9bf3b04ab21872d"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-43",
+   "adopted": [
+    "c7bd910fe68363e9"
+   ],
+   "proposed": [
+    "22db8fbcd517bd1d"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-49",
+   "adopted": [
+    "2ab6b4dc1215e512"
+   ],
+   "proposed": [
+    "1146499eead73644"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-50",
+   "adopted": [
+    "e1384e66d731bfe3"
+   ],
+   "proposed": [
+    "b0b89f03f6699dc3"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-56",
+   "adopted": [
+    "883f895655005e7e"
+   ],
+   "proposed": [
+    "a37452b9c790a528"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-56/6",
+   "adopted": [
+    "883f895655005e7e"
+   ],
+   "proposed": [
+    "a37452b9c790a528"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-57",
+   "adopted": [
+    "7fc598a0732560cd"
+   ],
+   "proposed": [
+    "ca72cb0f14972954"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-58",
+   "adopted": [
+    "4d74612ffcfa4fb4"
+   ],
+   "proposed": [
+    "590e9124aaa5102d"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-58/1",
+   "adopted": [
+    "5f5946417dc3c9b5"
+   ],
+   "proposed": [
+    "37e38d15fd4b2184"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-60",
+   "adopted": [
+    "d9f4e876c47863bf"
+   ],
+   "proposed": [
+    "981482473dfb6e24"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-60a",
+   "adopted": [
+    "7657a261cdebf93e"
+   ],
+   "proposed": [
+    "beb8ebfedae4ffe7"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-63",
+   "adopted": [
+    "9038b19443e0a5cd"
+   ],
+   "proposed": [
+    "5ba4a03ff9c88587"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-63/1",
+   "adopted": [
+    "9038b19443e0a5cd"
+   ],
+   "proposed": [
+    "5ba4a03ff9c88587"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-64",
+   "adopted": [
+    "bc22d3599fa39c0c"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-69",
+   "adopted": [
+    "08f69586a0065a4d"
+   ],
+   "proposed": [
+    "f7e14c4e5771746a"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-70",
+   "adopted": [
+    "ab8b176805c86ded"
+   ],
+   "proposed": [
+    "6d9961d73fcf81e1"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-72",
+   "adopted": [
+    "2e04727f53c79c75"
+   ],
+   "proposed": [
+    "96cfd252f5cc44b8"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-75",
+   "adopted": [
+    "7b4e078911dcd040"
+   ],
+   "proposed": [
+    "1ce29c5d0b526c61"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-76/1",
+   "adopted": [
+    "895e8aae9b0dc154"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-77",
+   "adopted": [
+    "25425c741605ba19"
+   ],
+   "proposed": [
+    "cbbfd5947ce36136"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-95",
+   "adopted": [
+    "778b205d16a9b748"
+   ],
+   "proposed": [
+    "46b07b50a32a75d1"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-96",
+   "adopted": [
+    "4d74612ffcfa4fb4"
+   ],
+   "proposed": [
+    "590e9124aaa5102d"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-96/1",
+   "adopted": [
+    "5f5946417dc3c9b5"
+   ],
+   "proposed": [
+    "37e38d15fd4b2184"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-97",
+   "adopted": [
+    "024e71a739d89868"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-99",
+   "adopted": [
+    "80271620580085a8"
+   ],
+   "proposed": [
+    "1c56699d6f9d9a36"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-111",
+   "adopted": [
+    "8666a645baa246e4"
+   ],
+   "proposed": [
+    "f5146761f92a419e"
+   ]
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-113",
+   "adopted": [
+    "2ce1d84bb80953a1"
+   ],
+   "proposed": [
+    "d55eef19738b316a"
+   ]
+  }
+ ]
+}

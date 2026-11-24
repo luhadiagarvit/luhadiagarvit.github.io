@@ -1,0 +1,1935 @@
+{
+ "schema": 1,
+ "records": [
+  {
+   "clause_key": "anx-i/s2",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "1e2f9227dbe914d0",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 2",
+    "text": "1. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC (OJ L 157, 9.6.2006, p. 24);"
+   },
+   "after": {
+    "unit": "495e9591dfa141f6",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 2",
+    "text": "-----"
+   },
+   "dates_before": [
+    "2006-05-17"
+   ],
+   "dates_after": []
+  },
+  {
+   "clause_key": "anx-i/s15",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "bd2316f95db6d4ae",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 15",
+    "text": "13. Regulation (EC) No 300/2008 of the European Parliament and of the Council of 11 March 2008 on common rules in the field of civil aviation security and repealing Regulation (EC) No 2320/2002 (OJ L 97, 9.4.2008, p. 72);"
+   },
+   "after": {
+    "unit": "e088b9f7a52068a3",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 15",
+    "text": "13. Regulation (EC) No 300/2008 of the European Parliament and of the Council of 11 March 2008 on common rules in the field of civil aviation security and repealing Regulation (EC) No 2320/2002 (OJ L 97, 9.4.2008, p. 72);"
+   },
+   "dates_before": [
+    "2008-03-11"
+   ],
+   "dates_after": [
+    "2008-03-11"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s3",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "c68a9351044f0b58",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 3",
+    "text": "2. Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1);"
+   },
+   "after": {
+    "unit": "37ff9d04cd7c8040",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 3",
+    "text": "2. Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys (OJ L 170, 30.6.2009, p. 1);"
+   },
+   "dates_before": [
+    "2009-06-18"
+   ],
+   "dates_after": [
+    "2009-06-18"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s16",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "77880254db8444d9",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 16",
+    "text": "14. Regulation (EU) No 168/2013 of the European Parliament and of the Council of 15 January 2013 on the approval and market surveillance of two- or three-wheel vehicles and quadricycles (OJ L 60, 2.3.2013, p. 52);"
+   },
+   "after": {
+    "unit": "0df8db85f9a31bc7",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 16",
+    "text": "14. Regulation (EU) No 168/2013 of the European Parliament and of the Council of 15 January 2013 on the approval and market surveillance of two- or three-wheel vehicles and quadricycles (OJ L 60, 2.3.2013, p. 52);"
+   },
+   "dates_before": [
+    "2013-01-15"
+   ],
+   "dates_after": [
+    "2013-01-15"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s17",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "04bcf1f6ea9754f5",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 17",
+    "text": "15. Regulation (EU) No 167/2013 of the European Parliament and of the Council of 5 February 2013 on the approval and market surveillance of agricultural and forestry vehicles (OJ L 60, 2.3.2013, p. 1);"
+   },
+   "after": {
+    "unit": "dc5083fb88ba57d6",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 17",
+    "text": "15. Regulation (EU) No 167/2013 of the European Parliament and of the Council of 5 February 2013 on the approval and market surveillance of agricultural and forestry vehicles (OJ L 60, 2.3.2013, p. 1);"
+   },
+   "dates_before": [
+    "2013-02-05"
+   ],
+   "dates_after": [
+    "2013-02-05"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s4",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "55cce01f3e2085df",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 4",
+    "text": "3. Directive 2013/53/EU of the European Parliament and of the Council of 20 November 2013 on recreational craft and personal watercraft and repealing Directive 94/25/EC (OJ L 354, 28.12.2013, p. 90);"
+   },
+   "after": {
+    "unit": "251b29954e7eca08",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 4",
+    "text": "3. Directive 2013/53/EU of the European Parliament and of the Council of 20 November 2013 on recreational craft and personal watercraft and repealing Directive 94/25/EC (OJ L 354, 28.12.2013, p. 90);"
+   },
+   "dates_before": [
+    "2013-11-20"
+   ],
+   "dates_after": [
+    "2013-11-20"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s5",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "c2706f8691e92991",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 5",
+    "text": "4. Directive 2014/33/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to lifts and safety components for lifts (OJ L 96, 29.3.2014, p. 251);"
+   },
+   "after": {
+    "unit": "e92b1c9e74464e5b",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 5",
+    "text": "4. Directive 2014/33/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to lifts and safety components for lifts (OJ L 96, 29.3.2014, p. 251);"
+   },
+   "dates_before": [
+    "2014-02-26"
+   ],
+   "dates_after": [
+    "2014-02-26"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s6",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "cfc77a3b4b198075",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 6",
+    "text": "5. Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres (OJ L 96, 29.3.2014, p. 309);"
+   },
+   "after": {
+    "unit": "e5317755dcf2c8e6",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 6",
+    "text": "5. Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres (OJ L 96, 29.3.2014, p. 309);"
+   },
+   "dates_before": [
+    "2014-02-26"
+   ],
+   "dates_after": [
+    "2014-02-26"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s7",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "ee91822add45d8d2",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 7",
+    "text": "6. Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC (OJ L 153, 22.5.2014, p. 62);"
+   },
+   "after": {
+    "unit": "2496bf15e67ee0fb",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 7",
+    "text": "6. Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC (OJ L 153, 22.5.2014, p. 62);"
+   },
+   "dates_before": [
+    "2014-04-16"
+   ],
+   "dates_after": [
+    "2014-04-16"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s8",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "106921eb02313bf0",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 8",
+    "text": "7. Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (OJ L 189, 27.6.2014, p. 164);"
+   },
+   "after": {
+    "unit": "609edc725b24d9f8",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 8",
+    "text": "7. Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (OJ L 189, 27.6.2014, p. 164);"
+   },
+   "dates_before": [
+    "2014-05-15"
+   ],
+   "dates_after": [
+    "2014-05-15"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s18",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "66c7e0c4ee24609b",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 18",
+    "text": "16. Directive 2014/90/EU of the European Parliament and of the Council of 23 July 2014 on marine equipment and repealing Council Directive 96/98/EC (OJ L 257, 28.8.2014, p. 146);"
+   },
+   "after": {
+    "unit": "b393e72668de81da",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 18",
+    "text": "16. Directive 2014/90/EU of the European Parliament and of the Council of 23 July 2014 on marine equipment and repealing Council Directive 96/98/EC (OJ L 257, 28.8.2014, p. 146);"
+   },
+   "dates_before": [
+    "2014-07-23"
+   ],
+   "dates_after": [
+    "2014-07-23"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s10",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "c72824a7a230e56a",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 10",
+    "text": "9. Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 March 2016 on personal protective equipment and repealing Council Directive 89/686/EEC (OJ L 81, 31.3.2016, p. 51);"
+   },
+   "after": {
+    "unit": "5771581404ec3626",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 10",
+    "text": "9. Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 March 2016 on personal protective equipment and repealing Council Directive 89/686/EEC (OJ L 81, 31.3.2016, p. 51);"
+   },
+   "dates_before": [
+    "2016-03-09"
+   ],
+   "dates_after": [
+    "2016-03-09"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s11",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "288364734d59a5c5",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 11",
+    "text": "10. Regulation (EU) 2016/426 of the European Parliament and of the Council of 9 March 2016 on appliances burning gaseous fuels and repealing Directive 2009/142/EC (OJ L 81, 31.3.2016, p. 99);"
+   },
+   "after": {
+    "unit": "c6f1d2fa2aa047ce",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 11",
+    "text": "10. Regulation (EU) 2016/426 of the European Parliament and of the Council of 9 March 2016 on appliances burning gaseous fuels and repealing Directive 2009/142/EC (OJ L 81, 31.3.2016, p. 99);"
+   },
+   "dates_before": [
+    "2016-03-09"
+   ],
+   "dates_after": [
+    "2016-03-09"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s9",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "8953a03dd58a1221",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 9",
+    "text": "8. Regulation (EU) 2016/424 of the European Parliament and of the Council of 9 March 2016 on cableway installations and repealing Directive 2000/9/EC (OJ L 81, 31.3.2016, p. 1);"
+   },
+   "after": {
+    "unit": "0806dad3931662d3",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 9",
+    "text": "8. Regulation (EU) 2016/424 of the European Parliament and of the Council of 9 March 2016 on cableway installations and repealing Directive 2000/9/EC (OJ L 81, 31.3.2016, p. 1);"
+   },
+   "dates_before": [
+    "2016-03-09"
+   ],
+   "dates_after": [
+    "2016-03-09"
+   ]
+  },
+  {
+   "clause_key": "art-97/4",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "c9ea42fc5aa40a7a",
+    "document": "32024R1689",
+    "locator": "Art. 97(4)",
+    "text": "Before adopting a delegated act, the Commission shall consult experts designated by each Member State in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making."
+   },
+   "after": {
+    "unit": "108be5a36ce0ccc1",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 97(4)",
+    "text": "Before adopting a delegated act, the Commission shall consult experts designated by each Member State in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making."
+   },
+   "dates_before": [
+    "2016-04-13"
+   ],
+   "dates_after": [
+    "2016-04-13"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s19",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "0506510d7d52b43e",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 19",
+    "text": "17. Directive (EU) 2016/797 of the European Parliament and of the Council of 11 May 2016 on the interoperability of the rail system within the European Union (OJ L 138, 26.5.2016, p. 44);"
+   },
+   "after": {
+    "unit": "c73c3eb0718c8e3a",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 19",
+    "text": "17. Directive (EU) 2016/797 of the European Parliament and of the Council of 11 May 2016 on the interoperability of the rail system within the European Union (OJ L 138, 26.5.2016, p. 44);"
+   },
+   "dates_before": [
+    "2016-05-11"
+   ],
+   "dates_after": [
+    "2016-05-11"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s12",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "09c4333e7b128025",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 12",
+    "text": "11. Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (OJ L 117, 5.5.2017, p. 1);"
+   },
+   "after": {
+    "unit": "83511737e863e4f5",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 12",
+    "text": "11. Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC (OJ L 117, 5.5.2017, p. 1);"
+   },
+   "dates_before": [
+    "2017-04-05"
+   ],
+   "dates_after": [
+    "2017-04-05"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s13",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "a13b21762517c784",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 13",
+    "text": "12. Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (OJ L 117, 5.5.2017, p. 176)."
+   },
+   "after": {
+    "unit": "0a34c5fb14ba783e",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 13",
+    "text": "12. Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (OJ L 117, 5.5.2017, p. 176)."
+   },
+   "dates_before": [
+    "2017-04-05"
+   ],
+   "dates_after": [
+    "2017-04-05"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s6",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "69837728e3cde4ab",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 6",
+    "text": "Regulation (EU) 2017/2226 of the European Parliament and of the Council of 30 November 2017 establishing an Entry/Exit System (EES) to register entry and exit data and refusal of entry data of third-country nationals crossing the external borders of the Member States and determining the conditions for access to the EES for law enforcement purposes, and amending the Convention implementing the Schengen Agreement and Regulations (EC) No 767/2008 and (EU) No 1077/2011 (OJ L 327, 9.12.2017, p. 20)."
+   },
+   "after": {
+    "unit": "2ae70a533c28f465",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 6",
+    "text": "Regulation (EU) 2017/2226 of the European Parliament and of the Council of 30 November 2017 establishing an Entry/Exit System (EES) to register entry and exit data and refusal of entry data of third-country nationals crossing the external borders of the Member States and determining the conditions for access to the EES for law enforcement purposes, and amending the Convention implementing the Schengen Agreement and Regulations (EC) No 767/2008 and (EU) No 1077/2011 (OJ L 327, 9.12.2017, p. 20)."
+   },
+   "dates_before": [
+    "2017-11-30"
+   ],
+   "dates_after": [
+    "2017-11-30"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s20",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "a18afcc2dcbe755b",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 20",
+    "text": "18. Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC (OJ L 151, 14.6.2018, p. 1);"
+   },
+   "after": {
+    "unit": "882ccc879e9db9c5",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 20",
+    "text": "18. Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles, amending Regulations (EC) No 715/2007 and (EC) No 595/2009 and repealing Directive 2007/46/EC (OJ L 151, 14.6.2018, p. 1);"
+   },
+   "dates_before": [
+    "2018-05-30"
+   ],
+   "dates_after": [
+    "2018-05-30"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s22",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "8a2adc5095f6dd0d",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 22",
+    "text": "20. Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 (OJ L 212, 22.8.2018, p. 1), in so far as the design, production and placing on the market of aircrafts referred to in Article 2(1), points (a) and (b) thereof, where it concerns unmanned aircraft and their engines, propellers, parts and equipment to control them remotely, are concerned."
+   },
+   "after": {
+    "unit": "15943745ba1cbf25",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 22",
+    "text": "20. Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 (OJ L 212, 22.8.2018, p. 1), in so far as the design, production and placing on the market of aircrafts referred to in Article 2(1), points (a) and (b) thereof, where it concerns unmanned aircraft and their engines, propellers, parts and equipment to control them remotely, are concerned;"
+   },
+   "dates_before": [
+    "2018-07-04"
+   ],
+   "dates_after": [
+    "2018-07-04"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s7/a",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "c40b2756d7089022",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 7, point (a)",
+    "text": "Regulation (EU) 2018/1240 of the European Parliament and of the Council of 12 September 2018 establishing a European Travel Information and Authorisation System (ETIAS) and amending Regulations (EU) No 1077/2011, (EU) No 515/2014, (EU) 2016/399, (EU) 2016/1624 and (EU) 2017/2226 (OJ L 236, 19.9.2018, p. 1)."
+   },
+   "after": {
+    "unit": "2c132512887bcb95",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 7, point (a)",
+    "text": "Regulation (EU) 2018/1240 of the European Parliament and of the Council of 12 September 2018 establishing a European Travel Information and Authorisation System (ETIAS) and amending Regulations (EU) No 1077/2011, (EU) No 515/2014, (EU) 2016/399, (EU) 2016/1624 and (EU) 2017/2226 (OJ L 236, 19.9.2018, p. 1)."
+   },
+   "dates_before": [
+    "2018-09-12"
+   ],
+   "dates_after": [
+    "2018-09-12"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s7/b",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "49cc8f5b034c98b8",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 7, point (b)",
+    "text": "Regulation (EU) 2018/1241 of the European Parliament and of the Council of 12 September 2018 amending Regulation (EU) 2016/794 for the purpose of establishing a European Travel Information and Authorisation System (ETIAS) (OJ L 236, 19.9.2018, p. 72)."
+   },
+   "after": {
+    "unit": "504ca2990cb0334a",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 7, point (b)",
+    "text": "Regulation (EU) 2018/1241 of the European Parliament and of the Council of 12 September 2018 amending Regulation (EU) 2016/794 for the purpose of establishing a European Travel Information and Authorisation System (ETIAS) (OJ L 236, 19.9.2018, p. 72)."
+   },
+   "dates_before": [
+    "2018-09-12"
+   ],
+   "dates_after": [
+    "2018-09-12"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s1/a",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "a398c8711ec297e7",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 1, point (a)",
+    "text": "Regulation (EU) 2018/1860 of the European Parliament and of the Council of 28 November 2018 on the use of the Schengen Information System for the return of illegally staying third-country nationals (OJ L 312, 7.12.2018, p. 1)."
+   },
+   "after": {
+    "unit": "72b1c0575cb26b3d",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 1, point (a)",
+    "text": "Regulation (EU) 2018/1860 of the European Parliament and of the Council of 28 November 2018 on the use of the Schengen Information System for the return of illegally staying third-country nationals (OJ L 312, 7.12.2018, p. 1)."
+   },
+   "dates_before": [
+    "2018-11-28"
+   ],
+   "dates_after": [
+    "2018-11-28"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s1/b",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "732bd3adf1d0d6dd",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 1, point (b)",
+    "text": "Regulation (EU) 2018/1861 of the European Parliament and of the Council of 28 November 2018 on the establishment, operation and use of the Schengen Information System (SIS) in the field of border checks, and amending the Convention implementing the Schengen Agreement, and amending and repealing Regulation (EC) No 1987/2006 (OJ L 312, 7.12.2018, p. 14)."
+   },
+   "after": {
+    "unit": "89d3f07960abefdb",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 1, point (b)",
+    "text": "Regulation (EU) 2018/1861 of the European Parliament and of the Council of 28 November 2018 on the establishment, operation and use of the Schengen Information System (SIS) in the field of border checks, and amending the Convention implementing the Schengen Agreement, and amending and repealing Regulation (EC) No 1987/2006 (OJ L 312, 7.12.2018, p. 14)."
+   },
+   "dates_before": [
+    "2018-11-28"
+   ],
+   "dates_after": [
+    "2018-11-28"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s1/c",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "21cb029d907f9e5e",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 1, point (c)",
+    "text": "Regulation (EU) 2018/1862 of the European Parliament and of the Council of 28 November 2018 on the establishment, operation and use of the Schengen Information System (SIS) in the field of police cooperation and judicial cooperation in criminal matters, amending and repealing Council Decision 2007/533/JHA, and repealing Regulation (EC) No 1986/2006 of the European Parliament and of the Council and Commission Decision 2010/261/EU (OJ L 312, 7.12.2018, p. 56)."
+   },
+   "after": {
+    "unit": "5abeb30aa014dc4b",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 1, point (c)",
+    "text": "Regulation (EU) 2018/1862 of the European Parliament and of the Council of 28 November 2018 on the establishment, operation and use of the Schengen Information System (SIS) in the field of police cooperation and judicial cooperation in criminal matters, amending and repealing Council Decision 2007/533/JHA, and repealing Regulation (EC) No 1986/2006 of the European Parliament and of the Council and Commission Decision 2010/261/EU (OJ L 312, 7.12.2018, p. 56)."
+   },
+   "dates_before": [
+    "2018-11-28"
+   ],
+   "dates_after": [
+    "2018-11-28"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s9",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "0ec1d3706460b38e",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 9",
+    "text": "Regulation (EU) 2019/816 of the European Parliament and of the Council of 17 April 2019 establishing a centralised system for the identification of Member States holding conviction information on third-country nationals and stateless persons (ECRIS-TCN) to supplement the European Criminal Records Information System and amending Regulation (EU) 2018/1726 (OJ L 135, 22.5.2019, p. 1)."
+   },
+   "after": {
+    "unit": "31a8c1f2368071a6",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 9",
+    "text": "Regulation (EU) 2019/816 of the European Parliament and of the Council of 17 April 2019 establishing a centralised system for the identification of Member States holding conviction information on third-country nationals and stateless persons (ECRIS-TCN) to supplement the European Criminal Records Information System and amending Regulation (EU) 2018/1726 (OJ L 135, 22.5.2019, p. 1)."
+   },
+   "dates_before": [
+    "2019-04-17"
+   ],
+   "dates_after": [
+    "2019-04-17"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s10/a",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "c106c9704a233cdb",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 10, point (a)",
+    "text": "Regulation (EU) 2019/817 of the European Parliament and of the Council of 20 May 2019 on establishing a framework for interoperability between EU information systems in the field of borders and visa and amending Regulations (EC) No 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 and (EU) 2018/1861 of the European Parliament and of the Council and Council Decisions 2004/512/EC and 2008/633/JHA (OJ L 135, 22.5.2019, p. 27)."
+   },
+   "after": {
+    "unit": "7bb3d0d31b40278d",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 10, point (a)",
+    "text": "Regulation (EU) 2019/817 of the European Parliament and of the Council of 20 May 2019 on establishing a framework for interoperability between EU information systems in the field of borders and visa and amending Regulations (EC) No 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 and (EU) 2018/1861 of the European Parliament and of the Council and Council Decisions 2004/512/EC and 2008/633/JHA (OJ L 135, 22.5.2019, p. 27)."
+   },
+   "dates_before": [
+    "2019-05-20"
+   ],
+   "dates_after": [
+    "2019-05-20"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s10/b",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "71d2bab8fe56bda0",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 10, point (b)",
+    "text": "Regulation (EU) 2019/818 of the European Parliament and of the Council of 20 May 2019 on establishing a framework for interoperability between EU information systems in the field of police and judicial cooperation, asylum and migration and amending Regulations (EU) 2018/1726, (EU) 2018/1862 and (EU) 2019/816 (OJ L 135, 22.5.2019, p. 85)."
+   },
+   "after": {
+    "unit": "5770f8e4162c426d",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 10, point (b)",
+    "text": "Regulation (EU) 2019/818 of the European Parliament and of the Council of 20 May 2019 on establishing a framework for interoperability between EU information systems in the field of police and judicial cooperation, asylum and migration and amending Regulations (EU) 2018/1726, (EU) 2018/1862 and (EU) 2019/816 (OJ L 135, 22.5.2019, p. 85)."
+   },
+   "dates_before": [
+    "2019-05-20"
+   ],
+   "dates_after": [
+    "2019-05-20"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s21",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "fee9c57a3935165e",
+    "document": "32024R1689",
+    "locator": "Annex I, subpara. 21",
+    "text": "19. Regulation (EU) 2019/2144 of the European Parliament and of the Council of 27 November 2019 on type-approval requirements for motor vehicles and their trailers, and systems, components and separate technical units intended for such vehicles, as regards their general safety and the protection of vehicle occupants and vulnerable road users, amending Regulation (EU) 2018/858 of the European Parliament and of the Council and repealing Regulations (EC) No 78/2009, (EC) No 79/2009 and (EC) No 661/2009 of the European Parliament and of the Council and Commission Regulations (EC) No 631/2009, (EU) No 406/2010, (EU) No 672/2010, (EU) No 1003/2010, (EU) No 1005/2010, (EU) No 1008/2010, (EU) No 1009/2010, (EU) No 19/2011, (EU) No 109/2011, (EU) No 458/2011, (EU) No 65/2012, (EU) No 130/2012, (EU) No 347/2012, (EU) No 351/2012, (EU) No 1230/2012 and (EU) 2015/166 (OJ L 325, 16.12.2019, p. 1);"
+   },
+   "after": {
+    "unit": "b9824fb5d21363ff",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 21",
+    "text": "19. Regulation (EU) 2019/2144 of the European Parliament and of the Council of 27 November 2019 on type-approval requirements for motor vehicles and their trailers, and systems, components and separate technical units intended for such vehicles, as regards their general safety and the protection of vehicle occupants and vulnerable road users, amending Regulation (EU) 2018/858 of the European Parliament and of the Council and repealing Regulations (EC) No 78/2009, (EC) No 79/2009 and (EC) No 661/2009 of the European Parliament and of the Council and Commission Regulations (EC) No 631/2009, (EU) No 406/2010, (EU) No 672/2010, (EU) No 1003/2010, (EU) No 1005/2010, (EU) No 1008/2010, (EU) No 1009/2010, (EU) No 19/2011, (EU) No 109/2011, (EU) No 458/2011, (EU) No 65/2012, (EU) No 130/2012, (EU) No 347/2012, (EU) No 351/2012, (EU) No 1230/2012 and (EU) 2015/166 (OJ L 325, 16.12.2019, p. 1);"
+   },
+   "dates_before": [
+    "2019-11-27"
+   ],
+   "dates_after": [
+    "2019-11-27"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s2/a",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "d79b0f90976de957",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 2, point (a)",
+    "text": "Regulation (EU) 2021/1133 of the European Parliament and of the Council of 7 July 2021 amending Regulations (EU) No 603/2013, (EU) 2016/794, (EU) 2018/1862, (EU) 2019/816 and (EU) 2019/818 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the Visa Information System (OJ L 248, 13.7.2021, p. 1)."
+   },
+   "after": {
+    "unit": "04a6eb20adaddec3",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 2, point (a)",
+    "text": "Regulation (EU) 2021/1133 of the European Parliament and of the Council of 7 July 2021 amending Regulations (EU) No 603/2013, (EU) 2016/794, (EU) 2018/1862, (EU) 2019/816 and (EU) 2019/818 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the Visa Information System (OJ L 248, 13.7.2021, p. 1)."
+   },
+   "dates_before": [
+    "2021-07-07"
+   ],
+   "dates_after": [
+    "2021-07-07"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s2/b",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "5a0eba517a50272d",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 2, point (b)",
+    "text": "Regulation (EU) 2021/1134 of the European Parliament and of the Council of 7 July 2021 amending Regulations (EC) No 767/2008, (EC) No 810/2009, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1860, (EU) 2018/1861, (EU) 2019/817 and (EU) 2019/1896 of the European Parliament and of the Council and repealing Council Decisions 2004/512/EC and 2008/633/JHA, for the purpose of reforming the Visa Information System (OJ L 248, 13.7.2021, p. 11)."
+   },
+   "after": {
+    "unit": "39aa58c9643c5ceb",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 2, point (b)",
+    "text": "Regulation (EU) 2021/1134 of the European Parliament and of the Council of 7 July 2021 amending Regulations (EC) No 767/2008, (EC) No 810/2009, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1860, (EU) 2018/1861, (EU) 2019/817 and (EU) 2019/1896 of the European Parliament and of the Council and repealing Council Decisions 2004/512/EC and 2008/633/JHA, for the purpose of reforming the Visa Information System (OJ L 248, 13.7.2021, p. 11)."
+   },
+   "dates_before": [
+    "2021-07-07"
+   ],
+   "dates_after": [
+    "2021-07-07"
+   ]
+  },
+  {
+   "clause_key": "anx-i/s23",
+   "line": "ai-act",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "d84dbfa00c56e233",
+    "document": "02024R1689-20260727",
+    "locator": "Annex I, subpara. 23",
+    "text": "21. Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery and repealing Directive 2006/42/EC of the European Parliament and of the Council and Council Directive 73/361/EEC (OJ L 165, 29.6.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1230/oj)."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2023-06-14"
+   ]
+  },
+  {
+   "clause_key": "art-3/s1/47",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "35acb90ec1c9c6da",
+    "document": "32024R1689",
+    "locator": "Art. 3, subpara. 1, point (47)",
+    "text": "'AI Office' means the Commission's function of contributing to the implementation, monitoring and supervision of AI systems and general-purpose AI models, and AI governance, provided for in Commission Decision of 24 January 2024; references in this Regulation to the AI Office shall be construed as references to the Commission;"
+   },
+   "after": {
+    "unit": "3e7cba30ac0a5448",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 3, subpara. 1, point (47)",
+    "text": "'AI Office' means the Commission's function of contributing to the implementation, monitoring and supervision of AI systems and general-purpose AI models, and AI governance, provided for in Commission Decision of 24 January 2024; references in this Regulation to the AI Office shall be construed as references to the Commission;"
+   },
+   "dates_before": [
+    "2024-01-24"
+   ],
+   "dates_after": [
+    "2024-01-24"
+   ]
+  },
+  {
+   "clause_key": "anx-x/s4",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "209e35f6f4bd439c",
+    "document": "32024R1689",
+    "locator": "Annex X, subpara. 4",
+    "text": "Regulation (EU) 2024/1358 of the European Parliament and of the Council of 14 May 2024 on the establishment of 'Eurodac' for the comparison of biometric data in order to effectively apply Regulations (EU) 2024/1315 and (EU) 2024/1350 of the European Parliament and of the Council and Council Directive 2001/55/EC and to identify illegally staying third-country nationals and stateless persons and on requests for the comparison with Eurodac data by Member States' law enforcement authorities and Europol for law enforcement purposes, amending Regulations (EU) 2018/1240 and (EU) 2019/818 of the European Parliament and of the Council and repealing Regulation (EU) No 603/2013 of the European Parliament and of the Council (OJ L, 2024/1358, 22.5.2024, ELI: http://data.europa.eu/eli/reg/2024/1358/oj)."
+   },
+   "after": {
+    "unit": "bee049e530643ffa",
+    "document": "02024R1689-20260727",
+    "locator": "Annex X, subpara. 4",
+    "text": "Regulation (EU) 2024/1358 of the European Parliament and of the Council of 14 May 2024 on the establishment of 'Eurodac' for the comparison of biometric data in order to effectively apply Regulations (EU) 2024/1315 and (EU) 2024/1350 of the European Parliament and of the Council and Council Directive 2001/55/EC and to identify illegally staying third-country nationals and stateless persons and on requests for the comparison with Eurodac data by Member States' law enforcement authorities and Europol for law enforcement purposes, amending Regulations (EU) 2018/1240 and (EU) 2019/818 of the European Parliament and of the Council and repealing Regulation (EU) No 603/2013 of the European Parliament and of the Council (OJ L, 2024/1358, 22.5.2024, ELI: http://data.europa.eu/eli/reg/2024/1358/oj)."
+   },
+   "dates_before": [
+    "2024-05-14"
+   ],
+   "dates_after": [
+    "2024-05-14"
+   ]
+  },
+  {
+   "clause_key": "art-110/s1/68",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "67d2a7374827b522",
+    "document": "32024R1689",
+    "locator": "Art. 110, subpara. 1, point (68)",
+    "text": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act) (OJ L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).'."
+   },
+   "after": {
+    "unit": "24f7a4ba036fca8d",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 110, subpara. 1, point (68)",
+    "text": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act) (OJ L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).'."
+   },
+   "dates_before": [
+    "2024-06-13"
+   ],
+   "dates_after": [
+    "2024-06-13"
+   ]
+  },
+  {
+   "clause_key": "art-97/2",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "b865b0992f7cd144",
+    "document": "32024R1689",
+    "locator": "Art. 97(2)",
+    "text": "The power to adopt delegated acts referred to in Article 6(6) and (7), Article 7(1) and (3), Article 11(3), Article 43(5) and (6), Article 47(5), Article 51(3), Article 52(4) and Article 53(5) and (6) shall be conferred on the Commission for a period of five years from 1 August 2024. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension not later than three months before the end of each period."
+   },
+   "after": {
+    "unit": "0f2765541f851829",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 97(2)",
+    "text": "The power to adopt delegated acts referred to in Article 6(6) and (7), Article 7(1) and (3), Article 11(3), Article 43(5) and (6), Article 47(5), Article 51(3), Article 52(4) and Article 53(5) and (6) shall be conferred on the Commission for a period of five years from 1 August 2024. The power to adopt delegated acts referred to in Article 2(13) and Article 30(2) shall be conferred on the Commission for a period of five years from 27 July 2026. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension no later than three months before the end of each period."
+   },
+   "dates_before": [
+    "2024-08-01"
+   ],
+   "dates_after": [
+    "2024-08-01",
+    "2026-07-27"
+   ]
+  },
+  {
+   "clause_key": "art-77/2",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "f57d30915c190fb6",
+    "document": "32024R1689",
+    "locator": "Art. 77(2)",
+    "text": "By 2 November 2024, each Member State shall identify the public authorities or bodies referred to in paragraph 1 and make a list of them publicly available. Member States shall notify the list to the Commission and to the other Member States, and shall keep the list up to date."
+   },
+   "after": {
+    "unit": "d7f5d74d8846c2fe",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 77(2)",
+    "text": "By 2 November 2024, each Member State shall identify the public authorities or bodies referred to in paragraph 1 and make a list of them publicly available. Member States shall notify the list to the Commission and to the other Member States, and shall keep the list up to date."
+   },
+   "dates_before": [
+    "2024-11-02"
+   ],
+   "dates_after": [
+    "2024-11-02"
+   ]
+  },
+  {
+   "clause_key": "art-113/s3/a",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "010ba6d7f94e4b46",
+    "document": "32024R1689",
+    "locator": "Art. 113, subpara. 3, point (a)",
+    "text": "Chapters I and II shall apply from 2 February 2025;"
+   },
+   "after": {
+    "unit": "ed8508065379515f",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 113, subpara. 3, point (a)",
+    "text": "Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026;"
+   },
+   "dates_before": [
+    "2025-02-02"
+   ],
+   "dates_after": [
+    "2025-02-02",
+    "2026-12-02"
+   ]
+  },
+  {
+   "clause_key": "art-56/9",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "9e8e25fee6b27e61",
+    "document": "32024R1689",
+    "locator": "Art. 56(9)",
+    "text": "Codes of practice shall be ready at the latest by 2 May 2025. The AI Office shall take the necessary steps, including inviting providers pursuant to paragraph 7."
+   },
+   "after": {
+    "unit": "2efe977cf1bef09e",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 56(9)",
+    "text": "Codes of practice shall be ready at the latest by 2 May 2025. The AI Office shall take the necessary steps, including inviting providers pursuant to paragraph 7."
+   },
+   "dates_before": [
+    "2025-05-02"
+   ],
+   "dates_after": [
+    "2025-05-02"
+   ]
+  },
+  {
+   "clause_key": "art-111/3",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "ae7e9bc563a0f30e",
+    "document": "32024R1689",
+    "locator": "Art. 111(3)",
+    "text": "Providers of general-purpose AI models that have been placed on the market before 2 August 2025 shall take the necessary steps in order to comply with the obligations laid down in this Regulation by 2 August 2027."
+   },
+   "after": {
+    "unit": "5f8753f3b3aaa4d9",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 111(3)",
+    "text": "Providers of general-purpose AI models that have been placed on the market before 2 August 2025 shall take the necessary steps in order to comply with the obligations laid down in this Regulation by 2 August 2027."
+   },
+   "dates_before": [
+    "2025-08-02",
+    "2027-08-02"
+   ],
+   "dates_after": [
+    "2025-08-02",
+    "2027-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-113/s3/b",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "6ed7cc85c690cd42",
+    "document": "32024R1689",
+    "locator": "Art. 113, subpara. 3, point (b)",
+    "text": "Chapter III Section 4, Chapter V, Chapter VII and Chapter XII and Article 78 shall apply from 2 August 2025, with the exception of Article 101;"
+   },
+   "after": {
+    "unit": "c6e512d9a4add3ad",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 113, subpara. 3, point (b)",
+    "text": "Chapter III Section 4, Chapter V, Chapter VII and Chapter XII and Article 78 shall apply from 2 August 2025, with the exception of Article 101;"
+   },
+   "dates_before": [
+    "2025-08-02"
+   ],
+   "dates_after": [
+    "2025-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-56/9/s2",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "431a379db5fc7ec4",
+    "document": "32024R1689",
+    "locator": "Art. 56(9), subpara. 2",
+    "text": "If, by 2 August 2025, a code of practice cannot be finalised, or if the AI Office deems it is not adequate following its assessment under paragraph 6 of this Article, the Commission may provide, by means of implementing acts, common rules for the implementation of the obligations provided for in Articles 53 and 55, including the issues set out in paragraph 2 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 98(2)."
+   },
+   "after": {
+    "unit": "7ce4ad3a5a259b09",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 56(9), subpara. 2",
+    "text": "If, by 2 August 2025, a code of practice cannot be finalised, or if the AI Office deems it is not adequate following its assessment under paragraph 6 of this Article, the Commission may provide, by means of implementing acts, common rules for the implementation of the obligations provided for in Articles 53 and 55, including the issues set out in paragraph 2 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 98(2)."
+   },
+   "dates_before": [
+    "2025-08-02"
+   ],
+   "dates_after": [
+    "2025-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-70/2",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "eaf252dd5f7499fa",
+    "document": "32024R1689",
+    "locator": "Art. 70(2)",
+    "text": "Member States shall communicate to the Commission the identity of the notifying authorities and the market surveillance authorities and the tasks of those authorities, as well as any subsequent changes thereto. Member States shall make publicly available information on how competent authorities and single points of contact can be contacted, through electronic communication means by 2 August 2025. Member States shall designate a market surveillance authority to act as the single point of contact for this Regulation, and shall notify the Commission of the identity of the single point of contact. The Commission shall make a list of the single points of contact publicly available."
+   },
+   "after": {
+    "unit": "c22af53a78b0d136",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 70(2)",
+    "text": "Member States shall communicate to the Commission the identity of the notifying authorities and the market surveillance authorities and the tasks of those authorities, as well as any subsequent changes thereto. Member States shall make publicly available information on how competent authorities and single points of contact can be contacted, through electronic communication means by 2 August 2025. Member States shall designate a market surveillance authority to act as the single point of contact for this Regulation, and shall notify the Commission of the identity of the single point of contact. The Commission shall make a list of the single points of contact publicly available."
+   },
+   "dates_before": [
+    "2025-08-02"
+   ],
+   "dates_after": [
+    "2025-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-70/6",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "048a92d201fd58b7",
+    "document": "32024R1689",
+    "locator": "Art. 70(6)",
+    "text": "By 2 August 2025, and once every two years thereafter, Member States shall report to the Commission on the status of the financial and human resources of the national competent authorities, with an assessment of their adequacy. The Commission shall transmit that information to the Board for discussion and possible recommendations."
+   },
+   "after": {
+    "unit": "a85f88ebe86c714b",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 70(6)",
+    "text": "By 2 August 2025, and once every two years thereafter, Member States shall report to the Commission on the status of the financial and human resources of the national competent authorities, with an assessment of their adequacy. The Commission shall transmit that information to the Board for discussion and possible recommendations."
+   },
+   "dates_before": [
+    "2025-08-02"
+   ],
+   "dates_after": [
+    "2025-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-73/7",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "9c3b26628ba0afb9",
+    "document": "32024R1689",
+    "locator": "Art. 73(7)",
+    "text": "Upon receiving a notification related to a serious incident referred to in Article 3, point (49)(c), the relevant market surveillance authority shall inform the national public authorities or bodies referred to in Article 77(1). The Commission shall develop dedicated guidance to facilitate compliance with the obligations set out in paragraph 1 of this Article. That guidance shall be issued by 2 August 2025, and shall be assessed regularly."
+   },
+   "after": {
+    "unit": "6af593daf8110daa",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 73(7)",
+    "text": "Upon receiving a notification related to a serious incident referred to in Article 3, point (49)(c), the relevant market surveillance authority shall inform the national public authorities or bodies referred to in Article 77(1). The Commission shall develop dedicated guidance to facilitate compliance with the obligations set out in paragraph 1 of this Article. That guidance shall be issued by 2 August 2025, and shall be assessed regularly."
+   },
+   "dates_before": [
+    "2025-08-02"
+   ],
+   "dates_after": [
+    "2025-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-6/5",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "5628d7922bf2d1c8",
+    "document": "32024R1689",
+    "locator": "Art. 6(5)",
+    "text": "The Commission shall, after consulting the European Artificial Intelligence Board (the 'Board'), and no later than 2 February 2026, provide guidelines specifying the practical implementation of this Article in line with Article 96 together with a comprehensive list of practical examples of use cases of AI systems that are high-risk and not high-risk."
+   },
+   "after": {
+    "unit": "b4fa3106575bbdb6",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 6(5)",
+    "text": "The Commission shall, after consulting the European Artificial Intelligence Board (the 'Board'), and no later than 2 February 2026, provide guidelines specifying the practical implementation of this Article in line with Article 96 together with a comprehensive list of practical examples of use cases of AI systems that are high-risk and not high-risk."
+   },
+   "dates_before": [
+    "2026-02-02"
+   ],
+   "dates_after": [
+    "2026-02-02"
+   ]
+  },
+  {
+   "clause_key": "art-113/s3/d",
+   "line": "ai-act",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "a51ab5a0f703412a",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 113, subpara. 3, point (d)",
+    "text": "Articles 102 to 110 shall apply from 27 July 2026."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2026-07-27"
+   ]
+  },
+  {
+   "clause_key": "art-111/4",
+   "line": "ai-act",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "31c6e818e7ba9d08",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 111(4)",
+    "text": "Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2026-08-02",
+    "2026-12-02"
+   ]
+  },
+  {
+   "clause_key": "art-113/s2",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "b43dc71a48a6b208",
+    "document": "32024R1689",
+    "locator": "Art. 113, subpara. 2",
+    "text": "It shall apply from 2 August 2026."
+   },
+   "after": {
+    "unit": "c5b4c88c2dac2610",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 113, subpara. 2",
+    "text": "It shall apply from 2 August 2026."
+   },
+   "dates_before": [
+    "2026-08-02"
+   ],
+   "dates_after": [
+    "2026-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-96/1/g",
+   "line": "ai-act",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "f417407cc48d3617",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 96(1)(g)",
+    "text": "the practical implementation of Article 8(2), Article 9(10) and Article 17(3) in accordance with the principle of complementarity and proportionality, with a view to ensuring consistency, avoiding duplication and minimising additional burdens when complying with the requirements of this Regulation and the requirements of the Union harmonisation legislation listed in Section A of Annex I; such guidelines shall be published by 1 August 2027."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-08-01"
+   ]
+  },
+  {
+   "clause_key": "art-111/1",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "b77c817bceeedd75",
+    "document": "32024R1689",
+    "locator": "Art. 111(1)",
+    "text": "Without prejudice to the application of Article 5 as referred to in Article 113(3), point (a), AI systems which are components of the large-scale IT systems established by the legal acts listed in Annex X that have been placed on the market or put into service before 2 August 2027 shall be brought into compliance with this Regulation by 31 December 2030."
+   },
+   "after": {
+    "unit": "1396fe2e36fdb2cb",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 111(1)",
+    "text": "Without prejudice to the application of Article 5 as referred to in Article 113(3), point (a), AI systems which are components of the large-scale IT systems established by the legal acts listed in Annex X that have been placed on the market or put into service before 2 August 2027 shall be brought into compliance with this Regulation by 31 December 2030."
+   },
+   "dates_before": [
+    "2027-08-02",
+    "2030-12-31"
+   ],
+   "dates_after": [
+    "2027-08-02",
+    "2030-12-31"
+   ]
+  },
+  {
+   "clause_key": "art-113/s3/c",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "4a411e22575cef37",
+    "document": "32024R1689",
+    "locator": "Art. 113, subpara. 3, point (c)",
+    "text": "Article 6(1) and the corresponding obligations in this Regulation shall apply from 2 August 2027."
+   },
+   "after": {
+    "unit": "11383c3969f4f642",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 113, subpara. 3, point (c)",
+    "text": "Chapter III, Sections 1, 2, and 3, with the exception of Article 6(5), shall apply from:"
+   },
+   "dates_before": [
+    "2027-08-02"
+   ],
+   "dates_after": []
+  },
+  {
+   "clause_key": "art-2/13/s2",
+   "line": "ai-act",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "ee02b314dc8cda05",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 2(13), subpara. 2",
+    "text": "By 2 August 2027, the Commission shall adopt delegated acts in accordance with Article 97 in order to supplement this Regulation by specifying the high-risk AI systems concerned, the requirements or obligations that may be limited, the conditions under which such limitation applies, and the scope of the limitation."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-57/1",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "1f513b8880630300",
+    "document": "32024R1689",
+    "locator": "Art. 57(1)",
+    "text": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2026. That sandbox may also be established jointly with the competent authorities of other Member States. The Commission may provide technical support, advice and tools for the establishment and operation of AI regulatory sandboxes."
+   },
+   "after": {
+    "unit": "403d872e2ac6c9a1",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 57(1)",
+    "text": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027. That sandbox may also be established jointly with the competent authorities of other Member States. The Commission may provide technical support, advice and tools for the establishment and operation of AI regulatory sandboxes."
+   },
+   "dates_before": [
+    "2026-08-02"
+   ],
+   "dates_after": [
+    "2027-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-72/3",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "02b8950ccbf7f43f",
+    "document": "32024R1689",
+    "locator": "Art. 72(3)",
+    "text": "The post-market monitoring system shall be based on a post-market monitoring plan. The post-market monitoring plan shall be part of the technical documentation referred to in Annex IV. The Commission shall adopt an implementing act laying down detailed provisions establishing a template for the post-market monitoring plan and the list of elements to be included in the plan by 2 February 2026. That implementing act shall be adopted in accordance with the examination procedure referred to in Article 98(2)."
+   },
+   "after": {
+    "unit": "d8642b5a945f29f6",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 72(3)",
+    "text": "The post-market monitoring system shall be based on a post-market monitoring plan. The post-market monitoring plan shall be part of the technical documentation referred to in Annex IV. The Commission, taking utmost account of the opinion of the Board, shall adopt guidance, including a template, on the post-market monitoring plan by 2 September 2027."
+   },
+   "dates_before": [
+    "2026-02-02"
+   ],
+   "dates_after": [
+    "2027-09-02"
+   ]
+  },
+  {
+   "clause_key": "art-113/s3/c/i",
+   "line": "ai-act",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "3039ef26a03fdad4",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 113, subpara. 3, point (c)(i)",
+    "text": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-12-02"
+   ]
+  },
+  {
+   "clause_key": "art-43/3/s2",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "587e4b56629c13ac",
+    "document": "32024R1689",
+    "locator": "Art. 43(3), subpara. 2",
+    "text": "For the purposes of that assessment, notified bodies which have been notified under those legal acts shall be entitled to control the conformity of the high-risk AI systems with the requirements set out in Section 2, provided that the compliance of those notified bodies with requirements laid down in Article 31(4), (5), (10) and (11) has been assessed in the context of the notification procedure under those legal acts."
+   },
+   "after": {
+    "unit": "277234b8909b46c6",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 43(3), subpara. 2",
+    "text": "For the purposes of that conformity assessment, notified bodies which have been notified under the Union harmonisation legislation listed in Section A of Annex I shall have the power to assess the conformity of high-risk AI systems with the requirements set out in Section 2 of this Chapter, provided that the compliance of those notified bodies with the requirements laid down in Article 31(4), (5), (10) and (11) has been assessed in the context of the notification procedure in accordance with the relevant Union harmonisation legislation, which is evidenced through the assessment as part of the existing notification. Without prejudice to Article 28, such notified bodies which have been notified under the Union harmonisation legislation in Section A of Annex I, shall apply for designation in accordance with Section 4 of this Chapter by 28 January 2028."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2028-01-28"
+   ]
+  },
+  {
+   "clause_key": "art-112/2",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "74e9e14d99de93f8",
+    "document": "32024R1689",
+    "locator": "Art. 112(2)",
+    "text": "By 2 August 2028 and every four years thereafter, the Commission shall evaluate and report to the European Parliament and to the Council on the following:"
+   },
+   "after": {
+    "unit": "3019d399f1ec215f",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 112(2)",
+    "text": "By 2 August 2028 and every four years thereafter, the Commission shall evaluate and report to the European Parliament and to the Council on the following:"
+   },
+   "dates_before": [
+    "2028-08-02"
+   ],
+   "dates_after": [
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-112/5",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "0999f9ec130a788f",
+    "document": "32024R1689",
+    "locator": "Art. 112(5)",
+    "text": "By 2 August 2028, the Commission shall evaluate the functioning of the AI Office, whether the AI Office has been given sufficient powers and competences to fulfil its tasks, and whether it would be relevant and needed for the proper implementation and enforcement of this Regulation to upgrade the AI Office and its enforcement competences and to increase its resources. The Commission shall submit a report on its evaluation to the European Parliament and to the Council."
+   },
+   "after": {
+    "unit": "c19a99068dc91fe2",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 112(5)",
+    "text": "By 2 August 2028, the Commission shall evaluate the functioning of the AI Office, whether the AI Office has been given sufficient powers and competences to fulfil its tasks, and whether it would be relevant and needed for the proper implementation and enforcement of this Regulation to upgrade the AI Office and its enforcement competences and to increase its resources. The Commission shall submit a report on its evaluation to the European Parliament and to the Council."
+   },
+   "dates_before": [
+    "2028-08-02"
+   ],
+   "dates_after": [
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-112/6",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "13fa09a4f1ebb452",
+    "document": "32024R1689",
+    "locator": "Art. 112(6)",
+    "text": "By 2 August 2028 and every four years thereafter, the Commission shall submit a report on the review of the progress on the development of standardisation deliverables on the energy-efficient development of general-purpose AI models, and asses the need for further measures or actions, including binding measures or actions. The report shall be submitted to the European Parliament and to the Council, and it shall be made public."
+   },
+   "after": {
+    "unit": "167a570f72f3757b",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 112(6)",
+    "text": "By 2 August 2028 and every four years thereafter, the Commission shall submit a report on the review of the progress on the development of standardisation deliverables on the energy-efficient development of general-purpose AI models, and asses the need for further measures or actions, including binding measures or actions. The report shall be submitted to the European Parliament and to the Council, and it shall be made public."
+   },
+   "dates_before": [
+    "2028-08-02"
+   ],
+   "dates_after": [
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-112/7",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "2e52124008735fe6",
+    "document": "32024R1689",
+    "locator": "Art. 112(7)",
+    "text": "By 2 August 2028 and every three years thereafter, the Commission shall evaluate the impact and effectiveness of voluntary codes of conduct to foster the application of the requirements set out in Chapter III, Section 2 for AI systems other than high-risk AI systems and possibly other additional requirements for AI systems other than high-risk AI systems, including as regards environmental sustainability."
+   },
+   "after": {
+    "unit": "9539dfceca323f7d",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 112(7)",
+    "text": "By 2 August 2028 and every three years thereafter, the Commission shall evaluate the impact and effectiveness of voluntary codes of conduct to foster the application of the requirements set out in Chapter III, Section 2 for AI systems other than high-risk AI systems and possibly other additional requirements for AI systems other than high-risk AI systems, including as regards environmental sustainability."
+   },
+   "dates_before": [
+    "2028-08-02"
+   ],
+   "dates_after": [
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-113/s3/c/ii",
+   "line": "ai-act",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "ab2428c7af78fbe9",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 113, subpara. 3, point (c)(ii)",
+    "text": "2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I;"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-112/3",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "92d28ce7fa5140cf",
+    "document": "32024R1689",
+    "locator": "Art. 112(3)",
+    "text": "By 2 August 2029 and every four years thereafter, the Commission shall submit a report on the evaluation and review of this Regulation to the European Parliament and to the Council. The report shall include an assessment with regard to the structure of enforcement and the possible need for a Union agency to resolve any identified shortcomings. On the basis of the findings, that report shall, where appropriate, be accompanied by a proposal for amendment of this Regulation. The reports shall be made public."
+   },
+   "after": {
+    "unit": "33e785ca1a3f40eb",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 112(3)",
+    "text": "By 2 August 2029 and every four years thereafter, the Commission shall submit a report on the evaluation and review of this Regulation to the European Parliament and to the Council. The report shall include an assessment with regard to the structure of enforcement and the possible need for a Union agency to resolve any identified shortcomings. On the basis of the findings, that report shall, where appropriate, be accompanied by a proposal for amendment of this Regulation. The reports shall be made public."
+   },
+   "dates_before": [
+    "2029-08-02"
+   ],
+   "dates_after": [
+    "2029-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-111/2",
+   "line": "ai-act",
+   "status": "changed",
+   "before": {
+    "unit": "ac1d8f63c809b9ea",
+    "document": "32024R1689",
+    "locator": "Art. 111(2)",
+    "text": "Without prejudice to the application of Article 5 as referred to in Article 113(3), point (a), this Regulation shall apply to operators of high-risk AI systems, other than the systems referred to in paragraph 1 of this Article, that have been placed on the market or put into service before 2 August 2026, only if, as from that date, those systems are subject to significant changes in their designs. In any case, the providers and deployers of high-risk AI systems intended to be used by public authorities shall take the necessary steps to comply with the requirements and obligations of this Regulation by 2 August 2030."
+   },
+   "after": {
+    "unit": "5dd443021990dad5",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 111(2)",
+    "text": "Without prejudice to the application of Article 5 as referred to in Article 113, third paragraph, point (a), this Regulation shall apply to operators of high-risk AI systems, other than the systems referred to in paragraph 1 of this Article, that have been placed on the market or put into service before the date of application of Chapter III referred to in Article 113, only if, as from that date, those systems are subject to significant changes in their designs. In any case, the providers and deployers of high-risk AI systems intended to be used by public authorities shall take the necessary steps to comply with the requirements and obligations laid down in this Regulation by 2 August 2030."
+   },
+   "dates_before": [
+    "2026-08-02",
+    "2030-08-02"
+   ],
+   "dates_after": [
+    "2030-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-112/13",
+   "line": "ai-act",
+   "status": "unchanged",
+   "before": {
+    "unit": "650554585fb9ccac",
+    "document": "32024R1689",
+    "locator": "Art. 112(13)",
+    "text": "By 2 August 2031, the Commission shall carry out an assessment of the enforcement of this Regulation and shall report on it to the European Parliament, the Council and the European Economic and Social Committee, taking into account the first years of application of this Regulation. On the basis of the findings, that report shall, where appropriate, be accompanied by a proposal for amendment of this Regulation with regard to the structure of enforcement and the need for a Union agency to resolve any identified shortcomings."
+   },
+   "after": {
+    "unit": "0d5f33f80bc618de",
+    "document": "02024R1689-20260727",
+    "locator": "Art. 112(13)",
+    "text": "By 2 August 2031, the Commission shall carry out an assessment of the enforcement of this Regulation and shall report on it to the European Parliament, the Council and the European Economic and Social Committee, taking into account the first years of application of this Regulation. On the basis of the findings, that report shall, where appropriate, be accompanied by a proposal for amendment of this Regulation with regard to the structure of enforcement and the need for a Union agency to resolve any identified shortcomings."
+   },
+   "dates_before": [
+    "2031-08-02"
+   ],
+   "dates_after": [
+    "2031-08-02"
+   ]
+  },
+  {
+   "clause_key": "rct-45",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "565c47a537523305",
+    "document": "32026R1744",
+    "locator": "Recital 45",
+    "text": "In order to amend certain non-essential elements of Regulations (EU) 2024/1689 and (EU) 2023/1230, the power to adopt acts in accordance with Article 290 of the Treaty on the Functioning of the European Union should be delegated to the Commission in respect of: - limiting the application of specific requirements or obligations laid down in Regulation (EU) 2024/1689 where Union harmonisation legislation listed in Section A of Annex I of that Regulation lays down requirements providing for an equivalent level of protection, - amending the list of codes, categories, and corresponding types of AI systems in Annex XIV of Regulation (EU) 2024/1689, and - amending Annex III of Regulation (EU) 2023/1230 to reflect the relevant requirements of Regulation (EU) 2024/1689. It is of particular importance that the Commission carry out appropriate consultations during its preparatory work, including at expert level, and that those consultations be conducted in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making . In particular, to ensure equal participation in the preparation of delegated acts, the European Parliament and the Council receive all documents at the same time as Member States' experts, and their experts systematically have access to meetings of Commission expert groups dealing with the preparation of delegated acts."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2016-04-13"
+   ]
+  },
+  {
+   "clause_key": "art-1/i41/b",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "85a2d5da1888f2a0",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (41)(b)",
+    "text": "in Section B, the following point is added: '21. Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery and repealing Directive 2006/42/EC of the European Parliament and of the Council and Council Directive 73/361/EEC (OJ L 165, 29.6.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1230/oj).' ;"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2023-06-14"
+   ]
+  },
+  {
+   "clause_key": "art-3/s1/3/a",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "f451eee9eaf2d4d1",
+    "document": "32026R1744",
+    "locator": "Art. 3, subpara. 1, point (3)(a)",
+    "text": "paragraphs 2 and 3 are replaced by the following: '2. The power to adopt delegated acts referred to in Article 6(2) and (11) and Article 7(2), shall be conferred on the Commission for a period of five years from 19 July 2023. The power to adopt delegated acts referred to in Article 8, third paragraph, shall be conferred on the Commission for a period of five years from 27 July 2026. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension no later than three months before the end of each period. 3. The delegation of power referred to in Article 6(2) and (11), Article 7(2) and Article 8, third paragraph, may be revoked at any time by the European Parliament or by the Council. A decision to revoke shall put an end to the delegation of the power specified in that decision. It shall take effect the day following the publication of the decision in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.'"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2023-07-19",
+    "2026-07-27"
+   ]
+  },
+  {
+   "clause_key": "art-1/i37/a",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "0fb0784af7a1b7ce",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (37)(a)",
+    "text": "paragraphs 2 and 3 are replaced by the following: '2. The power to adopt delegated acts referred to in Article 6(6) and (7), Article 7(1) and (3), Article 11(3), Article 43(5) and (6), Article 47(5), Article 51(3), Article 52(4) and Article 53(5) and (6) shall be conferred on the Commission for a period of five years from 1 August 2024. The power to adopt delegated acts referred to in Article 2(13) and Article 30(2) shall be conferred on the Commission for a period of five years from 27 July 2026. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension no later than three months before the end of each period. 3. The delegation of power referred to in Article 2(13), Article 6(6) and (7), Article 7(1) and (3), Article 11(3), Article 30(2), Article 43(5) and (6), Article 47(5), Article 51(3), Article 52(4) and Article 53(5) and (6) may be revoked at any time by the European Parliament or by the Council. A decision of revocation shall put an end to the delegation of power specified in that decision. It shall take effect the day following that of its publication in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.'"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2024-08-01",
+    "2026-07-27"
+   ]
+  },
+  {
+   "clause_key": "rct-1",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "9e807acb5d988823",
+    "document": "52025PC0836",
+    "locator": "Recital 1",
+    "text": "Regulation (EU) 2024/1689 of the European Parliament and of the Council lays down harmonised rules on artificial intelligence (AI) and aims to improve the functioning of the internal market, to promote the uptake of human-centric and trustworthy artificial intelligence, while ensuring a high level of protection of health, safety and fundamental rights, and supporting innovation. Regulation (EU) 2024/1689 entered into force on 1 August 2024. Its provisions enter into application in a staggered manner, with all rules entering into application by 2 August 2027."
+   },
+   "after": {
+    "unit": "4ba3eccde9de2bc1",
+    "document": "32026R1744",
+    "locator": "Recital 1",
+    "text": "Regulation (EU) 2024/1689 of the European Parliament and of the Council lays down harmonised rules on artificial intelligence (AI) and aims to improve the functioning of the internal market, to promote the uptake of human-centric and trustworthy AI, while ensuring a high level of protection of health, safety and fundamental rights and supporting innovation. Regulation (EU) 2024/1689 entered into force on 1 August 2024. The entry into application of its provisions is staggered, with all rules entering into application by 2 August 2027."
+   },
+   "dates_before": [
+    "2024-08-01",
+    "2027-08-02"
+   ],
+   "dates_after": [
+    "2024-08-01",
+    "2027-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-1/i40/a",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "344f0b243289ebe1",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (40)(a)",
+    "text": "point (a) is replaced by the following: '(a) Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026;' ;"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2025-02-02",
+    "2026-12-02"
+   ]
+  },
+  {
+   "clause_key": "rct-47",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "64c9f2d60ee13c91",
+    "document": "32026R1744",
+    "locator": "Recital 47",
+    "text": "The European Data Protection Supervisor and the European Data Protection Board were consulted in accordance with Article 42(1) and (2) of Regulation (EU) 2018/1725 and delivered their joint opinion on 20 January 2026,"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2026-01-20"
+   ]
+  },
+  {
+   "clause_key": "art-1/i40/c",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "83644260c8e813f7",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (40)(c)",
+    "text": "the following point is added: '(d) Articles 102 to 110 shall apply from 27 July 2026.' ;"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2026-07-27"
+   ]
+  },
+  {
+   "clause_key": "rct-18",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "9466994a255f8a1d",
+    "document": "52025PC0836",
+    "locator": "Recital 8",
+    "text": "With a view to ensuring the smooth application and consistency of Regulation (EU) 2024/1689, amendments should be made to it. A technical correction to Article 43(3), first subparagraph, of Regulation (EU) 2024/1689 should be added to align the conformity assessment requirements with the requirements of providers of high-risk AI systems in Article 16 of that Regulation. Moreover, it should be clarified that where a provider of a high-risk AI system is subject to the conformity assessment procedure under Union harmonisation legislation listed in Section A of Annex I to Regulation (EU) 2024/1689, and the conformity assessment extends to compliance of the quality management system of that Regulation and of such Union harmonisation legislation, the provider should be able to include aspects related to quality management systems under that Regulation as part of the quality management systems under such Union harmonisation legislation, in line with Article 17(3) of Regulation (EU) 2024/1689. Article 43(3), second subparagraph, should be amended to clarify that notified bodies which have been notified under the Union harmonisation legislation listed in Section A of Annex I to Regulation (EU) 2024/1689 and which aim to assess high-risk AI systems covered by the Union harmonisation legislation listed in Section A of Annex I to that Regulation, should apply for the designation as a notified body under that Regulation within 18 months from [the entry into application of this Regulation]. This amendment is without prejudice to Article 28 of Regulation (EU) 2024/1689. Moreover, Regulation (EU) 2024/1689 should be amended to clarify that where a high-risk AI system is both covered by the Union harmonisation legislation listed in Section A of Annex I to Regulation (EU) 2024/1689 and falls within one of the use-cases listed in Annex III to that Regulation, the provider should follow the relevant conformity assessment procedure as required under that relevant harmonisation legislation."
+   },
+   "after": {
+    "unit": "8a7d35a4908cf6d2",
+    "document": "32026R1744",
+    "locator": "Recital 18",
+    "text": "With a view to ensuring the smooth application and consistency of Regulation (EU) 2024/1689, amendments should be made to it. A technical correction to Article 43(3), first subparagraph, of Regulation (EU) 2024/1689 should be made to align the conformity assessment requirements with the requirements of providers of high-risk AI systems in Article 16 of that Regulation. Moreover, it should be clarified that where a provider of a high-risk AI system is subject to the conformity assessment procedure under Union harmonisation legislation listed in Section A of Annex I to Regulation (EU) 2024/1689, and the conformity assessment extends to the compliance of the quality management system of that Regulation and of such Union harmonisation legislation, the provider should be able to include aspects related to quality management systems pursuant to that Regulation as part of the quality management systems pursuant to such Union harmonisation legislation, in accordance with Article 17(3) of Regulation (EU) 2024/1689. Article 43(3), second subparagraph, of that Regulation should be amended to clarify that notified bodies which have been notified pursuant to the Union harmonisation legislation listed in Section A of Annex I to Regulation (EU) 2024/1689 and which aim to assess high-risk AI systems covered by the Union harmonisation legislation listed in Section A of Annex I to that Regulation, should have the power to assess the conformity of high-risk AI systems under certain conditions for 18 months from 27 July 2026. This amendment is without prejudice to Article 28 of Regulation (EU) 2024/1689, thus conformity assessment bodies that wish to be designated and notified pursuant to that Regulation can submit an application at any time during and after these 18 months. Moreover, Regulation (EU) 2024/1689 should be amended to clarify that where a high-risk AI system is both covered by the Union harmonisation legislation listed in Section A of Annex I to Regulation (EU) 2024/1689 and falls within one of the use-cases listed in Annex III to that Regulation, the provider should follow the relevant conformity assessment procedure as required under that relevant harmonisation legislation."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2026-07-27"
+   ]
+  },
+  {
+   "clause_key": "art-1/i39/b",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "babb4ee89c794ce2",
+    "document": "52025PC0836",
+    "locator": "Art. 1, point (30)(b)",
+    "text": "the following paragraph 4 is added: '4. Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 February 2027.';"
+   },
+   "after": {
+    "unit": "e9710761ed02b91f",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (39)(b)",
+    "text": "the following paragraph is added: '4. Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026.'"
+   },
+   "dates_before": [
+    "2026-08-02",
+    "2027-02-02"
+   ],
+   "dates_after": [
+    "2026-08-02",
+    "2026-12-02"
+   ]
+  },
+  {
+   "clause_key": "rct-38",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "3123157d7d439a7a",
+    "document": "52025PC0836",
+    "locator": "Recital 20",
+    "text": "To allow sufficient time for providers of generative AI systems subject to the marking obligations laid down in Article 50(2) of Regulation (EU) 2024/1689 to adapt their practices within a reasonable time without disrupting the market, it is appropriate to introduce a transitional period of 6 months for providers who have already placed their systems on the market before the 2 August 2026."
+   },
+   "after": {
+    "unit": "fd91ee39a7236854",
+    "document": "32026R1744",
+    "locator": "Recital 38",
+    "text": "To allow sufficient time for providers of generative AI systems subject to the marking obligations laid down in Article 50(2) of Regulation (EU) 2024/1689 to adapt their practices within a reasonable time without disrupting the market, it is appropriate to introduce a transitional period of four months for providers who have already placed their systems on the market before the 2 August 2026."
+   },
+   "dates_before": [
+    "2026-08-02"
+   ],
+   "dates_after": [
+    "2026-08-02"
+   ]
+  },
+  {
+   "clause_key": "rct-40",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "4d1a50ee67005e91",
+    "document": "52025PC0836",
+    "locator": "Recital 22",
+    "text": "Article 113 of Regulation (EU) 2024/1689 establishes the dates of entry into force and application of that Regulation, notably that the general date of application is 2 August 2026. For the obligations related to high-risk AI systems laid down in Sections 1, 2 and 3 of Chapter III of Regulation (EU) 2024/1689, the delayed availability of standards, common specifications, and alternative guidance and the delayed establishment of national competent authorities lead to challenges that jeopardise those obligation's effective entry into application and that risk to significantly increase implementation costs in a way that does not justify maintaining their initial date of application, namely 2 August 2026. Building on experience, it is appropriate to put in place a mechanism that links the entry into application to the availability of measures in support of compliance with Chapter III, which may include harmonised standards, common specifications, and Commission guidelines. This should be confirmed by the Commission by decision, following which the rules obligations for high-risk AI systems should apply after 6 months as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III and after 12 months as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I to Regulation (EU) 2024/1689. However, this flexibility should only be extended until 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III and until 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I to that Regulation, by which dates those rules should enter into application in any case. The distinction between the entry into application of the rules as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III and Article 6(1) and Annex I to that Regulation is consistent with the difference between the initial dates of application envisaged in Regulation (EU) 2024/1689 and aims to provide the necessary time for adaptation and implementation of the corresponding obligations."
+   },
+   "after": {
+    "unit": "52d74569c9c4e10c",
+    "document": "32026R1744",
+    "locator": "Recital 40",
+    "text": "Article 113 of Regulation (EU) 2024/1689 establishes the dates of entry into force and application of that Regulation, in particular that the general date of application is 2 August 2026. For the obligations related to high-risk AI systems laid down in Sections 1, 2 and 3 of Chapter III of Regulation (EU) 2024/1689, the delayed availability of standards, common specifications, and alternative guidance and the delayed establishment of national competent authorities lead to challenges that jeopardise the effective entry into application of those obligations and that risk a significant increase in implementation costs in a way that does not justify maintaining their initial date of application, namely 2 August 2026. Therefore, it is appropriate that the date of application of Sections 1, 2 and 3 of Chapter III is set to 2 December 2027 for AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and to 2 August 2028 for AI systems classified as high-risk pursuant to Article 6(1) and Annex I. The distinction between the entry into application of the rules as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III and Article 6(1) and Annex I to that Regulation is consistent with the difference between the initial dates of application envisaged in Regulation (EU) 2024/1689 and aims to provide the necessary time for adaptation and implementation of the corresponding obligations. The timely availability of support instruments, including guidance, relevant standards, common specifications and codes of practice is important in order to facilitate compliance and reduce the risk of divergent interpretation and uneven application of the rules across Member States. In order to ensure legal certainty and to avoid further delays in the application of Regulation (EU) 2024/1689, the Commission should ensure that measures in support of compliance with regard to Chapter III, Sections 1, 2, and 3 of that Regulation are in place in due time to ensure timely and effective implementation of the necessary provisions."
+   },
+   "dates_before": [
+    "2026-08-02",
+    "2026-08-02",
+    "2027-12-02",
+    "2028-08-02"
+   ],
+   "dates_after": [
+    "2026-08-02",
+    "2026-08-02",
+    "2027-12-02",
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-1/i36/b",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "0472e975f2568082",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (36)(b)",
+    "text": "in the first subparagraph, the following point is added: '(g) the practical implementation of Article 8(2), Article 9(10) and Article 17(3) in accordance with the principle of complementarity and proportionality, with a view to ensuring consistency, avoiding duplication and minimising additional burdens when complying with the requirements of this Regulation and the requirements of the Union harmonisation legislation listed in Section A of Annex I; such guidelines shall be published by 1 August 2027.' ;"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-08-01"
+   ]
+  },
+  {
+   "clause_key": "rct-37",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "c7637c4dcfc283c5",
+    "document": "32026R1744",
+    "locator": "Recital 37",
+    "text": "The requirements for high-risk AI systems laid down in Regulation (EU) 2024/1689 address specific risks inherent to AI systems, including bias, unpredictable model behaviour, poor robustness or accuracy, vulnerabilities to attacks by third parties, and a lack of transparency of the AI system. By addressing AI-specific risks, that Regulation complements the requirements laid down in Union harmonisation legislation listed in Annex I to that Regulation, without duplicating them. Regulation (EU) 2024/1689 provides mechanisms for economic operators to minimise the compliance burden. In particular, Article 8(2) on the interplay with the sectoral legislation, Article 9(10) on risk management and Article 17(3) on quality management, allow economic operators to integrate, when necessary and appropriate, an assessment of AI-specific risks into existing risk and quality management systems. Article 40 of Regulation (EU) 2024/1689 further requires the Commission to specify that harmonised standards developed pursuant to that Regulation are to be consistent with standards developed pursuant to the Union harmonisation legislation listed in Annex I to that Regulation. The Commission should provide guidelines to assist economic operators of high-risk AI systems covered in Annex I to Regulation (EU) 2024/1689 in complying with that Regulation, including by providing guidance on the application of Article 8(2), Article 9(10) and Article 17(3) of that Regulation as mechanisms to minimise the compliance burden, in line with principles of complementarity and proportionality. Those guidelines should be published, at the latest, by 1 August 2027."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-08-01"
+   ]
+  },
+  {
+   "clause_key": "art-1/i22/a",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "fb4df7d3d6211783",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (22)(a)",
+    "text": "in paragraph 1, the first subparagraph is replaced by the following: '1. Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027. That sandbox may also be established jointly with the competent authorities of other Member States. The Commission may provide technical support, advice and tools for the establishment and operation of AI regulatory sandboxes.'"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-1/i3",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "894d42aaae44e7a8",
+    "document": "52025PC0836",
+    "locator": "Art. 1, point (2)",
+    "text": "in Article 2, paragraph 2 is replaced by the following: '2. For AI systems classified as high-risk AI systems in accordance with Article 6(1) related to products covered by the Union harmonisation legislation listed in Section B of Annex I, only Article 6(1), Article 60a, Articles 102 to 109 and Articles 111 and 112 shall apply. Article 57 shall apply only in so far as the requirements for high-risk AI systems under this Regulation have been integrated in that Union harmonisation legislation.;"
+   },
+   "after": {
+    "unit": "7c0d2ad711397bda",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (3)",
+    "text": "in Article 2, the following paragraph is added: '13. For high-risk AI systems referred to in Article 6(1), the application of specific requirements or obligations laid down in Articles 9 to 15 and 17 to 25 may be limited, where and to the extent that: (a) Union harmonisation legislation listed in Section A of Annex I lays down requirements or obligations providing an equivalent or higher level of protection of health, safety or fundamental rights as the requirement or obligation concerned; and (b) such limitation does not reduce the overall level of protection provided for by this Regulation. By 2 August 2027, the Commission shall adopt delegated acts in accordance with Article 97 in order to supplement this Regulation by specifying the high-risk AI systems concerned, the requirements or obligations that may be limited, the conditions under which such limitation applies, and the scope of the limitation.'"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-1/i30",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "96cfd252f5cc44b8",
+    "document": "52025PC0836",
+    "locator": "Art. 1, point (24)",
+    "text": "in Article 72, paragraph 3 is replaced by the following: '3. The post-market monitoring system shall be based on a post-market monitoring plan. The post-market monitoring plan shall be part of the technical documentation referred to in Annex IV. The Commission shall adopt guidance on the post-market monitoring plan.';"
+   },
+   "after": {
+    "unit": "2e04727f53c79c75",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (30)",
+    "text": "in Article 72, paragraph 3 is replaced by the following: '3. The post-market monitoring system shall be based on a post-market monitoring plan. The post-market monitoring plan shall be part of the technical documentation referred to in Annex IV. The Commission, taking utmost account of the opinion of the Board, shall adopt guidance, including a template, on the post-market monitoring plan by 2 September 2027.'"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-09-02"
+   ]
+  },
+  {
+   "clause_key": "rct-41",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "a509a759e9c1b68f",
+    "document": "52025PC0836",
+    "locator": "Recital 23",
+    "text": "In light of the objective to reduce implementation challenges for citizens, businesses and public administrations, it is essential that harmonised conditions for the implementation of certain rules are adopted only where strictly necessary. For that purpose, it is appropriate to remove certain empowerments bestowed on the Commission to adopt such harmonised conditions by means of implementing acts in cases where those conditions are not met. Regulation (EU) 2024/1689 should therefore be amended to remove the empowerments conferred on the Commission in Article 50(7), Article 56(6), and Article 72(3) thereof to adopt implementing acts. The removal of the empowerment to adopt a harmonised template for a post-market monitoring plan in Article 72(3) of Regulation (EU) 2024/1689 has as an additional benefit that it will offer more flexibility for providers of high-risk AI systems to put in place a system for post-market monitoring that is tailored to their organisation. At the same time, recognising the need to offer clarity how providers of high-risk AI systems are required to comply, the Commission should be required to publish guidance."
+   },
+   "after": {
+    "unit": "15ec2a476891f7a6",
+    "document": "32026R1744",
+    "locator": "Recital 41",
+    "text": "In light of the objective to reduce implementation challenges for citizens, businesses and public administrations, it is essential that harmonised conditions for the implementation of certain rules are adopted only where strictly necessary. For that purpose, it is appropriate to remove certain empowerments bestowed on the Commission to adopt such harmonised conditions by means of implementing acts in cases where that is not the case. Article 50(7), Article 56(6), and Article 72(3) of Regulation (EU) 2024/1689 should therefore be amended to remove the empowerments conferred on the Commission to adopt implementing acts. Given that the codes of practice referred to in Article 50(7) and Article 56(6) have limited legal effect, and in particular do not grant a presumption of conformity, it is not strictly necessary for these codes to be approved by an implementing act. Providers should be able to rely, pursuant to Article 53(4) and Article 54(2) of Regulation (EU) 2024/1689, on codes of practice assessed as adequate pursuant to Article 56(6) thereof. The removal of the empowerment to adopt a harmonised template for a post-market monitoring plan in Article 72(3) of Regulation (EU) 2024/1689 has the additional benefit of offering more flexibility for providers of high-risk AI systems to put in place a system for post-market monitoring that is tailored to their organisation. At the same time, recognising the need to offer clarity regarding how providers of high-risk AI systems are required to comply with their obligation set out in Article 72(1) of Regulation (EU) 2024/1689, the Commission should be required to publish guidance, including a voluntary template, on the post-market monitoring plan by 2 September 2027."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-09-02"
+   ]
+  },
+  {
+   "clause_key": "art-1/i31/a",
+   "line": "omnibus-ai",
+   "status": "removed",
+   "before": {
+    "unit": "eafb83cb65f64305",
+    "document": "52025PC0836",
+    "locator": "Art. 1, point (31)(a)",
+    "text": "in the third paragraph, point (d) is added: '(d) Chapter III, Sections 1, 2, and 3, shall apply following the adoption of a decision of the Commission confirming that adequate measures in support of compliance with Chapter III are available, from the following dates: (i) 6 months after the adoption of that decision as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and (ii) 12 months after the adoption of the decision as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I. In the absence of the adoption of the decision within the meaning of subparagraph 1, or where the dates below are earlier than those that follow the adoption of that decision, Chapter III, Sections 1, 2, and 3, shall apply: (i) on 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and (ii) on 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I.';"
+   },
+   "after": null,
+   "dates_before": [
+    "2027-12-02",
+    "2028-08-02"
+   ],
+   "dates_after": []
+  },
+  {
+   "clause_key": "art-1/i40/b",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "8ef6577d811d1ce8",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (40)(b)",
+    "text": "point (c) is replaced by the following: '(c) Chapter III, Sections 1, 2, and 3, with the exception of Article 6(5), shall apply from: (i) 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and (ii) 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I;' ;"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2027-12-02",
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-1/i19",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "22db8fbcd517bd1d",
+    "document": "52025PC0836",
+    "locator": "Art. 1, point (13)",
+    "text": "in Article 43, paragraph 3 is replaced by the following: 'For high-risk AI systems covered by the Union harmonisation legislation listed in Section A of Annex I, the provider of the system shall follow the relevant conformity assessment procedure as required under the relevant Union harmonisation legislation. The requirements set out in Section 2 of this Chapter shall apply to those high-risk AI systems and shall be part of that assessment. Assessment of the quality management system set out in Article 17 and Annex VII shall also apply. For the purposes of that conformity assessment, notified bodies which have been notified under the Union harmonisation legislation listed in Section A of Annex I shall have the power to assess the conformity of high-risk AI systems with the requirements set out in Section 2, provided that the compliance of those notified bodies with the requirements laid down in Article 31(4), (5), (10) and (11) has been assessed in the context of the notification procedure under the relevant Union harmonisation legislation. Without prejudice to Article 28, such notified bodies which have been notified under the Union harmonisation legislation in Section A of Annex I, shall apply for designation in accordance with Section 4 at the latest [18 months from the entry into application of this Regulation]. Where Union harmonisation legislation listed in Section A of Annex I provides the product manufacturer with an option to opt out from a third-party conformity assessment, provided that that manufacturer has applied harmonised standards covering all the relevant requirements, that manufacturer may use that option only if it has also applied harmonised standards or, where applicable, common specifications referred to in Article 41, covering all requirements set out in Section 2 of this Chapter. Where a high-risk AI system is both covered by the Union harmonisation legislation listed in Section A of Annex I and it falls within one of the categories listed in Annex III, the provider of the system shall follow the relevant conformity assessment procedure as required under the relevant Union harmonisation legislation listed in Section A of Annex I.';"
+   },
+   "after": {
+    "unit": "c7bd910fe68363e9",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (19)",
+    "text": "in Article 43, paragraph 3 is replaced by the following: '3. For high-risk AI systems covered by the Union harmonisation legislation listed in Section A of Annex I, the provider of the system shall follow the relevant conformity assessment procedure as required in accordance with the relevant Union harmonisation legislation. The requirements set out in Section 2 of this Chapter shall apply to those high-risk AI systems and shall be part of that assessment. Assessment of the quality management system set out in Article 17 shall also be undertaken, and points 3, 4.3, 4.4. and 4.5, the fifth paragraph of point 4.6 and point 5 of Annex VII shall apply. For the purposes of that conformity assessment, notified bodies which have been notified under the Union harmonisation legislation listed in Section A of Annex I shall have the power to assess the conformity of high-risk AI systems with the requirements set out in Section 2 of this Chapter, provided that the compliance of those notified bodies with the requirements laid down in Article 31(4), (5), (10) and (11) has been assessed in the context of the notification procedure in accordance with the relevant Union harmonisation legislation, which is evidenced through the assessment as part of the existing notification. Without prejudice to Article 28, such notified bodies which have been notified under the Union harmonisation legislation in Section A of Annex I, shall apply for designation in accordance with Section 4 of this Chapter by 28 January 2028. Where Union harmonisation legislation listed in Section A of Annex I provides the product manufacturer with an option to rely on a conformity assessment that does not involve a third-party, provided that that manufacturer has applied harmonised standards to ensure compliance with all the relevant requirements, that manufacturer may use that option only if it has also applied harmonised standards or, where applicable, common specifications referred to in Article 41, covering all requirements set out in Section 2 of this Chapter. The classification of a product as a high-risk AI system in accordance with Article 6(1) does not affect the choice of the conformity assessment procedure provided to the manufacturers of products covered by Union harmonisation legislation listed in Section A of Annex I, including, where applicable, an option to rely on harmonised standards. The manufacturers of such products are not required to choose a conformity assessment procedure involving third-party conformity assessment only because the product includes a high-risk AI system as a safety component, if this is not required by the Union harmonisation legislation listed in Section A of Annex I. Where a high-risk AI system is both covered by the Union harmonisation legislation listed in Section A of Annex I and it falls within one of the categories listed in Annex III, the provider of that system shall follow the relevant conformity assessment procedure as required pursuant to the relevant Union harmonisation legislation listed in Section A of Annex I.'"
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2028-01-28"
+   ]
+  },
+  {
+   "clause_key": "art-3/s1/1",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "59a636adcf349210",
+    "document": "32026R1744",
+    "locator": "Art. 3, subpara. 1, point (1)",
+    "text": "in Article 8, the following paragraphs are added: 'The Commission shall adopt delegated acts in accordance with Article 47 of this Regulation to amend Annex III to this Regulation by adding health and safety requirements in respect of Artificial Intelligence (AI) systems that are classified as high-risk pursuant to Article 6(1) of Regulation (EU) 2024/1689 of the European Parliament and of the Council due to the fact that they are a safety component in a product covered by this Regulation, or they are themselves a product covered by this Regulation. Those requirements shall ensure that the relevant requirements set out in Chapter III, Section 2, and Articles 17, 19, 72 and 73 of Regulation (EU) 2024/1689 are reflected. When adopting the delegated acts referred to in the third paragraph, the Commission shall take into account the objectives of Regulation (EU) 2024/1689 and ensure a level of protection consistent with that Regulation. Those delegated acts shall apply by 2 August 2028."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "rct-42",
+   "line": "omnibus-ai",
+   "status": "added",
+   "before": null,
+   "after": {
+    "unit": "093290d15dd3e867",
+    "document": "32026R1744",
+    "locator": "Recital 42",
+    "text": "The use of artificial intelligence in machinery can help foster innovation and improve the efficiency of those machines. The application of Regulation (EU) 2023/1230 of the European Parliament and of the Council and Regulation (EU) 2024/1689 might lead to overlaps. At the same time, it is important to ensure a level of protection with regard to risks related to the use of artificial intelligence in machinery that is consistent with the level of protection provided in Regulation (EU) 2024/1689 with regard to high-risk AI systems. Given the specific nature of machinery and the machinery sector, and in order to address the need to simplify the regulatory framework for AI-enabled machinery, it is appropriate to move to a sectoral approach by moving Regulation (EU) 2023/1230 from Section A to Section B of Annex I to Regulation (EU) 2024/1689. Accordingly, first, the application of Regulation (EU) 2024/1689 to those machines should be limited to the provisions referred to in Article 2(2) of that Regulation. The reference to Directive 2006/42/EC should be moved from Section A to Section B of Annex I to Regulation (EU) 2024/1689 and updated so as to refer to Regulation (EU) 2023/1230. Second, it is crucial to ensure that Regulation (EU) 2023/1230 incorporates essential health and safety requirements for high-risk AI systems classified pursuant to Article 6(1) of Regulation (EU) 2024/1689 and used as a safety component in machinery or high-risk AI systems constituting machinery that ensure a level of protection consistent with Regulation (EU) 2024/1689. To that end, the Commission should be required to adopt delegated acts amending Annex III to Regulation (EU) 2023/1230 in order to reflect the relevant requirements set out in Chapter III, Section 2, and Articles 17, 19, 72 and 73 of Regulation (EU) 2024/1689. To avoid a legal gap and ensure alignment with the entry into application of the relevant high-risk AI system rules set out in Regulation (EU) 2024/1689, those delegated acts should apply by 2 August 2028. For the same reasons, manufacturers should be free to rely on harmonised standards or common specifications referenced or adopted pursuant to Regulation (EU) 2024/1689 that cover the relevant essential requirements for the presumption of conformity within the meaning of Article 20 of Regulation (EU) 2023/1230 until harmonised standards or common specifications regarding AI are referenced or adopted pursuant to Regulation (EU) 2023/1230."
+   },
+   "dates_before": [],
+   "dates_after": [
+    "2028-08-02"
+   ]
+  },
+  {
+   "clause_key": "art-1/i39/a",
+   "line": "omnibus-ai",
+   "status": "changed",
+   "before": {
+    "unit": "c9105f60c5fecc88",
+    "document": "52025PC0836",
+    "locator": "Art. 1, point (30)(a)",
+    "text": "paragraph 2 is replaced by the following: '2. Without prejudice to the application of Article 5 as referred to in Article 113(3), third paragraph, point (a), this Regulation shall apply to operators of high-risk AI systems, other than the systems referred to in paragraph 1 of this Article, that have been placed on the market or put into service before the date of application of Chapter III and corresponding obligations referred to in Article 113, only if, as from that date, those systems are subject to significant changes in their designs. In any case, the providers and deployers of high-risk AI systems intended to be used by public authorities shall take the necessary steps to comply with the requirements and obligations laid down in this Regulation by 2 August 2030.';"
+   },
+   "after": {
+    "unit": "f0d26e3ed761924b",
+    "document": "32026R1744",
+    "locator": "Art. 1, point (39)(a)",
+    "text": "paragraph 2 is replaced by the following: '2. Without prejudice to the application of Article 5 as referred to in Article 113, third paragraph, point (a), this Regulation shall apply to operators of high-risk AI systems, other than the systems referred to in paragraph 1 of this Article, that have been placed on the market or put into service before the date of application of Chapter III referred to in Article 113, only if, as from that date, those systems are subject to significant changes in their designs. In any case, the providers and deployers of high-risk AI systems intended to be used by public authorities shall take the necessary steps to comply with the requirements and obligations laid down in this Regulation by 2 August 2030.'"
+   },
+   "dates_before": [
+    "2030-08-02"
+   ],
+   "dates_after": [
+    "2030-08-02"
+   ]
+  }
+ ]
+}

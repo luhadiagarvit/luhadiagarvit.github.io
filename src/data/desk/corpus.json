@@ -1,0 +1,70 @@
+{
+ "schema": 1,
+ "generated": "2026-11-24T02:54:28.488679Z",
+ "lines": [
+  {
+   "id": "ai-act",
+   "title": "AI Act",
+   "documents": [
+    "32024R1689",
+    "02024R1689-20260727"
+   ]
+  },
+  {
+   "id": "omnibus-ai",
+   "title": "Digital Omnibus on AI",
+   "documents": [
+    "52025PC0836",
+    "ST-7322-2026-INIT",
+    "32026R1744"
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "id": "32024R1689",
+   "line": "ai-act",
+   "label": "AI Act, as adopted",
+   "date": "2024-07-12",
+   "kind": "act",
+   "parsed": true,
+   "human_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  },
+  {
+   "id": "02024R1689-20260727",
+   "line": "ai-act",
+   "label": "AI Act, as amended (consolidated 27 July 2026)",
+   "date": "2026-07-27",
+   "kind": "consolidated",
+   "parsed": true,
+   "human_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"
+  },
+  {
+   "id": "52025PC0836",
+   "line": "omnibus-ai",
+   "label": "Digital Omnibus on AI, Commission proposal",
+   "date": "2025-11-19",
+   "kind": "proposal",
+   "parsed": true,
+   "human_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0836"
+  },
+  {
+   "id": "ST-7322-2026-INIT",
+   "line": "omnibus-ai",
+   "label": "Digital Omnibus on AI, Council mandate",
+   "date": "2026-03-13",
+   "kind": "council",
+   "parsed": false,
+   "human_url": "https://data.consilium.europa.eu/doc/document/ST-7322-2026-INIT/en/pdf"
+  },
+  {
+   "id": "32026R1744",
+   "line": "omnibus-ai",
+   "label": "Digital Omnibus on AI, as adopted",
+   "date": "2026-07-24",
+   "kind": "amending-act",
+   "parsed": true,
+   "human_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+  }
+ ]
+}
