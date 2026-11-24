@@ -1012,3 +1012,8 @@
 .desk-provisions__key { color: var(--color-muted); }
 .desk-badge { margin-left: 0.5rem; padding: 0 0.4rem; border: 1px solid var(--color-rule); font-size: 0.75em; }
 @media print { .desk-switcher { display: none; } .desk-panel[hidden] { display: block; } }
+.desk-dateblock { margin: 0 0 1.25rem; padding-left: 0.75rem; border-left: 2px solid var(--color-rule); }
+.desk-dateblock__head { margin: 0 0 0.5rem; font-weight: 600; }
+.desk-daterec { margin: 0 0 0.75rem; }
+.desk-daterec__dates { margin: 0 0 0.25rem; }
+.desk-digest section { margin-bottom: 2rem; }

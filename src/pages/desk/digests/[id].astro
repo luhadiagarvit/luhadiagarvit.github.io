@@ -1,0 +1,16 @@
+---
+import DigestView from "@/components/desk/DigestView.astro";
+import PageLayout from "@/layouts/Base.astro";
+import { getDigests } from "@/utils/desk/data";
+
+export function getStaticPaths() {
+	return getDigests().map((digest) => ({ params: { id: digest.id }, props: { digest } }));
+}
+const { digest } = Astro.props;
+const meta = { title: `Desk digest ${digest.id}`, description: `Desk digest ${digest.id}` };
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-4 text-2xl">Desk digest {digest.id}</h1>
+	<DigestView digest={digest} />
+</PageLayout>

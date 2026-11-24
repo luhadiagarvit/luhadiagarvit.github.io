@@ -1,0 +1,57 @@
+---
+import { getUnit, unitHref } from "@/utils/desk/data";
+import type { ProseResult } from "@/utils/desk/types";
+
+interface Props {
+	prose: ProseResult;
+}
+const { prose } = Astro.props;
+const LABELS: Record<string, string> = {
+	uncited: "no citation",
+	"unknown-unit": "unknown source",
+	"quote-mismatch": "quote did not match",
+	"unsupported-number": "number not in source",
+	evaluative: "opinion word",
+};
+const withheld = Object.entries(prose.withheld).filter(([, n]) => n > 0);
+const n = Object.values(prose.withheld).reduce((a, b) => a + b, 0);
+const cites = (units: string[]) =>
+	units
+		.map((id) => getUnit(id))
+		.filter((u) => !!u)
+		.map((u) => ({ u: u!, href: unitHref(u!, "") }));
+---
+
+<div class="desk-prose">
+	{
+		prose.status === "ok" ? (
+			<>
+				<p class="desk-note">Drafted by a model. Every sentence was checked against the text it cites; {n} withheld.</p>
+				<p>
+					{prose.sentences.map((s) => (
+						<>
+							{s.text}
+							<sup>
+								{cites(s.citations.map((c) => c.unit)).map(({ u, href }, i) => (
+									<>
+										{i > 0 && " "}
+										<a class="cactus-link" href={href}>{u.locator}</a>
+									</>
+								))}
+							</sup>{" "}
+						</>
+					))}
+				</p>
+			</>
+		) : (
+			<p>No written summary this run.</p>
+		)
+	}
+	{
+		n > 0 && (
+			<p class="desk-note">
+				Withheld: {withheld.map(([k, c]) => `${LABELS[k] ?? k} (${c})`).join(", ")}
+			</p>
+		)
+	}
+</div>

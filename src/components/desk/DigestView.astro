@@ -1,0 +1,73 @@
+---
+import { documentById, getProvisions } from "@/utils/desk/data";
+import type { Digest } from "@/utils/desk/types";
+import DateList from "./DateList.astro";
+import ProseBlock from "./ProseBlock.astro";
+
+interface Props {
+	digest: Digest;
+	level?: 2 | 3;
+}
+const { digest, level = 2 } = Astro.props;
+const dateRecords = digest.items.filter((i) => i.kind === "date_change" && i.date_record).map((i) => i.date_record!);
+const changed = digest.items.filter((i) => i.kind === "changed_provision");
+const added = digest.items.filter((i) => i.kind === "new_document");
+const title = (line: string, key: string | null) =>
+	getProvisions(line).find((p) => p.key === key)?.title ?? "";
+const Hn = `h${level}` as "h2" | "h3";
+const m = digest.manifest;
+---
+
+<div class="desk-digest">
+	<ProseBlock prose={digest.prose} />
+	{
+		dateRecords.length > 0 && (
+			<section>
+				<Hn class="title mb-3 text-xl">Date changes</Hn>
+				<DateList records={dateRecords} level={(level + 1) as 2 | 3} />
+			</section>
+		)
+	}
+	{
+		changed.length > 0 && (
+			<section>
+				<Hn class="title mb-3 text-xl">Changed provisions</Hn>
+				<ul class="desk-provisions">
+					{changed.map((i) => (
+						<li>
+							<a class="cactus-link" href={`/desk/${i.line}/${i.provision}/`}>{i.provision}</a>{" "}
+							<span class="desk-provisions__key">{title(i.line, i.provision)}</span>
+							<span class="desk-badge">
+								{i.pairs.filter((p) => p.status !== "unchanged").length} changed
+							</span>
+						</li>
+					))}
+				</ul>
+			</section>
+		)
+	}
+	{
+		added.length > 0 && (
+			<section>
+				<Hn class="title mb-3 text-xl">New documents</Hn>
+				<ul class="desk-provisions">
+					{added.map((i) => (
+						<li>
+							<a class="cactus-link" href={`/desk/${i.line}/`}>
+								{(i.document && documentById(i.document)?.label) ?? i.document}
+							</a>
+						</li>
+					))}
+				</ul>
+			</section>
+		)
+	}
+	{
+		digest.coverage_gaps.map((g) => (
+			<p class="desk-note">Not reached this run: {g.source} ({g.reason})</p>
+		))
+	}
+	<p class="desk-note">
+		Generated {m.generated}, code revision {m.code_rev}, model {m.model ?? "none"}.
+	</p>
+</div>

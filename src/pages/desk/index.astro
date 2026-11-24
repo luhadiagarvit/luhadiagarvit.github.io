@@ -1,20 +1,36 @@
 ---
+import DigestView from "@/components/desk/DigestView.astro";
 import PageLayout from "@/layouts/Base.astro";
-import { getCorpus, getDigests, getProvisions, getUnits } from "@/utils/desk/data";
+import { getCorpus, getDigests } from "@/utils/desk/data";
 
 const corpus = getCorpus();
-const totalUnits = corpus.documents.reduce((n, d) => n + getUnits(d.id).length, 0);
-const perLine = corpus.lines.map((l) => ({ id: l.id, count: getProvisions(l.id).length }));
-const digests = getDigests();
-const meta = { title: "desk", description: "desk (temporary index)" };
+const latest = getDigests()[0];
+const meta = { title: "Desk", description: "Tracking changes to EU AI legislation, clause by clause." };
 ---
 
 <PageLayout meta={meta}>
-	<h1 class="title mb-4 text-2xl">desk</h1>
-	<ul>
-		<li>documents: <span id="n-docs">{corpus.documents.length}</span></li>
-		<li>units: <span id="n-units">{totalUnits}</span></li>
-		{perLine.map((l) => <li>provisions in {l.id}: {l.count}</li>)}
-		<li>digests: <span id="n-digests">{digests.length}</span></li>
-	</ul>
+	<h1 class="title mb-4 text-2xl">Desk</h1>
+	<div class="mb-6">
+		<p class="mb-2">
+			Desk compares the texts of EU AI legislation, clause by clause, and records what changed between them.
+			Every change shown here is computed from the published texts; where a sentence was drafted by a model,
+			it is marked as such and checked against its sources.
+		</p>
+		<ul>
+			{corpus.lines.map((l) => <li><a class="cactus-link" href={`/desk/${l.id}/`}>{l.title}</a></li>)}
+			<li><a class="cactus-link" href="/desk/dates/">Dates</a></li>
+			<li><a class="cactus-link" href="/desk/search/">Search</a></li>
+			<li><a class="cactus-link" href="/desk/method/">Method</a></li>
+		</ul>
+	</div>
+	{
+		latest && (
+			<>
+				<h2 class="title mb-3 text-xl">
+					Latest digest: <a class="cactus-link" href={`/desk/digests/${latest.id}/`}>{latest.id}</a>
+				</h2>
+				<DigestView digest={latest} level={3} />
+			</>
+		)
+	}
 </PageLayout>

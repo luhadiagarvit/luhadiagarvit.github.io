@@ -1,0 +1,80 @@
+---
+import { getUnit, unitHref } from "@/utils/desk/data";
+import { formatDate, groupDates, opsFor, STATUS_LABEL, STATUS_ORDER } from "@/utils/desk/dates";
+import type { ClauseRef, DateRecord } from "@/utils/desk/types";
+import Cite from "./Cite.astro";
+import Redline from "./Redline.astro";
+
+interface Props {
+	records: DateRecord[];
+	level?: 2 | 3;
+}
+const { records, level = 2 } = Astro.props;
+const H = `h${level + 1}` as "h3" | "h4";
+const groups = groupDates(records);
+const list = (d: string[]) => (d.length ? d.map(formatDate).join(", ") : "none");
+const ref = (c: ClauseRef | null, line: string) => {
+	const u = c ? getUnit(c.unit) : undefined;
+	return c && u ? { c, u, href: unitHref(u, line) } : undefined;
+};
+---
+
+{
+	STATUS_ORDER.filter((s) => groups[s].length > 0).map((s) => (
+		<section class="desk-dategroup">
+			{level === 2 ? (
+				<h2 class="title mb-3 text-xl">{STATUS_LABEL[s]} ({groups[s].length})</h2>
+			) : (
+				<h3 class="title mb-3 text-lg">{STATUS_LABEL[s]} ({groups[s].length})</h3>
+			)}
+			{groups[s].map((b) => (
+				<article class="desk-dateblock">
+					<H class="desk-dateblock__head">{b.heading}</H>
+					{b.records.map((r) => {
+						const before = ref(r.before, r.line);
+						const after = ref(r.after, r.line);
+						const ops = r.before && r.after ? opsFor(r.line, r.before.unit, r.after.unit) : undefined;
+						return (
+							<div class="desk-daterec">
+								<p class="desk-daterec__dates">
+									<span class="desk-badge">{STATUS_LABEL[r.status]}</span>
+									{r.status === "unchanged" ? (
+										<span>{list(r.dates_after)}</span>
+									) : (
+										<span>
+											{list(r.dates_before)} <span aria-hidden="true">to</span> {list(r.dates_after)}
+										</span>
+									)}
+								</p>
+								{r.status === "changed" && ops && <Redline ops={ops} />}
+								{r.status === "changed" && !ops && (
+									<>
+										{before && (
+											<p class="desk-note">
+												Before: {before.c.text} <a class="cactus-link" href={before.href}>{before.c.locator}</a>
+											</p>
+										)}
+										{after && (
+											<p class="desk-note">
+												After: {after.c.text} <a class="cactus-link" href={after.href}>{after.c.locator}</a>
+											</p>
+										)}
+									</>
+								)}
+								{r.status !== "changed" && (after ?? before) && (
+									<p class="desk-unit__text">{(after ?? before)!.c.text}</p>
+								)}
+								{(after?.u ?? before?.u) && (
+									<p>
+										<a class="cactus-link" href={(after ?? before)!.href}>{(after ?? before)!.c.locator}</a>{" "}
+										<Cite unit={(after?.u ?? before?.u)!} />
+									</p>
+								)}
+							</div>
+						);
+					})}
+				</article>
+			))}
+		</section>
+	))
+}

@@ -1,0 +1,16 @@
+---
+import DateList from "@/components/desk/DateList.astro";
+import PageLayout from "@/layouts/Base.astro";
+import { getDates } from "@/utils/desk/data";
+
+const meta = { title: "Dates", description: "Dates in the AI Act and the proposed amendments, and how they moved." };
+---
+
+<PageLayout meta={meta}>
+	<h1 class="title mb-4 text-2xl">Dates</h1>
+	<p class="mb-6">
+		Every date found in the AI Act clauses, grouped by what happened to it between the adopted text and the
+		current one. Clauses that were split into sub-points are shown together.
+	</p>
+	<DateList records={getDates()} />
+</PageLayout>
