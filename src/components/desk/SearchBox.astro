@@ -60,10 +60,16 @@ const lines = getCorpus().lines;
 			status.textContent = msg;
 		};
 		const count = (n: number) => (n === 0 ? "No results." : n === 1 ? "1 result." : `${n} results.`);
-		// Only links into this site: a root-relative path (not "//host") or the site's own origin.
-		const safeHref = (href: string) =>
-			(href.startsWith("/") && !href.startsWith("//") && !href.startsWith("/\\")) ||
-			href.startsWith("https://luhadiagarvit.me/");
+		// Only links into this site: resolve first (browsers strip tabs and fold backslashes), then
+		// compare the origin with this page's or the site's own.
+		const safeHref = (href: string) => {
+			try {
+				const { origin } = new URL(href, location.href);
+				return origin === location.origin || origin === "https://luhadiagarvit.me";
+			} catch {
+				return false;
+			}
+		};
 		// Consolidated texts mark a deleted passage with a row of dashes.
 		const isPlaceholder = (text: string) => text.trim() !== "" && /^[\s\-\u2010-\u2015]+$/.test(text);
 

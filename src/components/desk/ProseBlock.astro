@@ -1,5 +1,5 @@
 ---
-import { getUnit, unitHref } from "@/utils/desk/data";
+import { documentById, getUnit, provisionHref, provisionOfUnit } from "@/utils/desk/data";
 import type { ProseResult, Unit } from "@/utils/desk/types";
 
 interface Props {
@@ -15,11 +15,19 @@ const LABELS: Record<string, string> = {
 };
 const withheld = Object.entries(prose.withheld).filter(([, n]) => n > 0);
 const n = Object.values(prose.withheld).reduce((a, b) => a + b, 0);
+// A cited unit missing from the provisions index falls back to its own document's line;
+// if that is unknown too, the citation is shown without a link.
+const hrefOf = (u: Unit): string | null => {
+	const hit = provisionOfUnit(u.id);
+	const line = hit?.line ?? documentById(u.document_id)?.line;
+	if (!line) return null;
+	return `${provisionHref(line, hit?.provision ?? u.provision)}#u-${u.id}`;
+};
 const cites = (units: string[]) =>
 	units
 		.map((id) => getUnit(id))
 		.filter((u): u is Unit => !!u)
-		.map((u) => ({ u, href: unitHref(u, "") }));
+		.map((u) => ({ u, href: hrefOf(u) }));
 ---
 
 <div class="desk-prose">
@@ -36,7 +44,7 @@ const cites = (units: string[]) =>
 							<>
 								{s.text}
 								{refs.length > 0 && (
-									<sup class="desk-prose__cites">{refs.map(({ u, href }, i) => (<>{i > 0 && "; "}<a class="desk-link" href={href}>{u.locator}</a></>))}</sup>
+									<sup class="desk-prose__cites">{refs.map(({ u, href }, i) => (<>{i > 0 && "; "}{href ? <a class="desk-link" href={href}>{u.locator}</a> : u.locator}</>))}</sup>
 								)}{" "}
 							</>
 						);
