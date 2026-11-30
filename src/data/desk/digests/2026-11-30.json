@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "id": "2026-11-24",
+ "id": "2026-11-30",
  "kind": "baseline",
  "items": [
   {
@@ -6104,25 +6104,6 @@
    "provision": "anx-i",
    "pairs": [
     {
-     "from_unit": "1e2f9227dbe914d0",
-     "to_unit": "495e9591dfa141f6",
-     "status": "modified",
-     "ops": [
-      [
-       "del",
-       "1. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC (OJ L 157, 9.6.2006, p. 24);"
-      ],
-      [
-       "ins",
-       "-----"
-      ]
-     ],
-     "tags": [
-      "date-change",
-      "number-change"
-     ]
-    },
-    {
      "from_unit": "8a2adc5095f6dd0d",
      "to_unit": "15943745ba1cbf25",
      "status": "modified",
@@ -6153,6 +6134,18 @@
       ]
      ],
      "tags": []
+    },
+    {
+     "from_unit": "1e2f9227dbe914d0",
+     "to_unit": null,
+     "status": "deleted",
+     "ops": [
+      [
+       "del",
+       "1. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC (OJ L 157, 9.6.2006, p. 24);"
+      ]
+     ],
+     "tags": []
     }
    ],
    "date_record": null
@@ -6163,24 +6156,6 @@
    "document": "02024R1689-20260727",
    "provision": "anx-viii",
    "pairs": [
-    {
-     "from_unit": "aca4e9d763df2d57",
-     "to_unit": "b93131206d8977dd",
-     "status": "modified",
-     "ops": [
-      [
-       "del",
-       "7. A short summary of the grounds on which the AI system is considered to be not-high-risk in application of the procedure under Article 6(3);"
-      ],
-      [
-       "ins",
-       "-----"
-      ]
-     ],
-     "tags": [
-      "number-change"
-     ]
-    },
     {
      "from_unit": "67d15192b27931c1",
      "to_unit": "26b04077c0b6114e",
@@ -6202,22 +6177,28 @@
      "tags": []
     },
     {
+     "from_unit": "aca4e9d763df2d57",
+     "to_unit": null,
+     "status": "deleted",
+     "ops": [
+      [
+       "del",
+       "7. A short summary of the grounds on which the AI system is considered to be not-high-risk in application of the procedure under Article 6(3);"
+      ]
+     ],
+     "tags": []
+    },
+    {
      "from_unit": "fe1ef7fa33c6c2f4",
-     "to_unit": "fd617e32ba14ead4",
-     "status": "modified",
+     "to_unit": null,
+     "status": "deleted",
      "ops": [
       [
        "del",
        "9. Any Member States in which the AI system has been placed on the market, put into service or made available in the Union."
-      ],
-      [
-       "ins",
-       "-----"
       ]
      ],
-     "tags": [
-      "number-change"
-     ]
+     "tags": []
     }
    ],
    "date_record": null
@@ -6228,18 +6209,6 @@
    "document": "02024R1689-20260727",
    "provision": "anx-xiv",
    "pairs": [
-    {
-     "from_unit": null,
-     "to_unit": "878f2364a921d36d",
-     "status": "added",
-     "ops": [
-      [
-       "ins",
-       ""
-      ]
-     ],
-     "tags": []
-    },
     {
      "from_unit": null,
      "to_unit": "d409037630d7275e",
@@ -16719,11 +16688,18 @@
   "sentences": [],
   "withheld": {}
  },
- "coverage_gaps": [],
+ "coverage_gaps": [
+  {
+   "source": "52021PC0206",
+   "reason": "annexes not parsed"
+  }
+ ],
  "manifest": {
-  "generated": "2026-11-24T03:39:23.589476Z",
-  "code_rev": "476d5ef",
+  "generated": "2026-11-30T07:17:04.393350Z",
+  "code_rev": "1738fb0",
   "documents": {
+   "52021PC0206": "e0e76ebf23c9d5fe28e2445e4269fbe0d9a2d0dfe905633699036d5dfd9a5f8b",
+   "ST-15698-2022-INIT": "338ab4d8a3c1e1288469787e87d8d3662ffb0054d1a6e756b4f90d37dd2eaa68",
    "32024R1689": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
    "02024R1689-20260727": "5e7719f77e8a606b257dc25958ee3222c4383300a5a34270a5b850a2ce8b8715",
    "52025PC0836": "fde2732cba2a925d18ee778e6a18e5d42ace878270bfddeb3d2b371a696f0a5b",

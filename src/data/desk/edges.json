@@ -2,6 +2,360 @@
  "schema": 1,
  "edges": [
   {
+   "from_unit": "818be6e26dfeca2d",
+   "to_unit": "38db7cb0de4f1251",
+   "type": "reuse-close",
+   "score": 0.5263
+  },
+  {
+   "from_unit": "cb3453e23c774874",
+   "to_unit": "8175de6afc24833f",
+   "type": "reuse-close",
+   "score": 0.5926
+  },
+  {
+   "from_unit": "cb3453e23c774874",
+   "to_unit": "a970411eec621c0c",
+   "type": "reuse-close",
+   "score": 0.5926
+  },
+  {
+   "from_unit": "c1ad2dcd05f43eee",
+   "to_unit": "17f6a638af43116b",
+   "type": "reuse-close",
+   "score": 0.6905
+  },
+  {
+   "from_unit": "acad804504911e1e",
+   "to_unit": "7be5b2853b6567f3",
+   "type": "reuse-close",
+   "score": 0.5854
+  },
+  {
+   "from_unit": "4b0b18c9f51ef3fd",
+   "to_unit": "783c5ca1a3c8a59c",
+   "type": "reuse-close",
+   "score": 0.5854
+  },
+  {
+   "from_unit": "e417d6b31c8c2695",
+   "to_unit": "3cc81d38b6dde238",
+   "type": "reuse-close",
+   "score": 0.5556
+  },
+  {
+   "from_unit": "e417d6b31c8c2695",
+   "to_unit": "e9d34fc652ca6cc0",
+   "type": "reuse-close",
+   "score": 0.5556
+  },
+  {
+   "from_unit": "e417d6b31c8c2695",
+   "to_unit": "a465951edd39c2e8",
+   "type": "reuse-close",
+   "score": 0.5556
+  },
+  {
+   "from_unit": "8c5f517f3844f9aa",
+   "to_unit": "f8587e29157e3523",
+   "type": "reuse-close",
+   "score": 0.5339
+  },
+  {
+   "from_unit": "33620d60834a8489",
+   "to_unit": "78e68448e0192027",
+   "type": "reuse-close",
+   "score": 0.5714
+  },
+  {
+   "from_unit": "234324f771cd550c",
+   "to_unit": "4078d41a2179de21",
+   "type": "reuse-close",
+   "score": 0.5714
+  },
+  {
+   "from_unit": "eff82696566ed3ed",
+   "to_unit": "0597555deb3b65ff",
+   "type": "reuse-close",
+   "score": 0.6667
+  },
+  {
+   "from_unit": "eff82696566ed3ed",
+   "to_unit": "c842061f3d3a4bce",
+   "type": "reuse-close",
+   "score": 0.6667
+  },
+  {
+   "from_unit": "ac01799ff426d06f",
+   "to_unit": "3fd5d69fecd5d384",
+   "type": "reuse-verbatim",
+   "score": 1.0
+  },
+  {
+   "from_unit": "6f1ded376e6888dd",
+   "to_unit": "188862bec1638fc4",
+   "type": "reuse-close",
+   "score": 0.6712
+  },
+  {
+   "from_unit": "6f1ded376e6888dd",
+   "to_unit": "e0e5a71f5919664a",
+   "type": "reuse-close",
+   "score": 0.6712
+  },
+  {
+   "from_unit": "d8476732fa409338",
+   "to_unit": "4ff5b13a2bce0251",
+   "type": "reuse-verbatim",
+   "score": 1.0
+  },
+  {
+   "from_unit": "f09ea32ef4de57b9",
+   "to_unit": "4f9b227fdf25d577",
+   "type": "reuse-verbatim",
+   "score": 1.0
+  },
+  {
+   "from_unit": "68d32e8f8248f9f7",
+   "to_unit": "124dfcc2c5264501",
+   "type": "reuse-close",
+   "score": 0.5672
+  },
+  {
+   "from_unit": "13abd1367c588406",
+   "to_unit": "83a8adad57eb062a",
+   "type": "reuse-close",
+   "score": 0.6
+  },
+  {
+   "from_unit": "13abd1367c588406",
+   "to_unit": "4d4dd216164134f8",
+   "type": "reuse-close",
+   "score": 0.5606
+  },
+  {
+   "from_unit": "13abd1367c588406",
+   "to_unit": "457d453d5f67ec99",
+   "type": "reuse-close",
+   "score": 0.5538
+  },
+  {
+   "from_unit": "13abd1367c588406",
+   "to_unit": "8e7d87edaea666a9",
+   "type": "reuse-close",
+   "score": 0.6724
+  },
+  {
+   "from_unit": "b1a6b3347e5d52b9",
+   "to_unit": "b30183dc908577cf",
+   "type": "reuse-close",
+   "score": 0.6
+  },
+  {
+   "from_unit": "5ace886f38e88df7",
+   "to_unit": "b30183dc908577cf",
+   "type": "reuse-close",
+   "score": 0.5606
+  },
+  {
+   "from_unit": "5ace886f38e88df7",
+   "to_unit": "8eda8b398c6b97ba",
+   "type": "reuse-close",
+   "score": 0.5522
+  },
+  {
+   "from_unit": "5ace886f38e88df7",
+   "to_unit": "457d453d5f67ec99",
+   "type": "reuse-close",
+   "score": 0.6119
+  },
+  {
+   "from_unit": "5ace886f38e88df7",
+   "to_unit": "8e7d87edaea666a9",
+   "type": "reuse-close",
+   "score": 0.5522
+  },
+  {
+   "from_unit": "682a3f9092a58267",
+   "to_unit": "4d4dd216164134f8",
+   "type": "reuse-close",
+   "score": 0.5522
+  },
+  {
+   "from_unit": "682a3f9092a58267",
+   "to_unit": "457d453d5f67ec99",
+   "type": "reuse-close",
+   "score": 0.5
+  },
+  {
+   "from_unit": "2cf681dfb7fc56bb",
+   "to_unit": "b30183dc908577cf",
+   "type": "reuse-close",
+   "score": 0.5538
+  },
+  {
+   "from_unit": "2cf681dfb7fc56bb",
+   "to_unit": "4d4dd216164134f8",
+   "type": "reuse-close",
+   "score": 0.6119
+  },
+  {
+   "from_unit": "2cf681dfb7fc56bb",
+   "to_unit": "8eda8b398c6b97ba",
+   "type": "reuse-close",
+   "score": 0.5
+  },
+  {
+   "from_unit": "2cf681dfb7fc56bb",
+   "to_unit": "8e7d87edaea666a9",
+   "type": "reuse-close",
+   "score": 0.5692
+  },
+  {
+   "from_unit": "cfa65d5fa3d37714",
+   "to_unit": "b30183dc908577cf",
+   "type": "reuse-close",
+   "score": 0.6724
+  },
+  {
+   "from_unit": "cfa65d5fa3d37714",
+   "to_unit": "4d4dd216164134f8",
+   "type": "reuse-close",
+   "score": 0.5522
+  },
+  {
+   "from_unit": "cfa65d5fa3d37714",
+   "to_unit": "457d453d5f67ec99",
+   "type": "reuse-close",
+   "score": 0.5692
+  },
+  {
+   "from_unit": "9f5e2f53df1faf9d",
+   "to_unit": "fa68fe7bf0f454a7",
+   "type": "reuse-close",
+   "score": 0.5833
+  },
+  {
+   "from_unit": "9f5e2f53df1faf9d",
+   "to_unit": "fe02e7145a75b4a6",
+   "type": "reuse-close",
+   "score": 0.5833
+  },
+  {
+   "from_unit": "f8587e29157e3523",
+   "to_unit": "d2740fa54b66f7b7",
+   "type": "reuse-close",
+   "score": 0.5339
+  },
+  {
+   "from_unit": "f8587e29157e3523",
+   "to_unit": "ca678cfaa527b7d6",
+   "type": "reuse-close",
+   "score": 0.5339
+  },
+  {
+   "from_unit": "f29a887f95a553c3",
+   "to_unit": "8175de6afc24833f",
+   "type": "reuse-close",
+   "score": 0.5926
+  },
+  {
+   "from_unit": "f29a887f95a553c3",
+   "to_unit": "a970411eec621c0c",
+   "type": "reuse-close",
+   "score": 0.5926
+  },
+  {
+   "from_unit": "38db7cb0de4f1251",
+   "to_unit": "e9d34fc652ca6cc0",
+   "type": "reuse-close",
+   "score": 0.5263
+  },
+  {
+   "from_unit": "38db7cb0de4f1251",
+   "to_unit": "a465951edd39c2e8",
+   "type": "reuse-close",
+   "score": 0.5263
+  },
+  {
+   "from_unit": "9253964c39003e1a",
+   "to_unit": "c45c53b9e65f2702",
+   "type": "reuse-close",
+   "score": 0.6071
+  },
+  {
+   "from_unit": "9253964c39003e1a",
+   "to_unit": "997eddef0fe62c33",
+   "type": "reuse-close",
+   "score": 0.6071
+  },
+  {
+   "from_unit": "b7d72327c0dd1325",
+   "to_unit": "0597555deb3b65ff",
+   "type": "reuse-close",
+   "score": 0.6667
+  },
+  {
+   "from_unit": "b7d72327c0dd1325",
+   "to_unit": "c842061f3d3a4bce",
+   "type": "reuse-close",
+   "score": 0.6667
+  },
+  {
+   "from_unit": "cd66efc4a5f353ea",
+   "to_unit": "188862bec1638fc4",
+   "type": "reuse-close",
+   "score": 0.6712
+  },
+  {
+   "from_unit": "cd66efc4a5f353ea",
+   "to_unit": "e0e5a71f5919664a",
+   "type": "reuse-close",
+   "score": 0.6712
+  },
+  {
+   "from_unit": "12dfcd69729cc91c",
+   "to_unit": "124dfcc2c5264501",
+   "type": "reuse-close",
+   "score": 0.5672
+  },
+  {
+   "from_unit": "0b42dd43fb9b4d55",
+   "to_unit": "fa68fe7bf0f454a7",
+   "type": "reuse-close",
+   "score": 0.5833
+  },
+  {
+   "from_unit": "0b42dd43fb9b4d55",
+   "to_unit": "fe02e7145a75b4a6",
+   "type": "reuse-close",
+   "score": 0.5833
+  },
+  {
+   "from_unit": "6116f667fefc9c6b",
+   "to_unit": "6289c5a8415316a1",
+   "type": "reuse-close",
+   "score": 0.7895
+  },
+  {
+   "from_unit": "6116f667fefc9c6b",
+   "to_unit": "1906b825c0380dd2",
+   "type": "reuse-close",
+   "score": 0.7895
+  },
+  {
+   "from_unit": "9bd59c75997ddf24",
+   "to_unit": "f5816cb197d7bdd0",
+   "type": "reuse-close",
+   "score": 0.6667
+  },
+  {
+   "from_unit": "9bd59c75997ddf24",
+   "to_unit": "f6f46455e63ac8a5",
+   "type": "reuse-close",
+   "score": 0.6667
+  },
+  {
    "from_unit": "2410815aefac40da",
    "to_unit": "4e1b7bc10e1c0a8d",
    "type": "reuse-close",

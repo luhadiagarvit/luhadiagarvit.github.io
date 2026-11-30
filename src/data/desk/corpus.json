@@ -1,11 +1,13 @@
 {
  "schema": 1,
- "generated": "2026-11-24T03:39:23.589476Z",
+ "generated": "2026-11-30T07:17:04.393350Z",
  "lines": [
   {
    "id": "ai-act",
    "title": "AI Act",
    "documents": [
+    "52021PC0206",
+    "ST-15698-2022-INIT",
     "32024R1689",
     "02024R1689-20260727"
    ]
@@ -21,6 +23,24 @@
   }
  ],
  "documents": [
+  {
+   "id": "52021PC0206",
+   "line": "ai-act",
+   "label": "AI Act, Commission proposal",
+   "date": "2021-04-21",
+   "kind": "proposal",
+   "parsed": true,
+   "human_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52021PC0206"
+  },
+  {
+   "id": "ST-15698-2022-INIT",
+   "line": "ai-act",
+   "label": "AI Act, Council general approach",
+   "date": "2022-12-06",
+   "kind": "council",
+   "parsed": true,
+   "human_url": "https://data.consilium.europa.eu/doc/document/ST-15698-2022-INIT/en/pdf"
+  },
   {
    "id": "32024R1689",
    "line": "ai-act",
