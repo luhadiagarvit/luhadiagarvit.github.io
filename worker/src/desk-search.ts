@@ -10,6 +10,10 @@ const MAX_TOKENS = 12;
 const LIST_SIZE = 20;
 const RESULT_SIZE = 10;
 const SNIPPET_CHARS = 240;
+// Vectorize matches scoring below this cosine similarity are dropped before rank fusion, so a
+// nonsense query does not return ten unrelated clauses. bge-small-en-v1.5 scores run high, so
+// 0.6 is a first value only: tune it after go-live from real queries.
+export const SEMANTIC_MIN_SCORE = 0.6;
 
 export function sanitizeFtsQuery(q: string): string | null {
 	const tokens = (q.match(/[\p{L}\p{N}]+/gu) ?? []).slice(0, MAX_TOKENS);
@@ -133,7 +137,7 @@ async function semanticSearch(env: DeskSearchEnv, q: string): Promise<string[]> 
 	const vector = emb.data?.[0];
 	if (!vector) return [];
 	const matches = await env.DESK_VEC.query(vector, { topK: LIST_SIZE });
-	const hashes = matches.matches.map((m) => m.id);
+	const hashes = matches.matches.filter((m) => m.score >= SEMANTIC_MIN_SCORE).map((m) => m.id);
 	if (hashes.length === 0) return [];
 	const byHash = await newestForHashes(env, hashes);
 	return hashes.map((h) => byHash.get(h)).filter((id): id is string => !!id);
