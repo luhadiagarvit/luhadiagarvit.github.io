@@ -20,6 +20,7 @@ export const siteConfig: SiteConfig = {
 
 export const menuLinks: { path: string; title: string }[] = [
 	{ path: "/notes/", title: "notes" },
+	{ path: "/desk/", title: "desk" },
 	{ path: "/photos/", title: "photos" },
 	{ path: "/publications/", title: "publications" },
 	{ path: "/cv/", title: "cv" },
