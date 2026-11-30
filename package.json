@@ -14,7 +14,8 @@
 		"embeddings": "node scripts/build-embeddings.mjs",
 		"portrait:render": "node scripts/render-portrait.mjs",
 		"trails:import": "node scripts/parse-gpx.mjs",
-		"sync:obsidian": "node scripts/sync-obsidian.mjs"
+		"sync:obsidian": "node scripts/sync-obsidian.mjs",
+		"desk:frozen": "DESK_FROZEN=1 astro build && pagefind --site dist && (cd dist && zip -qr ../desk-frozen.zip .)"
 	},
 	"dependencies": {
 		"@astrojs/markdown-remark": "^7.0.0",

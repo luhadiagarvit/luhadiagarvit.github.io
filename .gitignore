@@ -33,3 +33,5 @@ public/_data/
 
 # wrangler local state (KV cache, dev sockets, etc.)
 .wrangler/
+# desk frozen offline build archive
+desk-frozen.zip
