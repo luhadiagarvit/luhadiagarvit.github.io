@@ -98,6 +98,25 @@ export function pointDepth(u: Unit): number {
 	return Math.min(3, Math.max(0, segs.length - i));
 }
 
+/**
+ * A comparison's pairs in the newer document's reading order (each to-unit's `order`), so points
+ * sit under their parent. A pair with no to-unit (a deletion) stays right after the pair that
+ * preceded it in the engine's order; deletions before any such pair stay first.
+ */
+export function orderPairs(pairs: PairChange[]): PairChange[] {
+	const lead: PairChange[] = [];
+	const groups: { order: number; seq: number; items: PairChange[] }[] = [];
+	pairs.forEach((p, seq) => {
+		const to = p.to_unit ? getUnit(p.to_unit) : undefined;
+		const last = groups[groups.length - 1];
+		if (to) groups.push({ order: to.order, seq, items: [p] });
+		else if (last) last.items.push(p);
+		else lead.push(p);
+	});
+	groups.sort((a, b) => a.order - b.order || a.seq - b.seq);
+	return [...lead, ...groups.flatMap((g) => g.items)];
+}
+
 export interface PairRun {
 	fold: boolean;
 	pairs: PairChange[];

@@ -15,6 +15,8 @@ const reuse = edgesOfUnit(unit.id)
 	.slice(0, 5);
 const depth = pointDepth(unit);
 const heading = unit.kind === "article" || unit.kind === "annex";
+// A passage in a version panel: the panel heading names the document, so the cite shows the
+// locator only (no repeated document label on every passage).
 ---
 
 <div
@@ -22,7 +24,7 @@ const heading = unit.kind === "article" || unit.kind === "annex";
 	id={`u-${unit.id}`}
 	style={depth > 0 ? `--desk-depth: ${depth}` : undefined}
 >
-	<Cite unit={unit} />
+	<Cite unit={unit} source={false} />
 	{
 		unit.text.trim() !== "" && (
 			<p class="desk-unit__text">

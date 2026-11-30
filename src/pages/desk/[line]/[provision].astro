@@ -8,6 +8,7 @@ import { documentById, getCorpus, getLinks, getProvisions, getUnit, unitHref } f
 import {
 	docDateNote,
 	foldRuns,
+	orderPairs,
 	provisionHeading,
 	provisionLabel,
 	provisionTitle,
@@ -46,6 +47,9 @@ const options = [
 	}),
 ];
 const current = (value: string) => (value === selected ? "" : undefined);
+// Newest comparison first (the latest change is what most readers come for); each comparison's
+// pairs in the newer text's reading order.
+const comparisons = [...provision.comparisons].reverse();
 
 const amended = getLinks().filter(
 	(l) => l.target_line === line.id && l.target.split("/")[0] === provision.key,
@@ -82,7 +86,7 @@ const meta = {
 						Removed text is <span class="desk-legend__del">struck through</span>. Added text is{" "}
 						<span class="desk-legend__ins">underlined and shaded</span>. A bar in the margin marks each passage that changed.
 					</p>
-					{provision.comparisons.map((c, ci) => (
+					{comparisons.map((c, ci) => (
 						<section class="desk-comparison" aria-labelledby={`desk-h-c${ci}`}>
 							<h3 id={`desk-h-c${ci}`} class="desk-h3 desk-comparison__head">
 								<span class="desk-comparison__side">From {label(c.from_doc)}{dateNote(c.from_doc) && <span class="desk-comparison__date">, {dateNote(c.from_doc)}</span>}</span>{" "}
@@ -91,7 +95,7 @@ const meta = {
 							{!c.pairs.some((p) => p.status !== "unchanged") && (
 								<p class="desk-note desk-comparison__none">No changes between these two texts.</p>
 							)}
-							{foldRuns(c.pairs).map((run) =>
+							{foldRuns(orderPairs(c.pairs)).map((run) =>
 								run.fold ? (
 									<details class="desk-fold">
 										<summary data-pagefind-ignore>{run.pairs.length} unchanged passages</summary>
@@ -115,6 +119,11 @@ const meta = {
 					<h2 id={`desk-h-${id}`} class="desk-h2">
 						{label(id)}{dateNote(id) && <>{" "}<span class="desk-panel__date">{dateNote(id)}</span></>}
 					</h2>
+					{documentById(id) && (
+						<p class="desk-panel__source" data-pagefind-ignore>
+							<a class="desk-link" href={documentById(id)!.human_url} rel="noreferrer">Read the official text</a>
+						</p>
+					)}
 					{units(provision.versions[id] ?? []).map((u) => (
 						<UnitText unit={u} line={line.id} />
 					))}
@@ -148,3 +157,17 @@ const meta = {
 		}
 	</article>
 </PageLayout>
+
+<script>
+	// Print every folded passage. CSS opens closed folds through ::details-content where the
+	// browser supports it; this covers the rest and restores each fold's state afterwards.
+	let opened: HTMLDetailsElement[] = [];
+	window.addEventListener("beforeprint", () => {
+		opened = Array.from(document.querySelectorAll<HTMLDetailsElement>("details.desk-fold")).filter((d) => !d.open);
+		for (const d of opened) d.open = true;
+	});
+	window.addEventListener("afterprint", () => {
+		for (const d of opened) d.open = false;
+		opened = [];
+	});
+</script>

@@ -8,9 +8,11 @@ interface Props {
 	href?: string | undefined;
 	/** Leave the locator out when a heading right above already shows it. */
 	locator?: boolean | undefined;
+	/** Leave the document out where a heading already names it (a version panel). */
+	source?: boolean | undefined;
 }
-const { unit, href, locator = true } = Astro.props;
-const doc = documentById(unit.document_id);
+const { unit, href, locator = true, source = true } = Astro.props;
+const doc = source ? documentById(unit.document_id) : undefined;
 ---
 
 <cite class="desk-cite">{locator && (href ? <a class="desk-link" href={href}>{unit.locator}</a> : unit.locator)}{locator && doc && ", "}{doc && <a class="desk-link" href={doc.human_url} rel="noreferrer">{doc.label}</a>}</cite>

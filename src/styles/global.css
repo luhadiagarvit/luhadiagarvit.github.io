@@ -1041,6 +1041,7 @@
 .js .desk-panel:not([data-current]) { display: none; }
 .desk-panel > .desk-h2:first-child { margin-top: 0; }
 .desk-panel__date { display: block; margin-top: 0.125rem; font-size: 0.8125rem; font-weight: 400; color: var(--color-muted); }
+.desk-panel__source { margin: -0.5rem 0 1.5rem; font-size: 0.8125rem; color: var(--color-muted); }
 .desk-legend { max-width: 68ch; margin: 0 0 2rem; font-size: 0.8125rem; line-height: 1.6; color: var(--color-muted); }
 
 /* Marks. Deletions: line-through and muted. Insertions: 2px underline on the card background. */
@@ -1058,7 +1059,7 @@
 /* Change views. Text stays aligned; a bar in the margin marks changed passages, and points
    indent under their paragraph. */
 .desk-comparison + .desk-comparison { margin-top: 3rem; }
-.desk-comparison__head { margin-top: 0; }
+.desk-comparison__head { margin-top: 0; text-wrap: balance; }
 .desk-comparison__side { display: block; }
 .desk-comparison__date { font-weight: 400; white-space: nowrap; color: var(--color-muted); }
 .desk-pair, .desk-unit { margin: 0 0 1.5rem calc(var(--desk-depth, 0) * 1.25rem); padding-left: 0.875rem; border-left: 2px solid transparent; }
@@ -1111,6 +1112,7 @@
 .desk-summary__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.125rem 0.75rem; margin: 0; }
 .desk-summary__title { color: var(--color-muted); }
 .desk-summary__item .desk-dates { margin-bottom: 0; }
+.desk-summary__sub { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.625rem; margin: 0.75rem 0 0; }
 .desk-summary__more { display: flex; flex-wrap: wrap; gap: 0 0.5rem; margin: 1.25rem 0 0; }
 
 /* Digests and the model's prose. */
@@ -1181,4 +1183,8 @@
 	.desk-switcher, .js .desk-switcher { display: none; }
 	.js .desk-panel:not([data-current]) { display: block; }
 	.js .desk-panel + .desk-panel { margin-top: 3.5rem; }
+	/* Folded passages print in full. A script in the provision page also opens closed folds
+	   for browsers without ::details-content. */
+	.desk-fold::details-content { content-visibility: visible; }
+	.desk-fold > summary { display: none; }
 }
