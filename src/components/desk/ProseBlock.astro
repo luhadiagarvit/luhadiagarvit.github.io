@@ -12,6 +12,8 @@ const LABELS: Record<string, string> = {
 	"quote-mismatch": "quote did not match",
 	"unsupported-number": "number not in source",
 	evaluative: "opinion word",
+	empty: "empty sentence",
+	"unsupported-reference": "article not in source",
 };
 const withheld = Object.entries(prose.withheld).filter(([, n]) => n > 0);
 const n = Object.values(prose.withheld).reduce((a, b) => a + b, 0);
@@ -58,7 +60,7 @@ const cites = (units: string[]) =>
 	{
 		n > 0 && (
 			<p class="desk-note">
-				Withheld: {withheld.map(([k, c]) => `${LABELS[k] ?? k} (${c})`).join(", ")}
+				Withheld: {withheld.map(([k, c]) => `${LABELS[k] ?? "other check"} (${c})`).join(", ")}
 			</p>
 		)
 	}
