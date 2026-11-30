@@ -10,7 +10,7 @@ export function getStaticPaths() {
 const { digest } = Astro.props;
 const when = formatDate(digest.id);
 const KIND_NOTE = {
-	baseline: "Baseline: lists every difference between the two most recent texts of each line.",
+	baseline: "Baseline: lists every difference between the two most recent texts that are compared.",
 	update: "Update: what changed since the previous run.",
 } as const;
 const meta = { title: `Desk digest, ${when}`, description: `Desk digest of ${when}.` };
