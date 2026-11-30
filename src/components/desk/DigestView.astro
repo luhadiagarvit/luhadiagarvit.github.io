@@ -84,9 +84,9 @@ const m = digest.manifest;
 			</section>
 		)
 	}
-	{digest.coverage_gaps.map((g) => <p class="desk-note">Not reached this run: {docLabel(g.source)} ({g.reason})</p>)}
+	{digest.coverage_gaps.map((g) => <p class="desk-note">Gaps in this run: {docLabel(g.source)}: {g.reason}</p>)}
 	<p class="desk-note desk-digest__manifest">
 		Generated {formatTimestamp(m.generated)} from code revision {m.code_rev}.
-		{m.model ? `Summary model: ${m.model}.` : "No model was used."}
+		{m.model && (digest.prose.status === "ok" || digest.prose.status === "refused") ? `Summary model: ${m.model}.` : "No summary model was used."}
 	</p>
 </div>

@@ -3,7 +3,7 @@ import DateList from "@/components/desk/DateList.astro";
 import PageLayout from "@/layouts/Base.astro";
 import { getDates } from "@/utils/desk/data";
 
-const meta = { title: "Dates", description: "Dates in the AI Act and the proposed amendments, and how they moved." };
+const meta = { title: "Dates", description: "Dates on which AI Act provisions apply or by which something must happen, in the current text compared with the adopted text." };
 ---
 
 <PageLayout meta={meta}>
@@ -14,8 +14,9 @@ const meta = { title: "Dates", description: "Dates in the AI Act and the propose
 	</nav>
 	<h1 class="desk-h1">Dates</h1>
 	<p class="desk-lede">
-		Every date found in the AI Act clauses, grouped by what happened to it between the adopted text and the
-		current one. Clauses that were split into sub-points are shown together.
+		The AI Act's application dates: dates on which provisions apply, or by which something must happen. They
+		are grouped by what happened to each one between the adopted text and the current one. Dates that only
+		identify other acts are not listed. Clauses that were split into sub-points are shown together.
 	</p>
 	<p class="desk-legend">
 		A <span class="desk-legend__del">struck</span> date is no longer in the clause. An

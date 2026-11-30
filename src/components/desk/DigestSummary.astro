@@ -40,7 +40,7 @@ const countLine =
 		: `${counts.length > 1 ? `${counts.slice(0, -1).join(", ")} and ${counts.at(-1)}` : counts[0]}.`;
 const KIND = { baseline: "Baseline", update: "Update" } as const;
 const KIND_NOTE = {
-	baseline: "The first run lists every difference found between the texts.",
+	baseline: "A baseline lists every difference between the two most recent texts of each line.",
 	update: "What changed since the previous run.",
 } as const;
 
