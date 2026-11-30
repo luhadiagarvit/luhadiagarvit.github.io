@@ -141,6 +141,21 @@ export function edgesOfUnit(id: string): Edge[] {
 	return edgeIndex.get(id) ?? [];
 }
 
+/**
+ * The newest parsed document of a line: the last document in the line's corpus order with
+ * `parsed: true`. Pages that compare "now" against earlier texts use this as the target.
+ */
+export function newestParsedDocument(lineId: string): DeskDocument | undefined {
+	const corpus = getCorpus();
+	const line = corpus.lines.find((l) => l.id === lineId);
+	if (!line) return undefined;
+	for (const id of [...line.documents].reverse()) {
+		const d = corpus.documents.find((x) => x.id === id);
+		if (d?.parsed) return d;
+	}
+	return undefined;
+}
+
 let docIndex: Map<string, DeskDocument> | null = null;
 
 export function documentById(id: string): DeskDocument | undefined {

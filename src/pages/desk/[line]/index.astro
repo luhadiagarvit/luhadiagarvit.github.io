@@ -1,6 +1,6 @@
 ---
 import PageLayout from "@/layouts/Base.astro";
-import { getCorpus, getProvisions, provisionHref } from "@/utils/desk/data";
+import { getCorpus, getProvisions, newestParsedDocument, provisionHref } from "@/utils/desk/data";
 import { formatDate } from "@/utils/desk/dates";
 import { provisionLabel, provisionTitle } from "@/utils/desk/display";
 import type { Provision } from "@/utils/desk/types";
@@ -16,8 +16,11 @@ const docs = line.documents
 	.filter((d) => !!d);
 const provisions = getProvisions(line.id);
 
+// The badge always describes the change into the line's newest parsed text; a provision
+// with no comparison into that text has no badge.
+const newestId = newestParsedDocument(line.id)?.id;
 function badge(p: Provision): string | null {
-	const last = p.comparisons[p.comparisons.length - 1];
+	const last = newestId ? p.comparisons.find((c) => c.to_doc === newestId) : undefined;
 	if (!last) return null;
 	const changed = last.pairs.filter((x) => x.status !== "unchanged");
 	if (changed.length === 0) return null;
