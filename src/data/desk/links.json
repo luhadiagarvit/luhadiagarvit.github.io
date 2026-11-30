@@ -33,7 +33,7 @@
    "target_line": "ai-act",
    "target": "art-1/2",
    "adopted": [
-    "c174337adc363487"
+    "fe4e3e1a696156c1"
    ],
    "proposed": [
     "e854bcc2413dc3e3"
@@ -44,7 +44,7 @@
    "target": "art-2",
    "adopted": [
     "f63561be48fb43cc",
-    "7c0d2ad711397bda"
+    "2973f7c01304043e"
    ],
    "proposed": [
     "894d42aaae44e7a8"
@@ -64,7 +64,7 @@
    "target_line": "ai-act",
    "target": "art-4",
    "adopted": [
-    "1ce286fc1d10552f"
+    "092a18ae43483235"
    ],
    "proposed": [
     "6ba4b79403c9c0fc"
@@ -74,7 +74,7 @@
    "target_line": "ai-act",
    "target": "art-4a",
    "adopted": [
-    "e386b597d0b9c76e"
+    "e09cfc78094f73ad"
    ],
    "proposed": [
     "a77c0bd308159fb8"
@@ -92,18 +92,14 @@
    "target_line": "ai-act",
    "target": "art-6",
    "adopted": [
-    "2ab6b4dc1215e512"
+    "1e664d8ae3b145ea"
    ],
-   "proposed": [
-    "1146499eead73644"
-   ]
+   "proposed": []
   },
   {
    "target_line": "ai-act",
    "target": "art-6/4",
-   "adopted": [
-    "43324579699f38a1"
-   ],
+   "adopted": [],
    "proposed": [
     "9dd9a38c0138c4c9"
    ]
@@ -122,7 +118,7 @@
    "target_line": "ai-act",
    "target": "art-11/1",
    "adopted": [
-    "9b8a1955db37fa76"
+    "d6c6c5a0d4328753"
    ],
    "proposed": [
     "ff00d522f5268e4f"
@@ -132,7 +128,7 @@
    "target_line": "ai-act",
    "target": "art-17",
    "adopted": [
-    "29830814eaea3b0f"
+    "9bd09706656bee1d"
    ],
    "proposed": [
     "45f244ccec7de0a0"
@@ -158,7 +154,7 @@
    "target_line": "ai-act",
    "target": "art-28",
    "adopted": [
-    "050a28a176d9cb5b"
+    "e8f30d1351638aab"
    ],
    "proposed": [
     "1b14be7ceaa930e9"
@@ -168,7 +164,7 @@
    "target_line": "ai-act",
    "target": "art-29",
    "adopted": [
-    "90aee35a2868e285"
+    "e9b7126678a0b7ce"
    ],
    "proposed": [
     "946951a62e553b1f"
@@ -178,7 +174,7 @@
    "target_line": "ai-act",
    "target": "art-30",
    "adopted": [
-    "eb8e56a4f14a508f"
+    "b322da1293482c5d"
    ],
    "proposed": [
     "a287391d6a1f09bc"
@@ -188,7 +184,7 @@
    "target_line": "ai-act",
    "target": "art-40/2",
    "adopted": [
-    "fd3678a8c2818528"
+    "99ae14dd0688821a"
    ],
    "proposed": []
   },
@@ -196,7 +192,7 @@
    "target_line": "ai-act",
    "target": "art-42",
    "adopted": [
-    "c9bf3b04ab21872d"
+    "2ed718e65223d9c9"
    ],
    "proposed": []
   },
@@ -204,7 +200,7 @@
    "target_line": "ai-act",
    "target": "art-43",
    "adopted": [
-    "c7bd910fe68363e9"
+    "d5d6eba57dd2ca86"
    ],
    "proposed": [
     "22db8fbcd517bd1d"
@@ -213,9 +209,7 @@
   {
    "target_line": "ai-act",
    "target": "art-49",
-   "adopted": [
-    "2ab6b4dc1215e512"
-   ],
+   "adopted": [],
    "proposed": [
     "1146499eead73644"
    ]
@@ -224,7 +218,7 @@
    "target_line": "ai-act",
    "target": "art-50",
    "adopted": [
-    "e1384e66d731bfe3"
+    "7a968cfb1d2d559c"
    ],
    "proposed": [
     "b0b89f03f6699dc3"
@@ -234,18 +228,14 @@
    "target_line": "ai-act",
    "target": "art-56",
    "adopted": [
-    "883f895655005e7e"
+    "02fd90285f8bcd2a"
    ],
-   "proposed": [
-    "a37452b9c790a528"
-   ]
+   "proposed": []
   },
   {
    "target_line": "ai-act",
    "target": "art-56/6",
-   "adopted": [
-    "883f895655005e7e"
-   ],
+   "adopted": [],
    "proposed": [
     "a37452b9c790a528"
    ]
@@ -263,9 +253,7 @@
   {
    "target_line": "ai-act",
    "target": "art-58",
-   "adopted": [
-    "4d74612ffcfa4fb4"
-   ],
+   "adopted": [],
    "proposed": [
     "590e9124aaa5102d"
    ]
@@ -276,9 +264,7 @@
    "adopted": [
     "5f5946417dc3c9b5"
    ],
-   "proposed": [
-    "37e38d15fd4b2184"
-   ]
+   "proposed": []
   },
   {
    "target_line": "ai-act",
@@ -294,7 +280,7 @@
    "target_line": "ai-act",
    "target": "art-60a",
    "adopted": [
-    "7657a261cdebf93e"
+    "caa251786b143a6b"
    ],
    "proposed": [
     "beb8ebfedae4ffe7"
@@ -304,18 +290,14 @@
    "target_line": "ai-act",
    "target": "art-63",
    "adopted": [
-    "9038b19443e0a5cd"
+    "361e8f92112bbc68"
    ],
-   "proposed": [
-    "5ba4a03ff9c88587"
-   ]
+   "proposed": []
   },
   {
    "target_line": "ai-act",
    "target": "art-63/1",
-   "adopted": [
-    "9038b19443e0a5cd"
-   ],
+   "adopted": [],
    "proposed": [
     "5ba4a03ff9c88587"
    ]
@@ -324,7 +306,7 @@
    "target_line": "ai-act",
    "target": "art-64",
    "adopted": [
-    "bc22d3599fa39c0c"
+    "5a416d450852e8b6"
    ],
    "proposed": []
   },
@@ -332,7 +314,7 @@
    "target_line": "ai-act",
    "target": "art-69",
    "adopted": [
-    "08f69586a0065a4d"
+    "183e449fb480d98b"
    ],
    "proposed": [
     "f7e14c4e5771746a"
@@ -342,7 +324,7 @@
    "target_line": "ai-act",
    "target": "art-70",
    "adopted": [
-    "ab8b176805c86ded"
+    "764cd3b5cd3aea29"
    ],
    "proposed": [
     "6d9961d73fcf81e1"
@@ -352,7 +334,7 @@
    "target_line": "ai-act",
    "target": "art-72",
    "adopted": [
-    "2e04727f53c79c75"
+    "8b396a26af8b95fd"
    ],
    "proposed": [
     "96cfd252f5cc44b8"
@@ -370,9 +352,41 @@
   },
   {
    "target_line": "ai-act",
+   "target": "art-75a",
+   "adopted": [
+    "1f0fb682252120df"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-75b",
+   "adopted": [
+    "1f0fb682252120df"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-75c",
+   "adopted": [
+    "1f0fb682252120df"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
+   "target": "art-75d",
+   "adopted": [
+    "1f0fb682252120df"
+   ],
+   "proposed": []
+  },
+  {
+   "target_line": "ai-act",
    "target": "art-76/1",
    "adopted": [
-    "895e8aae9b0dc154"
+    "ec075d125acf3ed8"
    ],
    "proposed": []
   },
@@ -390,7 +404,7 @@
    "target_line": "ai-act",
    "target": "art-95",
    "adopted": [
-    "778b205d16a9b748"
+    "b3ced62838e22b05"
    ],
    "proposed": [
     "46b07b50a32a75d1"
@@ -402,16 +416,12 @@
    "adopted": [
     "4d74612ffcfa4fb4"
    ],
-   "proposed": [
-    "590e9124aaa5102d"
-   ]
+   "proposed": []
   },
   {
    "target_line": "ai-act",
    "target": "art-96/1",
-   "adopted": [
-    "5f5946417dc3c9b5"
-   ],
+   "adopted": [],
    "proposed": [
     "37e38d15fd4b2184"
    ]

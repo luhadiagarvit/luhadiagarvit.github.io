@@ -4911,13 +4911,13 @@
    "targets": []
   },
   {
-   "id": "f1603356a605c5f7",
+   "id": "8579ff2aeb47b9d3",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-26/5",
    "provision": "art-26",
    "locator": "Art. 26(5)",
-   "text": "Deployers shall monitor the operation of the high-risk AI system on the basis of the instructions for use and, where relevant, inform providers in accordance with Article 72. Where deployers have reason to consider that the use of the high-risk AI system in accordance with the instructions may result in that AI system presenting a risk within the meaning of Article 79(1), they shall, without undue delay, inform the provider or distributor and the relevant market surveillance authority, and shall suspend the use of that system. Where deployers have identified a serious incident, they shall also immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities of that incident. If the deployer is not able to reach the provider, Article 73 shall apply mutatis mutandis . This obligation shall not cover sensitive operational data of deployers of AI systems which are law enforcement authorities.",
+   "text": "Deployers shall monitor the operation of the high-risk AI system on the basis of the instructions for use and, where relevant, inform providers in accordance with Article 72. Where deployers have reason to consider that the use of the high-risk AI system in accordance with the instructions may result in that AI system presenting a risk within the meaning of Article 79(1), they shall, without undue delay, inform the provider or distributor and the relevant market surveillance authority, and shall suspend the use of that system. Where deployers have identified a serious incident, they shall also immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities of that incident. If the deployer is not able to reach the provider, Article 73 shall apply mutatis mutandis. This obligation shall not cover sensitive operational data of deployers of AI systems which are law enforcement authorities.",
    "order": 409,
    "amended_by": null,
    "targets": []
@@ -4995,13 +4995,13 @@
    "targets": []
   },
   {
-   "id": "8ccedd0c34ed03fe",
+   "id": "a7159af853841f3c",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-26/10",
    "provision": "art-26",
    "locator": "Art. 26(10)",
-   "text": "Without prejudice to Directive (EU) 2016/680, in the framework of an investigation for the targeted search of a person suspected or convicted of having committed a criminal offence, the deployer of a high-risk AI system for post-remote biometric identification shall request an authorisation, ex ante , or without undue delay and no later than 48 hours, by a judicial authority or an administrative authority whose decision is binding and subject to judicial review, for the use of that system, except when it is used for the initial identification of a potential suspect based on objective and verifiable facts directly linked to the offence. Each use shall be limited to what is strictly necessary for the investigation of a specific criminal offence.",
+   "text": "Without prejudice to Directive (EU) 2016/680, in the framework of an investigation for the targeted search of a person suspected or convicted of having committed a criminal offence, the deployer of a high-risk AI system for post-remote biometric identification shall request an authorisation, ex ante, or without undue delay and no later than 48 hours, by a judicial authority or an administrative authority whose decision is binding and subject to judicial review, for the use of that system, except when it is used for the initial identification of a potential suspect based on objective and verifiable facts directly linked to the offence. Each use shall be limited to what is strictly necessary for the investigation of a specific criminal offence.",
    "order": 416,
    "amended_by": null,
    "targets": []
@@ -6531,13 +6531,13 @@
    "targets": []
   },
   {
-   "id": "774e1fe197e10005",
+   "id": "896416099b925622",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-41/4",
    "provision": "art-41",
    "locator": "Art. 41(4)",
-   "text": "Where a harmonised standard is adopted by a European standardisation organisation and proposed to the Commission for the publication of its reference in the Official Journal of the European Union , the Commission shall assess the harmonised standard in accordance with Regulation (EU) No 1025/2012. When reference to a harmonised standard is published in the Official Journal of the European Union , the Commission shall repeal the implementing acts referred to in paragraph 1, or parts thereof which cover the same requirements set out in Section 2 of this Chapter or, as applicable, the same obligations set out in Sections 2 and 3 of Chapter V.",
+   "text": "Where a harmonised standard is adopted by a European standardisation organisation and proposed to the Commission for the publication of its reference in the Official Journal of the European Union, the Commission shall assess the harmonised standard in accordance with Regulation (EU) No 1025/2012. When reference to a harmonised standard is published in the Official Journal of the European Union, the Commission shall repeal the implementing acts referred to in paragraph 1, or parts thereof which cover the same requirements set out in Section 2 of this Chapter or, as applicable, the same obligations set out in Sections 2 and 3 of Chapter V.",
    "order": 544,
    "amended_by": null,
    "targets": []
@@ -7575,13 +7575,13 @@
    "targets": []
   },
   {
-   "id": "a4a6b8c2bca61abb",
+   "id": "820c167b4d11090d",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-51/2",
    "provision": "art-51",
    "locator": "Art. 51(2)",
-   "text": "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 10 25 .",
+   "text": "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 10^25.",
    "order": 631,
    "amended_by": null,
    "targets": []
@@ -11451,13 +11451,13 @@
    "targets": []
   },
   {
-   "id": "ce06d00b912a6f0e",
+   "id": "d38804fd4e39dd66",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-75/1a",
    "provision": "art-75",
    "locator": "Art. 75(1a)",
-   "text": "By way of derogation from Article 73, providers of high-risk AI systems subject to the competence of the AI Office pursuant to paragraph 1 of this Article shall report any serious incidents to the AI Office. Article 73 (2) to (9), shall apply mutatis mutandis . The AI Office shall promptly transmit the relevant information to the market surveillance authority of the Member State in the territory of which the provider or its legal representative is situated.",
+   "text": "By way of derogation from Article 73, providers of high-risk AI systems subject to the competence of the AI Office pursuant to paragraph 1 of this Article shall report any serious incidents to the AI Office. Article 73 (2) to (9), shall apply mutatis mutandis. The AI Office shall promptly transmit the relevant information to the market surveillance authority of the Member State in the territory of which the provider or its legal representative is situated.",
    "order": 954,
    "amended_by": "32026R1744",
    "targets": []
@@ -11607,13 +11607,13 @@
    "targets": []
   },
   {
-   "id": "dd9d9c454d2443aa",
+   "id": "b7bdd560ad46b5d9",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-75/3",
    "provision": "art-75",
    "locator": "Art. 75(3)",
-   "text": "Where a market surveillance authority is unable to conclude its investigation of the high-risk AI system because of its inability to access certain information related to the general-purpose AI model despite having made all appropriate efforts to obtain that information, it may submit a reasoned request to the AI Office, by which access to that information shall be enforced. In that case, the AI Office shall supply to the applicant authority without delay, and in any event within 30 days, any information that the AI Office considers to be relevant in order to establish whether a high-risk AI system is non-compliant. Market surveillance authorities shall safeguard the confidentiality of the information that they obtain in accordance with Article 78 of this Regulation. The procedure provided for in Chapter VI of Regulation (EU) 2019/1020 shall apply mutatis mutandis .",
+   "text": "Where a market surveillance authority is unable to conclude its investigation of the high-risk AI system because of its inability to access certain information related to the general-purpose AI model despite having made all appropriate efforts to obtain that information, it may submit a reasoned request to the AI Office, by which access to that information shall be enforced. In that case, the AI Office shall supply to the applicant authority without delay, and in any event within 30 days, any information that the AI Office considers to be relevant in order to establish whether a high-risk AI system is non-compliant. Market surveillance authorities shall safeguard the confidentiality of the information that they obtain in accordance with Article 78 of this Regulation. The procedure provided for in Chapter VI of Regulation (EU) 2019/1020 shall apply mutatis mutandis.",
    "order": 967,
    "amended_by": null,
    "targets": []
@@ -11631,13 +11631,13 @@
    "targets": []
   },
   {
-   "id": "2a6385c91242ac79",
+   "id": "ed11126f7da376b6",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-75a/1",
    "provision": "art-75a",
    "locator": "Art. 75a(1)",
-   "text": "When exercising its tasks of supervision and enforcement laid down in Article 75(1) of this Regulation, the AI Office shall have all the powers of a market surveillance authority provided for in this Section and in Article 14(4) and Article 16(3) of Regulation (EU) 2019/1020. The AI Office shall be authorised to fully reclaim from the relevant operator the totality of the costs of its supervision and enforcement activities with respect to instances of non-compliance, including costs for human and technical resources, in accordance with Article 15 of Regulation (EU) 2019/1020. Article 17 of Regulation (EU) 2019/1020 shall apply mutatis mutandis .",
+   "text": "When exercising its tasks of supervision and enforcement laid down in Article 75(1) of this Regulation, the AI Office shall have all the powers of a market surveillance authority provided for in this Section and in Article 14(4) and Article 16(3) of Regulation (EU) 2019/1020. The AI Office shall be authorised to fully reclaim from the relevant operator the totality of the costs of its supervision and enforcement activities with respect to instances of non-compliance, including costs for human and technical resources, in accordance with Article 15 of Regulation (EU) 2019/1020. Article 17 of Regulation (EU) 2019/1020 shall apply mutatis mutandis.",
    "order": 969,
    "amended_by": "32026R1744",
    "targets": []
@@ -14703,25 +14703,25 @@
    "targets": []
   },
   {
-   "id": "7f7855fdf9c51985",
+   "id": "f54c8c4d94488027",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-100/2",
    "provision": "art-100",
    "locator": "Art. 100(2)",
-   "text": "Non-compliance with the prohibition of the AI practices referred to in Article 5 shall be subject to administrative fines of up to EUR 1 500 000 .",
+   "text": "Non-compliance with the prohibition of the AI practices referred to in Article 5 shall be subject to administrative fines of up to EUR 1 500 000.",
    "order": 1225,
    "amended_by": null,
    "targets": []
   },
   {
-   "id": "afceb100b8f5b170",
+   "id": "b832c491f7dc85d3",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-100/3",
    "provision": "art-100",
    "locator": "Art. 100(3)",
-   "text": "The non-compliance of the AI system with any requirements or obligations under this Regulation, other than those laid down in Article 5, shall be subject to administrative fines of up to EUR 750 000 .",
+   "text": "The non-compliance of the AI system with any requirements or obligations under this Regulation, other than those laid down in Article 5, shall be subject to administrative fines of up to EUR 750 000.",
    "order": 1226,
    "amended_by": null,
    "targets": []
@@ -14787,13 +14787,13 @@
    "targets": []
   },
   {
-   "id": "cf5a56ca5e2d79df",
+   "id": "20247a78608a7ea8",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-101/1",
    "provision": "art-101",
    "locator": "Art. 101(1)",
-   "text": "The Commission may impose on providers of general-purpose AI models fines not exceeding 3 % of their annual total worldwide turnover in the preceding financial year or EUR 15 000 000 , whichever is higher., when the Commission finds that the provider intentionally or negligently:",
+   "text": "The Commission may impose on providers of general-purpose AI models fines not exceeding 3 % of their annual total worldwide turnover in the preceding financial year or EUR 15 000 000, whichever is higher., when the Commission finds that the provider intentionally or negligently:",
    "order": 1232,
    "amended_by": null,
    "targets": []
@@ -15051,13 +15051,13 @@
    "targets": []
   },
   {
-   "id": "a0a1ec2e2e024477",
+   "id": "2d71f231cedc4226",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-105/s2",
    "provision": "art-105",
    "locator": "Art. 105, subpara. 2",
-   "text": "'5. For Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council ( ), when carrying out its activities pursuant to paragraph 1 and when adopting technical specifications and testing standards in accordance with paragraphs 2 and 3, the Commission shall take into account the requirements set out in Chapter III, Section 2, of that Regulation.",
+   "text": "'5. For Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council, when carrying out its activities pursuant to paragraph 1 and when adopting technical specifications and testing standards in accordance with paragraphs 2 and 3, the Commission shall take into account the requirements set out in Chapter III, Section 2, of that Regulation.",
    "order": 1254,
    "amended_by": null,
    "targets": []
@@ -15087,13 +15087,13 @@
    "targets": []
   },
   {
-   "id": "84ccc9b19816b7e7",
+   "id": "1ec4d7be69edb6b2",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-106/s2",
    "provision": "art-106",
    "locator": "Art. 106, subpara. 2",
-   "text": "'12. When adopting delegated acts pursuant to paragraph 1 and implementing acts pursuant to paragraph 11 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council ( ), the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.",
+   "text": "'12. When adopting delegated acts pursuant to paragraph 1 and implementing acts pursuant to paragraph 11 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.",
    "order": 1257,
    "amended_by": null,
    "targets": []
@@ -15123,13 +15123,13 @@
    "targets": []
   },
   {
-   "id": "a5f6562c294f226b",
+   "id": "7b3daea55bab0a70",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-107/s2",
    "provision": "art-107",
    "locator": "Art. 107, subpara. 2",
-   "text": "'4. When adopting delegated acts pursuant to paragraph 3 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council ( ), the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.",
+   "text": "'4. When adopting delegated acts pursuant to paragraph 3 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.",
    "order": 1260,
    "amended_by": null,
    "targets": []
@@ -15171,49 +15171,49 @@
    "targets": []
   },
   {
-   "id": "c4a8eb3f2f2963ab",
+   "id": "2062c460da89c5c6",
    "document_id": "02024R1689-20260727",
    "kind": "point",
    "key": "art-108/s1/2",
    "provision": "art-108",
    "locator": "Art. 108, subpara. 1, point (2)",
-   "text": "in Article 19, the following paragraph is added: '4. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.' ;",
+   "text": "in Article 19, the following paragraph is added: '4. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';",
    "order": 1264,
    "amended_by": null,
    "targets": []
   },
   {
-   "id": "ed9e94adb1a0ee7e",
+   "id": "70562b85b7a54a10",
    "document_id": "02024R1689-20260727",
    "kind": "point",
    "key": "art-108/s1/3",
    "provision": "art-108",
    "locator": "Art. 108, subpara. 1, point (3)",
-   "text": "in Article 43, the following paragraph is added: '4. When adopting implementing acts pursuant to paragraph 1 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.' ;",
+   "text": "in Article 43, the following paragraph is added: '4. When adopting implementing acts pursuant to paragraph 1 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';",
    "order": 1265,
    "amended_by": null,
    "targets": []
   },
   {
-   "id": "5b30658d57d01e25",
+   "id": "ce84119a704f79ef",
    "document_id": "02024R1689-20260727",
    "kind": "point",
    "key": "art-108/s1/4",
    "provision": "art-108",
    "locator": "Art. 108, subpara. 1, point (4)",
-   "text": "in Article 47, the following paragraph is added: '3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.' ;",
+   "text": "in Article 47, the following paragraph is added: '3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';",
    "order": 1266,
    "amended_by": null,
    "targets": []
   },
   {
-   "id": "94945459ab9819b1",
+   "id": "a2176ed95f23d491",
    "document_id": "02024R1689-20260727",
    "kind": "point",
    "key": "art-108/s1/5",
    "provision": "art-108",
    "locator": "Art. 108, subpara. 1, point (5)",
-   "text": "in Article 57, the following subparagraph is added: 'When adopting those implementing acts concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.' ;",
+   "text": "in Article 57, the following subparagraph is added: 'When adopting those implementing acts concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';",
    "order": 1267,
    "amended_by": null,
    "targets": []
@@ -15255,13 +15255,13 @@
    "targets": []
   },
   {
-   "id": "43df0db6ca953140",
+   "id": "d59bca2bcc1a9ac9",
    "document_id": "02024R1689-20260727",
    "kind": "paragraph",
    "key": "art-109/s2",
    "provision": "art-109",
    "locator": "Art. 109, subpara. 2",
-   "text": "'3. When adopting the implementing acts pursuant to paragraph 2, concerning artificial intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council ( ), the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.",
+   "text": "'3. When adopting the implementing acts pursuant to paragraph 2, concerning artificial intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.",
    "order": 1271,
    "amended_by": null,
    "targets": []

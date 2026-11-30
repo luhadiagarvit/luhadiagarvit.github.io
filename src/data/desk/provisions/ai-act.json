@@ -2542,7 +2542,7 @@
      "20107a34ea781278",
      "75a20980bc3e25cb",
      "69b89ad5335fcbd6",
-     "a5cabb07c3e039a7",
+     "dfe81b45ede019df",
      "a917d13d0b2925a7",
      "45e002228f4ebd98",
      "37b23ada295536c8",
@@ -3721,7 +3721,7 @@
        "tags": []
       },
       {
-       "from_unit": "a5cabb07c3e039a7",
+       "from_unit": "dfe81b45ede019df",
        "to_unit": "eed9476e9c293419",
        "status": "modified",
        "ops": [
@@ -3763,7 +3763,7 @@
         ],
         [
          "del",
-         "and without prior knowledge of the user of the AI system whether the person will be present and can be identified ;"
+         "and without prior knowledge of the user of the AI system whether the person will be present and can be identified;"
         ],
         [
          "ins",
@@ -30157,14 +30157,14 @@
      "140896e35b587428",
      "c22edd50489b1de9",
      "22cbd3438c858439",
-     "f1603356a605c5f7",
+     "8579ff2aeb47b9d3",
      "038436796722981c",
      "e364ac105043b85c",
      "23143f48bfc94f30",
      "93d78b0c2a8c6bb7",
      "1275a645298e7a10",
      "7fe628ea25b95716",
-     "8ccedd0c34ed03fe",
+     "a7159af853841f3c",
      "09465c02ac9a4d2f",
      "cdfb8429bf17b057",
      "2eb6fdbe7aeccf0e",
@@ -31836,24 +31836,12 @@
       },
       {
        "from_unit": "335ed51df227413e",
-       "to_unit": "f1603356a605c5f7",
-       "status": "modified",
+       "to_unit": "8579ff2aeb47b9d3",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "Deployers shall monitor the operation of the high-risk AI system on the basis of the instructions for use and, where relevant, inform providers in accordance with Article 72. Where deployers have reason to consider that the use of the high-risk AI system in accordance with the instructions may result in that AI system presenting a risk within the meaning of Article 79(1), they shall, without undue delay, inform the provider or distributor and the relevant market surveillance authority, and shall suspend the use of that system. Where deployers have identified a serious incident, they shall also immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities of that incident. If the deployer is not able to reach the provider, Article 73 shall apply mutatis "
-        ],
-        [
-         "del",
-         "mutandis."
-        ],
-        [
-         "ins",
-         "mutandis ."
-        ],
-        [
-         "eq",
-         " This obligation shall not cover sensitive operational data of deployers of AI systems which are law enforcement authorities."
+         "Deployers shall monitor the operation of the high-risk AI system on the basis of the instructions for use and, where relevant, inform providers in accordance with Article 72. Where deployers have reason to consider that the use of the high-risk AI system in accordance with the instructions may result in that AI system presenting a risk within the meaning of Article 79(1), they shall, without undue delay, inform the provider or distributor and the relevant market surveillance authority, and shall suspend the use of that system. Where deployers have identified a serious incident, they shall also immediately inform first the provider, and then the importer or distributor and the relevant market surveillance authorities of that incident. If the deployer is not able to reach the provider, Article 73 shall apply mutatis mutandis. This obligation shall not cover sensitive operational data of deployers of AI systems which are law enforcement authorities."
         ]
        ],
        "tags": []
@@ -31932,24 +31920,12 @@
       },
       {
        "from_unit": "4c1b7c7ab759a3a0",
-       "to_unit": "8ccedd0c34ed03fe",
-       "status": "modified",
+       "to_unit": "a7159af853841f3c",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "Without prejudice to Directive (EU) 2016/680, in the framework of an investigation for the targeted search of a person suspected or convicted of having committed a criminal offence, the deployer of a high-risk AI system for post-remote biometric identification shall request an authorisation, ex "
-        ],
-        [
-         "del",
-         "ante,"
-        ],
-        [
-         "ins",
-         "ante ,"
-        ],
-        [
-         "eq",
-         " or without undue delay and no later than 48 hours, by a judicial authority or an administrative authority whose decision is binding and subject to judicial review, for the use of that system, except when it is used for the initial identification of a potential suspect based on objective and verifiable facts directly linked to the offence. Each use shall be limited to what is strictly necessary for the investigation of a specific criminal offence."
+         "Without prejudice to Directive (EU) 2016/680, in the framework of an investigation for the targeted search of a person suspected or convicted of having committed a criminal offence, the deployer of a high-risk AI system for post-remote biometric identification shall request an authorisation, ex ante, or without undue delay and no later than 48 hours, by a judicial authority or an administrative authority whose decision is binding and subject to judicial review, for the use of that system, except when it is used for the initial identification of a potential suspect based on objective and verifiable facts directly linked to the offence. Each use shall be limited to what is strictly necessary for the investigation of a specific criminal offence."
         ]
        ],
        "tags": []
@@ -39649,7 +39625,7 @@
      "0997975d103ca86a",
      "4714af2122962188",
      "bf2fb7aec7420a63",
-     "774e1fe197e10005",
+     "896416099b925622",
      "51ca31a323cea40e",
      "a856c1b2e04b0c01"
     ]
@@ -41203,36 +41179,12 @@
       },
       {
        "from_unit": "94f97b3526a9e6f4",
-       "to_unit": "774e1fe197e10005",
-       "status": "modified",
+       "to_unit": "896416099b925622",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "Where a harmonised standard is adopted by a European standardisation organisation and proposed to the Commission for the publication of its reference in the Official Journal of the European "
-        ],
-        [
-         "del",
-         "Union,"
-        ],
-        [
-         "ins",
-         "Union ,"
-        ],
-        [
-         "eq",
-         " the Commission shall assess the harmonised standard in accordance with Regulation (EU) No 1025/2012. When reference to a harmonised standard is published in the Official Journal of the European "
-        ],
-        [
-         "del",
-         "Union,"
-        ],
-        [
-         "ins",
-         "Union ,"
-        ],
-        [
-         "eq",
-         " the Commission shall repeal the implementing acts referred to in paragraph 1, or parts thereof which cover the same requirements set out in Section 2 of this Chapter or, as applicable, the same obligations set out in Sections 2 and 3 of Chapter V."
+         "Where a harmonised standard is adopted by a European standardisation organisation and proposed to the Commission for the publication of its reference in the Official Journal of the European Union, the Commission shall assess the harmonised standard in accordance with Regulation (EU) No 1025/2012. When reference to a harmonised standard is published in the Official Journal of the European Union, the Commission shall repeal the implementing acts referred to in paragraph 1, or parts thereof which cover the same requirements set out in Section 2 of this Chapter or, as applicable, the same obligations set out in Sections 2 and 3 of Chapter V."
         ]
        ],
        "tags": []
@@ -47986,7 +47938,7 @@
      "0900ddefd26f8a03",
      "d0f7d7cc23c3d699",
      "ca4e8154fe27f69b",
-     "304cace999767136",
+     "96eaefed49a2392f",
      "166643ff8af78231"
     ],
     "02024R1689-20260727": [
@@ -47994,7 +47946,7 @@
      "447892f3c317c081",
      "bec4ec4b2173678e",
      "accdd8f66318f34e",
-     "a4a6b8c2bca61abb",
+     "820c167b4d11090d",
      "a560f1635f723154"
     ]
    },
@@ -48053,12 +48005,12 @@
       },
       {
        "from_unit": null,
-       "to_unit": "304cace999767136",
+       "to_unit": "96eaefed49a2392f",
        "status": "added",
        "ops": [
         [
          "ins",
-         "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 1025."
+         "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 10^25."
         ]
        ],
        "tags": []
@@ -48130,26 +48082,16 @@
        "tags": []
       },
       {
-       "from_unit": "304cace999767136",
-       "to_unit": "a4a6b8c2bca61abb",
-       "status": "modified",
+       "from_unit": "96eaefed49a2392f",
+       "to_unit": "820c167b4d11090d",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than "
-        ],
-        [
-         "del",
-         "1025."
-        ],
-        [
-         "ins",
-         "10 25 ."
+         "A general-purpose AI model shall be presumed to have high impact capabilities pursuant to paragraph 1, point (a), when the cumulative amount of computation used for its training measured in floating point operations is greater than 10^25."
         ]
        ],
-       "tags": [
-        "number-change"
-       ]
+       "tags": []
       },
       {
        "from_unit": "166643ff8af78231",
@@ -69405,7 +69347,7 @@
      "c848fcd8c9c297b4",
      "00dd6ce509b9074a",
      "fdb398d26af2d304",
-     "ce06d00b912a6f0e",
+     "d38804fd4e39dd66",
      "93fb5db5eea9f53d",
      "4d08b551f82e15a3",
      "4bb4c778913a4690",
@@ -69418,7 +69360,7 @@
      "994d701a7655b749",
      "17dd060c32648d76",
      "8ad37ade8b69cb80",
-     "dd9d9c454d2443aa"
+     "b7bdd560ad46b5d9"
     ]
    },
    "comparisons": [
@@ -69756,12 +69698,12 @@
       },
       {
        "from_unit": null,
-       "to_unit": "ce06d00b912a6f0e",
+       "to_unit": "d38804fd4e39dd66",
        "status": "added",
        "ops": [
         [
          "ins",
-         "By way of derogation from Article 73, providers of high-risk AI systems subject to the competence of the AI Office pursuant to paragraph 1 of this Article shall report any serious incidents to the AI Office. Article 73 (2) to (9), shall apply mutatis mutandis . The AI Office shall promptly transmit the relevant information to the market surveillance authority of the Member State in the territory of which the provider or its legal representative is situated."
+         "By way of derogation from Article 73, providers of high-risk AI systems subject to the competence of the AI Office pursuant to paragraph 1 of this Article shall report any serious incidents to the AI Office. Article 73 (2) to (9), shall apply mutatis mutandis. The AI Office shall promptly transmit the relevant information to the market surveillance authority of the Member State in the territory of which the provider or its legal representative is situated."
         ]
        ],
        "tags": []
@@ -69912,20 +69854,12 @@
       },
       {
        "from_unit": "75375f8b4ce11ae3",
-       "to_unit": "dd9d9c454d2443aa",
-       "status": "modified",
+       "to_unit": "b7bdd560ad46b5d9",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "Where a market surveillance authority is unable to conclude its investigation of the high-risk AI system because of its inability to access certain information related to the general-purpose AI model despite having made all appropriate efforts to obtain that information, it may submit a reasoned request to the AI Office, by which access to that information shall be enforced. In that case, the AI Office shall supply to the applicant authority without delay, and in any event within 30 days, any information that the AI Office considers to be relevant in order to establish whether a high-risk AI system is non-compliant. Market surveillance authorities shall safeguard the confidentiality of the information that they obtain in accordance with Article 78 of this Regulation. The procedure provided for in Chapter VI of Regulation (EU) 2019/1020 shall apply mutatis "
-        ],
-        [
-         "del",
-         "mutandis."
-        ],
-        [
-         "ins",
-         "mutandis ."
+         "Where a market surveillance authority is unable to conclude its investigation of the high-risk AI system because of its inability to access certain information related to the general-purpose AI model despite having made all appropriate efforts to obtain that information, it may submit a reasoned request to the AI Office, by which access to that information shall be enforced. In that case, the AI Office shall supply to the applicant authority without delay, and in any event within 30 days, any information that the AI Office considers to be relevant in order to establish whether a high-risk AI system is non-compliant. Market surveillance authorities shall safeguard the confidentiality of the information that they obtain in accordance with Article 78 of this Regulation. The procedure provided for in Chapter VI of Regulation (EU) 2019/1020 shall apply mutatis mutandis."
         ]
        ],
        "tags": []
@@ -69940,7 +69874,7 @@
    "versions": {
     "02024R1689-20260727": [
      "486e1efa89e6fe99",
-     "2a6385c91242ac79",
+     "ed11126f7da376b6",
      "7d0daf02e5f1966f",
      "aa42b48789bb8fd0",
      "ce361bf114b62abf",
@@ -69981,12 +69915,12 @@
       },
       {
        "from_unit": null,
-       "to_unit": "2a6385c91242ac79",
+       "to_unit": "ed11126f7da376b6",
        "status": "added",
        "ops": [
         [
          "ins",
-         "When exercising its tasks of supervision and enforcement laid down in Article 75(1) of this Regulation, the AI Office shall have all the powers of a market surveillance authority provided for in this Section and in Article 14(4) and Article 16(3) of Regulation (EU) 2019/1020. The AI Office shall be authorised to fully reclaim from the relevant operator the totality of the costs of its supervision and enforcement activities with respect to instances of non-compliance, including costs for human and technical resources, in accordance with Article 15 of Regulation (EU) 2019/1020. Article 17 of Regulation (EU) 2019/1020 shall apply mutatis mutandis ."
+         "When exercising its tasks of supervision and enforcement laid down in Article 75(1) of this Regulation, the AI Office shall have all the powers of a market surveillance authority provided for in this Section and in Article 14(4) and Article 16(3) of Regulation (EU) 2019/1020. The AI Office shall be authorised to fully reclaim from the relevant operator the totality of the costs of its supervision and enforcement activities with respect to instances of non-compliance, including costs for human and technical resources, in accordance with Article 15 of Regulation (EU) 2019/1020. Article 17 of Regulation (EU) 2019/1020 shall apply mutatis mutandis."
         ]
        ],
        "tags": []
@@ -72202,7 +72136,7 @@
     "32024R1689": [
      "12bf9ae0f1eca6d0",
      "920cc9ef17539f90",
-     "57606cbce188888d",
+     "bba33d0c059992b4",
      "a30d042df2a2e43a",
      "a9da02b0a1fb282c",
      "d61ef71d82f59c43",
@@ -72575,7 +72509,7 @@
       },
       {
        "from_unit": "e123ea8b788ba8cf",
-       "to_unit": "57606cbce188888d",
+       "to_unit": "bba33d0c059992b4",
        "status": "modified",
        "ops": [
         [
@@ -72652,23 +72586,11 @@
         ],
         [
          "del",
-         "know-how"
+         "know-how and business information (trade secrets) against their unlawful acquisition, use and disclosure apply."
         ],
         [
          "ins",
-         "Council"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "and business information (trade secrets) against their unlawful acquisition, use and disclosure apply."
-        ],
-        [
-         "ins",
-         ";"
+         "Council;"
         ]
        ],
        "tags": [
@@ -73077,21 +72999,13 @@
        "tags": []
       },
       {
-       "from_unit": "57606cbce188888d",
+       "from_unit": "bba33d0c059992b4",
        "to_unit": "59144b85e6e39404",
-       "status": "modified",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "the intellectual property rights and confidential business information or trade secrets of a natural or legal person, including source code, except in the cases referred to in Article 5 of Directive (EU) 2016/943 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council ;"
-        ],
-        [
-         "ins",
-         "Council;"
+         "the intellectual property rights and confidential business information or trade secrets of a natural or legal person, including source code, except in the cases referred to in Article 5 of Directive (EU) 2016/943 of the European Parliament and of the Council;"
         ]
        ],
        "tags": []
@@ -83334,8 +83248,8 @@
      "43da688693ee8cbf",
      "5efb4579bf246a91",
      "2f3d5113cf914712",
-     "7f7855fdf9c51985",
-     "afceb100b8f5b170",
+     "f54c8c4d94488027",
+     "b832c491f7dc85d3",
      "d62deeea2ba931fe",
      "3ed7c46c28a64221",
      "cd85abf2d72209fa",
@@ -84087,40 +84001,24 @@
       },
       {
        "from_unit": "4b6c7e8ef2b78c3d",
-       "to_unit": "7f7855fdf9c51985",
-       "status": "modified",
+       "to_unit": "f54c8c4d94488027",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "Non-compliance with the prohibition of the AI practices referred to in Article 5 shall be subject to administrative fines of up to EUR 1 500 "
-        ],
-        [
-         "del",
-         "000."
-        ],
-        [
-         "ins",
-         "000 ."
+         "Non-compliance with the prohibition of the AI practices referred to in Article 5 shall be subject to administrative fines of up to EUR 1 500 000."
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "41c000857e96343f",
-       "to_unit": "afceb100b8f5b170",
-       "status": "modified",
+       "to_unit": "b832c491f7dc85d3",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "The non-compliance of the AI system with any requirements or obligations under this Regulation, other than those laid down in Article 5, shall be subject to administrative fines of up to EUR 750 "
-        ],
-        [
-         "del",
-         "000."
-        ],
-        [
-         "ins",
-         "000 ."
+         "The non-compliance of the AI system with any requirements or obligations under this Regulation, other than those laid down in Article 5, shall be subject to administrative fines of up to EUR 750 000."
         ]
        ],
        "tags": []
@@ -84197,7 +84095,7 @@
     ],
     "02024R1689-20260727": [
      "2c4287735b71bc0c",
-     "cf5a56ca5e2d79df",
+     "20247a78608a7ea8",
      "6481bae88203e95b",
      "9420e913751a3706",
      "b247b3b8075cc768",
@@ -84379,24 +84277,12 @@
       },
       {
        "from_unit": "9bfc6fc34e188406",
-       "to_unit": "cf5a56ca5e2d79df",
-       "status": "modified",
+       "to_unit": "20247a78608a7ea8",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "The Commission may impose on providers of general-purpose AI models fines not exceeding 3 % of their annual total worldwide turnover in the preceding financial year or EUR 15 000 "
-        ],
-        [
-         "del",
-         "000,"
-        ],
-        [
-         "ins",
-         "000 ,"
-        ],
-        [
-         "eq",
-         " whichever is higher., when the Commission finds that the provider intentionally or negligently:"
+         "The Commission may impose on providers of general-purpose AI models fines not exceeding 3 % of their annual total worldwide turnover in the preceding financial year or EUR 15 000 000, whichever is higher., when the Commission finds that the provider intentionally or negligently:"
         ]
        ],
        "tags": []
@@ -85418,7 +85304,7 @@
     "02024R1689-20260727": [
      "d83ced6bc6e60578",
      "2f0dae0fd126550e",
-     "a0a1ec2e2e024477"
+     "2d71f231cedc4226"
     ]
    },
    "comparisons": [
@@ -85671,24 +85557,12 @@
       },
       {
        "from_unit": "ddf24b8b2817b123",
-       "to_unit": "a0a1ec2e2e024477",
-       "status": "modified",
+       "to_unit": "2d71f231cedc4226",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "'5. For Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ( ),"
-        ],
-        [
-         "eq",
-         " when carrying out its activities pursuant to paragraph 1 and when adopting technical specifications and testing standards in accordance with paragraphs 2 and 3, the Commission shall take into account the requirements set out in Chapter III, Section 2, of that Regulation."
+         "'5. For Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council, when carrying out its activities pursuant to paragraph 1 and when adopting technical specifications and testing standards in accordance with paragraphs 2 and 3, the Commission shall take into account the requirements set out in Chapter III, Section 2, of that Regulation."
         ]
        ],
        "tags": []
@@ -85723,7 +85597,7 @@
     "02024R1689-20260727": [
      "4d48eb0bddadea38",
      "23c67ca5366d206b",
-     "84ccc9b19816b7e7"
+     "1ec4d7be69edb6b2"
     ]
    },
    "comparisons": [
@@ -85976,24 +85850,12 @@
       },
       {
        "from_unit": "526c9411411a1bc1",
-       "to_unit": "84ccc9b19816b7e7",
-       "status": "modified",
+       "to_unit": "1ec4d7be69edb6b2",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "'12. When adopting delegated acts pursuant to paragraph 1 and implementing acts pursuant to paragraph 11 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ( ),"
-        ],
-        [
-         "eq",
-         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
+         "'12. When adopting delegated acts pursuant to paragraph 1 and implementing acts pursuant to paragraph 11 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
         ]
        ],
        "tags": []
@@ -86028,7 +85890,7 @@
     "02024R1689-20260727": [
      "dc853c2d0f69485d",
      "5be2d98b3196786c",
-     "a5f6562c294f226b"
+     "7b3daea55bab0a70"
     ]
    },
    "comparisons": [
@@ -86281,24 +86143,12 @@
       },
       {
        "from_unit": "788a6237ca5c8da3",
-       "to_unit": "a5f6562c294f226b",
-       "status": "modified",
+       "to_unit": "7b3daea55bab0a70",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "'4. When adopting delegated acts pursuant to paragraph 3 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ( ),"
-        ],
-        [
-         "eq",
-         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
+         "'4. When adopting delegated acts pursuant to paragraph 3 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
         ]
        ],
        "tags": []
@@ -86327,7 +86177,7 @@
      "c67f647d1d4276ee",
      "35aaf73d0729364d",
      "16d2836308224cf5",
-     "52bf58794e002b90"
+     "4097b3ae892cf50e"
     ],
     "ST-15698-2022-INIT": [
      "fce0b83a4fc63516",
@@ -86345,26 +86195,26 @@
      "a2dfc13e71c80147",
      "06a8b11ae1a15bcf",
      "ee1e8d88578b42b5",
-     "5d865528d2d82457"
+     "8a33558053e9cbfc"
     ],
     "32024R1689": [
      "67d2d9ea70e3fa41",
      "a794fe11a157a787",
      "e433b7cd5241f660",
-     "717e51241f3ac842",
-     "bcaa3f8870c9b70e",
-     "fd1922474a1434c9",
-     "f08466cc688523ec",
+     "8d81aa2af24ad98c",
+     "fae8141bfe0e8654",
+     "8e2cdeb3f20cdbfd",
+     "d0ef5711d9bb413d",
      "196ae21feab57cae"
     ],
     "02024R1689-20260727": [
      "23df823fe1499017",
      "9dcbed5be8e34f87",
      "62213bd78efcabd2",
-     "c4a8eb3f2f2963ab",
-     "ed9e94adb1a0ee7e",
-     "5b30658d57d01e25",
-     "94945459ab9819b1",
+     "2062c460da89c5c6",
+     "70562b85b7a54a10",
+     "ce84119a704f79ef",
+     "a2176ed95f23d491",
      "d73536a707e2cc45"
     ]
    },
@@ -86585,13 +86435,13 @@
        "tags": []
       },
       {
-       "from_unit": "52bf58794e002b90",
-       "to_unit": "5d865528d2d82457",
+       "from_unit": "4097b3ae892cf50e",
+       "to_unit": "8a33558053e9cbfc",
        "status": "unchanged",
        "ops": [
         [
          "eq",
-         "\"3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components in the meaning of Regulation (EU) YYY/XX [on Artificial Intelligence] , the requirements set out in Title III, Chapter 2 of that Regulation shall be taken into account.\"."
+         "\"3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components in the meaning of Regulation (EU) YYY/XX [on Artificial Intelligence], the requirements set out in Title III, Chapter 2 of that Regulation shall be taken into account.\"."
         ]
        ],
        "tags": [
@@ -86726,48 +86576,48 @@
       },
       {
        "from_unit": null,
-       "to_unit": "717e51241f3ac842",
+       "to_unit": "8d81aa2af24ad98c",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 19, the following paragraph is added: '4. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.'"
+         "in Article 19, the following paragraph is added: '4. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "bcaa3f8870c9b70e",
+       "to_unit": "fae8141bfe0e8654",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 43, the following paragraph is added: '4. When adopting implementing acts pursuant to paragraph 1 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.'"
+         "in Article 43, the following paragraph is added: '4. When adopting implementing acts pursuant to paragraph 1 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "fd1922474a1434c9",
+       "to_unit": "8e2cdeb3f20cdbfd",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 47, the following paragraph is added: '3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.'"
+         "in Article 47, the following paragraph is added: '3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "f08466cc688523ec",
+       "to_unit": "d0ef5711d9bb413d",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 57, the following subparagraph is added: 'When adopting those implementing acts concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.'"
+         "in Article 57, the following subparagraph is added: 'When adopting those implementing acts concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
@@ -86941,13 +86791,13 @@
        "tags": []
       },
       {
-       "from_unit": "5d865528d2d82457",
+       "from_unit": "8a33558053e9cbfc",
        "to_unit": null,
        "status": "deleted",
        "ops": [
         [
          "del",
-         "\"3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components in the meaning of Regulation (EU) YYY/XX [on Artificial Intelligence] , the requirements set out in Title III, Chapter 2 of that Regulation shall be taken into account.\"."
+         "\"3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components in the meaning of Regulation (EU) YYY/XX [on Artificial Intelligence], the requirements set out in Title III, Chapter 2 of that Regulation shall be taken into account.\"."
         ]
        ],
        "tags": []
@@ -86995,65 +86845,49 @@
        "tags": []
       },
       {
-       "from_unit": "717e51241f3ac842",
-       "to_unit": "c4a8eb3f2f2963ab",
-       "status": "modified",
+       "from_unit": "8d81aa2af24ad98c",
+       "to_unit": "2062c460da89c5c6",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "in Article 19, the following paragraph is added: '4. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.'"
-        ],
-        [
-         "ins",
-         " ;"
+         "in Article 19, the following paragraph is added: '4. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
-       "from_unit": "bcaa3f8870c9b70e",
-       "to_unit": "ed9e94adb1a0ee7e",
-       "status": "modified",
+       "from_unit": "fae8141bfe0e8654",
+       "to_unit": "70562b85b7a54a10",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "in Article 43, the following paragraph is added: '4. When adopting implementing acts pursuant to paragraph 1 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.'"
-        ],
-        [
-         "ins",
-         " ;"
+         "in Article 43, the following paragraph is added: '4. When adopting implementing acts pursuant to paragraph 1 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
-       "from_unit": "fd1922474a1434c9",
-       "to_unit": "5b30658d57d01e25",
-       "status": "modified",
+       "from_unit": "8e2cdeb3f20cdbfd",
+       "to_unit": "ce84119a704f79ef",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "in Article 47, the following paragraph is added: '3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.'"
-        ],
-        [
-         "ins",
-         " ;"
+         "in Article 47, the following paragraph is added: '3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
-       "from_unit": "f08466cc688523ec",
-       "to_unit": "94945459ab9819b1",
-       "status": "modified",
+       "from_unit": "d0ef5711d9bb413d",
+       "to_unit": "a2176ed95f23d491",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "in Article 57, the following subparagraph is added: 'When adopting those implementing acts concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.'"
-        ],
-        [
-         "ins",
-         " ;"
+         "in Article 57, the following subparagraph is added: 'When adopting those implementing acts concerning Artificial Intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
@@ -87100,7 +86934,7 @@
     "02024R1689-20260727": [
      "27b4bb4a1bde576a",
      "99c3423cc45599d5",
-     "43df0db6ca953140"
+     "d59bca2bcc1a9ac9"
     ]
    },
    "comparisons": [
@@ -87353,24 +87187,12 @@
       },
       {
        "from_unit": "133c9d17236ecfa7",
-       "to_unit": "43df0db6ca953140",
-       "status": "modified",
+       "to_unit": "d59bca2bcc1a9ac9",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "'3. When adopting the implementing acts pursuant to paragraph 2, concerning artificial intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ( ),"
-        ],
-        [
-         "eq",
-         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
+         "'3. When adopting the implementing acts pursuant to paragraph 2, concerning artificial intelligence systems which are safety components within the meaning of Regulation (EU) 2024/1689 of the European Parliament and of the Council, the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
         ]
        ],
        "tags": []
@@ -87385,7 +87207,7 @@
    "versions": {
     "32024R1689": [
      "ac292fb263908851",
-     "4ef7bc901b0763fa",
+     "c236c1b8c33d0a2c",
      "67d2a7374827b522"
     ],
     "02024R1689-20260727": [
@@ -87413,12 +87235,12 @@
       },
       {
        "from_unit": null,
-       "to_unit": "4ef7bc901b0763fa",
+       "to_unit": "c236c1b8c33d0a2c",
        "status": "added",
        "ops": [
         [
          "ins",
-         "In Annex I to Directive (EU) 2020/1828 of the European Parliament and of the Council , the following point is added:"
+         "In Annex I to Directive (EU) 2020/1828 of the European Parliament and of the Council, the following point is added:"
         ]
        ],
        "tags": []
@@ -87454,25 +87276,13 @@
        "tags": []
       },
       {
-       "from_unit": "4ef7bc901b0763fa",
+       "from_unit": "c236c1b8c33d0a2c",
        "to_unit": "753cece69c685986",
-       "status": "modified",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "In Annex I to Directive (EU) 2020/1828 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council ,"
-        ],
-        [
-         "ins",
-         "Council,"
-        ],
-        [
-         "eq",
-         " the following point is added:"
+         "In Annex I to Directive (EU) 2020/1828 of the European Parliament and of the Council, the following point is added:"
         ]
        ],
        "tags": []
@@ -101430,10 +101240,10 @@
      "1ba9534cb6e8028b"
     ],
     "ST-15698-2022-INIT": [
-     "86ff60ca9d083c4c"
+     "3370b6cc684be2a4"
     ],
     "32024R1689": [
-     "68d0dbed9053e716"
+     "3b2255b6e3ed2cd8"
     ]
    },
    "comparisons": [
@@ -101443,7 +101253,7 @@
      "pairs": [
       {
        "from_unit": "1ba9534cb6e8028b",
-       "to_unit": "86ff60ca9d083c4c",
+       "to_unit": "3370b6cc684be2a4",
        "status": "modified",
        "ops": [
         [
@@ -101472,27 +101282,7 @@
         ],
         [
          "eq",
-         " as stated by the European "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " and it ensures the protection of ethical principles, as specifically requested by the European "
-        ],
-        [
-         "del",
-         "Parliament."
-        ],
-        [
-         "ins",
-         "Parliament ."
+         " as stated by the European Council, and it ensures the protection of ethical principles, as specifically requested by the European Parliament."
         ]
        ],
        "tags": []
@@ -101504,8 +101294,8 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "86ff60ca9d083c4c",
-       "to_unit": "68d0dbed9053e716",
+       "from_unit": "3370b6cc684be2a4",
+       "to_unit": "3b2255b6e3ed2cd8",
        "status": "modified",
        "ops": [
         [
@@ -101734,7 +101524,7 @@
         ],
         [
          "eq",
-         " as stated by the European Council , and it ensures the protection of ethical principles, as specifically requested by the European Parliament ."
+         " as stated by the European Council, and it ensures the protection of ethical principles, as specifically requested by the European Parliament."
         ]
        ],
        "tags": [
@@ -101760,7 +101550,7 @@
      "70cbbbdd8f4698a6"
     ],
     "32024R1689": [
-     "aeb7138dd317f5cc"
+     "bbdb214bc6a39f70"
     ]
    },
    "comparisons": [
@@ -102124,7 +101914,7 @@
      "pairs": [
       {
        "from_unit": "a6b1aa1caaa729f3",
-       "to_unit": "aeb7138dd317f5cc",
+       "to_unit": "bbdb214bc6a39f70",
        "status": "modified",
        "ops": [
         [
@@ -102177,7 +101967,7 @@
         ],
         [
          "ins",
-         " should be laid down consistently with Regulation (EC) No 765/2008 of the European Parliament and of the Council , Decision No 768/2008/EC of the European Parliament and of the Council and Regulation (EU) 2019/1020 of the European Parliament and of the Council (New Legislative Framework). The harmonised rules"
+         " should be laid down consistently with Regulation (EC) No 765/2008 of the European Parliament and of the Council, Decision No 768/2008/EC of the European Parliament and of the Council and Regulation (EU) 2019/1020 of the European Parliament and of the Council (New Legislative Framework). The harmonised rules"
         ],
         [
          "eq",
@@ -102586,7 +102376,7 @@
      "a9eeb28ac63bc2f6"
     ],
     "32024R1689": [
-     "fc32405e4a4e80c0"
+     "0e1b1d25bfa51a78"
     ]
    },
    "comparisons": [
@@ -102614,7 +102404,7 @@
      "pairs": [
       {
        "from_unit": "a9eeb28ac63bc2f6",
-       "to_unit": "fc32405e4a4e80c0",
+       "to_unit": "0e1b1d25bfa51a78",
        "status": "modified",
        "ops": [
         [
@@ -102635,7 +102425,7 @@
         ],
         [
          "ins",
-         "safeguarded in particular by Regulations (EU) 2016/679 and (EU) 2018/1725 of the European Parliament and of the Council and Directive (EU) 2016/680 of the European Parliament and of the Council . Directive 2002/58/EC of the European Parliament and of the Council additionally protects private life and the confidentiality of communications, including by way of providing conditions for any storing of personal and non-personal data in, and access from, terminal equipment. Those Union legal acts provide the basis for sustainable and responsible data processing, including where data sets include a mix of personal and non-personal data. This Regulation does not seek"
+         "safeguarded in particular by Regulations (EU) 2016/679 and (EU) 2018/1725 of the European Parliament and of the Council and Directive (EU) 2016/680 of the European Parliament and of the Council. Directive 2002/58/EC of the European Parliament and of the Council additionally protects private life and the confidentiality of communications, including by way of providing conditions for any storing of personal and non-personal data in, and access from, terminal equipment. Those Union legal acts provide the basis for sustainable and responsible data processing, including where data sets include a mix of personal and non-personal data. This Regulation does not seek"
         ],
         [
          "eq",
@@ -102727,7 +102517,7 @@
      "353dd3f8b5523c7e"
     ],
     "32024R1689": [
-     "154c900f53385aa2"
+     "e1442a361b6521c5"
     ]
    },
    "comparisons": [
@@ -102755,7 +102545,7 @@
      "pairs": [
       {
        "from_unit": "353dd3f8b5523c7e",
-       "to_unit": "154c900f53385aa2",
+       "to_unit": "e1442a361b6521c5",
        "status": "modified",
        "ops": [
         [
@@ -102816,15 +102606,15 @@
         ],
         [
          "eq",
-         " of the European Parliament and of the Council "
+         " of the European Parliament and of the "
         ],
         [
          "del",
-         "[as amended by the Digital Services Act]."
+         "Council [as amended by the Digital Services Act]."
         ],
         [
          "ins",
-         "."
+         "Council."
         ]
        ],
        "tags": [
@@ -102874,7 +102664,7 @@
     ],
     "ST-15698-2022-INIT": [
      "11482ffeb0274901",
-     "ff5064dae952cf85"
+     "eac2ea1f102dedce"
     ],
     "32024R1689": [
      "882ecf055cb881ab"
@@ -102899,7 +102689,7 @@
       },
       {
        "from_unit": "5ed15077fdd81c1f",
-       "to_unit": "ff5064dae952cf85",
+       "to_unit": "eac2ea1f102dedce",
        "status": "modified",
        "ops": [
         [
@@ -102912,27 +102702,7 @@
         ],
         [
          "eq",
-         " should be interpreted consistently with the notion of biometric data as defined in Article 4(14) of Regulation (EU) 2016/679 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " Article 3(18) of Regulation (EU) 2018/1725 of the European Parliament and of the Council and Article 3(13) of Directive (EU) 2016/680 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council."
-        ],
-        [
-         "ins",
-         "Council ."
+         " should be interpreted consistently with the notion of biometric data as defined in Article 4(14) of Regulation (EU) 2016/679 of the European Parliament and of the Council, Article 3(18) of Regulation (EU) 2018/1725 of the European Parliament and of the Council and Article 3(13) of Directive (EU) 2016/680 of the European Parliament and of the Council."
         ]
        ],
        "tags": []
@@ -103022,13 +102792,13 @@
        ]
       },
       {
-       "from_unit": "ff5064dae952cf85",
+       "from_unit": "eac2ea1f102dedce",
        "to_unit": null,
        "status": "deleted",
        "ops": [
         [
          "del",
-         "The notion of biometric data used in this Regulation should be interpreted consistently with the notion of biometric data as defined in Article 4(14) of Regulation (EU) 2016/679 of the European Parliament and of the Council , Article 3(18) of Regulation (EU) 2018/1725 of the European Parliament and of the Council and Article 3(13) of Directive (EU) 2016/680 of the European Parliament and of the Council ."
+         "The notion of biometric data used in this Regulation should be interpreted consistently with the notion of biometric data as defined in Article 4(14) of Regulation (EU) 2016/679 of the European Parliament and of the Council, Article 3(18) of Regulation (EU) 2018/1725 of the European Parliament and of the Council and Article 3(13) of Directive (EU) 2016/680 of the European Parliament and of the Council."
         ]
        ],
        "tags": []
@@ -106077,7 +105847,7 @@
      "0ee4258a9c62de02"
     ],
     "32024R1689": [
-     "6cf50391bf7486cb"
+     "2cedb0b041c64862"
     ]
    },
    "comparisons": [
@@ -106656,7 +106426,7 @@
      "pairs": [
       {
        "from_unit": "0ee4258a9c62de02",
-       "to_unit": "6cf50391bf7486cb",
+       "to_unit": "2cedb0b041c64862",
        "status": "modified",
        "ops": [
         [
@@ -106877,7 +106647,7 @@
         ],
         [
          "ins",
-         "2019/882 of the European Parliament and of the Council ,"
+         "2019/882 of the European Parliament and of the Council,"
         ],
         [
          "eq",
@@ -107109,7 +106879,7 @@
         ],
         [
          "ins",
-         "the European Parliament and of the Council , in particular"
+         "the European Parliament and of the Council, in particular"
         ],
         [
          "eq",
@@ -107634,7 +107404,7 @@
      "88a27c88b4c41b40"
     ],
     "32024R1689": [
-     "90a3b8d7892ae17d"
+     "2f1857bd694c710a"
     ]
    },
    "comparisons": [
@@ -107674,7 +107444,7 @@
      "pairs": [
       {
        "from_unit": "88a27c88b4c41b40",
-       "to_unit": "90a3b8d7892ae17d",
+       "to_unit": "2f1857bd694c710a",
        "status": "modified",
        "ops": [
         [
@@ -107843,19 +107613,15 @@
         ],
         [
          "eq",
-         " the 32 criminal offences listed in the Council Framework Decision "
-        ],
-        [
-         "del",
-         "2002/584/JHA,"
+         " the 32 criminal offences listed in the Council Framework Decision 2002/584/JHA, "
         ],
         [
          "ins",
-         "2002/584/JHA , taking into account that"
+         "taking into account that "
         ],
         [
          "eq",
-         " some "
+         "some "
         ],
         [
          "del",
@@ -107931,7 +107697,7 @@
         ],
         [
          "ins",
-         "An imminent threat to life or the physical safety of natural persons could also result from a serious disruption of critical infrastructure, as defined in Article 2, point (4) of Directive (EU) 2022/2557 of the European Parliament and of the Council , where the disruption or destruction of such critical infrastructure would result in an imminent threat to life or the physical safety of a person, including through serious harm to the provision of basic supplies to the population or to the exercise of the core function of the State. "
+         "An imminent threat to life or the physical safety of natural persons could also result from a serious disruption of critical infrastructure, as defined in Article 2, point (4) of Directive (EU) 2022/2557 of the European Parliament and of the Council, where the disruption or destruction of such critical infrastructure would result in an imminent threat to life or the physical safety of a person, including through serious harm to the provision of basic supplies to the population or to the exercise of the core function of the State. "
         ],
         [
          "eq",
@@ -109381,7 +109147,7 @@
      "28c5f608576bb551"
     ],
     "32024R1689": [
-     "f3e432a4e5fb7191"
+     "0706ed8509250e0c"
     ]
    },
    "comparisons": [
@@ -109409,7 +109175,7 @@
      "pairs": [
       {
        "from_unit": "28c5f608576bb551",
-       "to_unit": "f3e432a4e5fb7191",
+       "to_unit": "0706ed8509250e0c",
        "status": "modified",
        "ops": [
         [
@@ -109438,7 +109204,7 @@
         ],
         [
          "ins",
-         "On the basis of the New Legislative Framework, as clarified in the Commission notice 'The \"Blue Guide\" on the implementation of EU product rules 2022' , the general rule is that more than one legal act of Union harmonisation legislation, such as Regulations (EU) 2017/745 and (EU) 2017/746 of the European Parliament and of the Council or Directive 2006/42/EC of the European Parliament and of the Council , may be applicable to one product, since the making available or putting into service can take place only when the product complies with all applicable Union harmonisation legislation. To ensure consistency and avoid unnecessary administrative burdens or costs, providers of a product that contains one or more high-risk AI systems, to which the requirements of this Regulation and of the Union harmonisation legislation listed in an annex to this Regulation apply, should have flexibility with regard to operational decisions on how to ensure compliance of a product that contains one or more AI systems with all applicable requirements of the Union harmonisation legislation in an optimal manner. "
+         "On the basis of the New Legislative Framework, as clarified in the Commission notice 'The \"Blue Guide\" on the implementation of EU product rules 2022', the general rule is that more than one legal act of Union harmonisation legislation, such as Regulations (EU) 2017/745 and (EU) 2017/746 of the European Parliament and of the Council or Directive 2006/42/EC of the European Parliament and of the Council, may be applicable to one product, since the making available or putting into service can take place only when the product complies with all applicable Union harmonisation legislation. To ensure consistency and avoid unnecessary administrative burdens or costs, providers of a product that contains one or more high-risk AI systems, to which the requirements of this Regulation and of the Union harmonisation legislation listed in an annex to this Regulation apply, should have flexibility with regard to operational decisions on how to ensure compliance of a product that contains one or more AI systems with all applicable requirements of the Union harmonisation legislation in an optimal manner. "
         ],
         [
          "eq",
@@ -109627,10 +109393,10 @@
      "d9352d6cd0ea9898"
     ],
     "ST-15698-2022-INIT": [
-     "13b579cd4eeb0bd8"
+     "a5972b45cc17bb48"
     ],
     "32024R1689": [
-     "dbf6734c48dfc51d"
+     "d8e0fe9ed360f7f4"
     ]
    },
    "comparisons": [
@@ -109640,108 +109406,12 @@
      "pairs": [
       {
        "from_unit": "d9352d6cd0ea9898",
-       "to_unit": "13b579cd4eeb0bd8",
-       "status": "modified",
+       "to_unit": "a5972b45cc17bb48",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "As regards high-risk AI systems that are safety components of products or systems, or which are themselves products or systems falling within the scope of Regulation (EC) No 300/2008 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " Regulation (EU) No 167/2013 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " Regulation (EU) No 168/2013 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " Directive 2014/90/EU of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " Directive (EU) 2016/797 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " Regulation (EU) 2018/858 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " Regulation (EU) 2018/1139 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " and Regulation (EU) 2019/2144 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " it is appropriate to amend those acts to ensure that the Commission takes into account, on the basis of the technical and regulatory specificities of each sector, and without interfering with existing governance, conformity assessment and enforcement mechanisms and authorities established therein, the mandatory requirements for high-risk AI systems laid down in this Regulation when adopting any relevant future delegated or implementing acts on the basis of those acts."
+         "As regards high-risk AI systems that are safety components of products or systems, or which are themselves products or systems falling within the scope of Regulation (EC) No 300/2008 of the European Parliament and of the Council, Regulation (EU) No 167/2013 of the European Parliament and of the Council, Regulation (EU) No 168/2013 of the European Parliament and of the Council, Directive 2014/90/EU of the European Parliament and of the Council, Directive (EU) 2016/797 of the European Parliament and of the Council, Regulation (EU) 2018/858 of the European Parliament and of the Council, Regulation (EU) 2018/1139 of the European Parliament and of the Council, and Regulation (EU) 2019/2144 of the European Parliament and of the Council, it is appropriate to amend those acts to ensure that the Commission takes into account, on the basis of the technical and regulatory specificities of each sector, and without interfering with existing governance, conformity assessment and enforcement mechanisms and authorities established therein, the mandatory requirements for high-risk AI systems laid down in this Regulation when adopting any relevant future delegated or implementing acts on the basis of those acts."
         ]
        ],
        "tags": []
@@ -109753,13 +109423,13 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "13b579cd4eeb0bd8",
-       "to_unit": "dbf6734c48dfc51d",
+       "from_unit": "a5972b45cc17bb48",
+       "to_unit": "d8e0fe9ed360f7f4",
        "status": "modified",
        "ops": [
         [
          "eq",
-         "As regards high-risk AI systems that are safety components of products or systems, or which are themselves products or systems falling within the scope of Regulation (EC) No 300/2008 of the European Parliament and of the Council , Regulation (EU) No 167/2013 of the European Parliament and of the Council , Regulation (EU) No 168/2013 of the European Parliament and of the Council , Directive 2014/90/EU of the European Parliament and of the Council , Directive (EU) 2016/797 of the European Parliament and of the Council , Regulation (EU) 2018/858 of the European Parliament and of the Council , Regulation (EU) 2018/1139 of the European Parliament and of the Council , and Regulation (EU) 2019/2144 of the European Parliament and of the Council , it is appropriate to amend those acts to ensure that the Commission takes into account, on the basis of the technical and regulatory specificities of each sector, and without interfering with existing governance, conformity assessment and enforcement mechanisms and authorities established therein, the mandatory requirements for high-risk AI systems laid down in this Regulation when adopting any relevant "
+         "As regards high-risk AI systems that are safety components of products or systems, or which are themselves products or systems falling within the scope of Regulation (EC) No 300/2008 of the European Parliament and of the Council, Regulation (EU) No 167/2013 of the European Parliament and of the Council, Regulation (EU) No 168/2013 of the European Parliament and of the Council, Directive 2014/90/EU of the European Parliament and of the Council, Directive (EU) 2016/797 of the European Parliament and of the Council, Regulation (EU) 2018/858 of the European Parliament and of the Council, Regulation (EU) 2018/1139 of the European Parliament and of the Council, and Regulation (EU) 2019/2144 of the European Parliament and of the Council, it is appropriate to amend those acts to ensure that the Commission takes into account, on the basis of the technical and regulatory specificities of each sector, and without interfering with existing governance, conformity assessment and enforcement mechanisms and authorities established therein, the mandatory requirements for high-risk AI systems laid down in this Regulation when adopting any relevant "
         ],
         [
          "del",
@@ -109881,7 +109551,7 @@
      "ad11e47be77ef43a"
     ],
     "ST-15698-2022-INIT": [
-     "cb49ea4814d51e08"
+     "b31e173eb3d3bc2e"
     ],
     "32024R1689": [
      "144681f6a4065a17"
@@ -109894,24 +109564,12 @@
      "pairs": [
       {
        "from_unit": "ad11e47be77ef43a",
-       "to_unit": "cb49ea4814d51e08",
-       "status": "modified",
+       "to_unit": "b31e173eb3d3bc2e",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "The classification of an AI system as high-risk pursuant to this Regulation should not necessarily mean that the product whose safety component is the AI system, or the AI system itself as a product, is considered 'high-risk' under the criteria established in the relevant Union harmonisation legislation that applies to the product. This is notably the case for Regulation (EU) 2017/745 of the European Parliament and of the Council and Regulation (EU) 2017/746 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " where a third-party conformity assessment is provided for medium-risk and high-risk products."
+         "The classification of an AI system as high-risk pursuant to this Regulation should not necessarily mean that the product whose safety component is the AI system, or the AI system itself as a product, is considered 'high-risk' under the criteria established in the relevant Union harmonisation legislation that applies to the product. This is notably the case for Regulation (EU) 2017/745 of the European Parliament and of the Council and Regulation (EU) 2017/746 of the European Parliament and of the Council, where a third-party conformity assessment is provided for medium-risk and high-risk products."
         ]
        ],
        "tags": []
@@ -109923,7 +109581,7 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "cb49ea4814d51e08",
+       "from_unit": "b31e173eb3d3bc2e",
        "to_unit": "144681f6a4065a17",
        "status": "modified",
        "ops": [
@@ -109997,7 +109655,7 @@
         ],
         [
          "del",
-         "2017/746 of the European Parliament and of the Council ,"
+         "2017/746 of the European Parliament and of the Council,"
         ],
         [
          "ins",
@@ -111639,10 +111297,10 @@
      "4fde0f16107883d6"
     ],
     "ST-15698-2022-INIT": [
-     "3f6db00c1824996b"
+     "3169ce8990963ee8"
     ],
     "32024R1689": [
-     "7f8cd8b8fa576d8c"
+     "975376ccff4b6829"
     ]
    },
    "comparisons": [
@@ -111652,7 +111310,7 @@
      "pairs": [
       {
        "from_unit": "4fde0f16107883d6",
-       "to_unit": "3f6db00c1824996b",
+       "to_unit": "3169ce8990963ee8",
        "status": "modified",
        "ops": [
         [
@@ -111665,19 +111323,7 @@
         ],
         [
          "eq",
-         "assisting competent public authorities for the examination of applications for asylum, visa and residence permits and associated complaints with regard to the objective to establish the eligibility of the natural persons applying for a status. AI systems in the area of migration, asylum and border control management covered by this Regulation should comply with the relevant procedural requirements set by the Directive 2013/32/EU of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " the Regulation (EC) No 810/2009 of the European Parliament and of the Council and other relevant legislation."
+         "assisting competent public authorities for the examination of applications for asylum, visa and residence permits and associated complaints with regard to the objective to establish the eligibility of the natural persons applying for a status. AI systems in the area of migration, asylum and border control management covered by this Regulation should comply with the relevant procedural requirements set by the Directive 2013/32/EU of the European Parliament and of the Council, the Regulation (EC) No 810/2009 of the European Parliament and of the Council and other relevant legislation."
         ]
        ],
        "tags": []
@@ -111689,8 +111335,8 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "3f6db00c1824996b",
-       "to_unit": "7f8cd8b8fa576d8c",
+       "from_unit": "3169ce8990963ee8",
+       "to_unit": "975376ccff4b6829",
        "status": "modified",
        "ops": [
         [
@@ -111823,19 +111469,23 @@
         ],
         [
          "del",
-         "Directive 2013/32/EU of the European Parliament and of the Council , the "
+         "Directive 2013/32/EU of the European Parliament and of the Council, the "
         ],
         [
          "eq",
-         "Regulation (EC) No 810/2009 of the European Parliament and of the Council "
+         "Regulation (EC) No 810/2009 of the European Parliament and of the "
+        ],
+        [
+         "del",
+         "Council"
         ],
         [
          "ins",
-         ", the Directive 2013/32/EU of the European Parliament and of the Council , "
+         "Council, the Directive 2013/32/EU of the European Parliament and of the Council,"
         ],
         [
          "eq",
-         "and other relevant "
+         " and other relevant "
         ],
         [
          "del",
@@ -111999,7 +111649,7 @@
    "title": "rct-62",
    "versions": {
     "32024R1689": [
-     "60082a12390950ee"
+     "dbfa346bf7ad57a6"
     ]
    },
    "comparisons": [
@@ -112009,12 +111659,12 @@
      "pairs": [
       {
        "from_unit": null,
-       "to_unit": "60082a12390950ee",
+       "to_unit": "dbfa346bf7ad57a6",
        "status": "added",
        "ops": [
         [
          "ins",
-         "Without prejudice to the rules provided for in Regulation (EU) 2024/900 of the European Parliament and of the Council , and in order to address the risks of undue external interference with the right to vote enshrined in Article 39 of the Charter, and of adverse effects on democracy and the rule of law, AI systems intended to be used to influence the outcome of an election or referendum or the voting behaviour of natural persons in the exercise of their vote in elections or referenda should be classified as high-risk AI systems with the exception of AI systems whose output natural persons are not directly exposed to, such as tools used to organise, optimise and structure political campaigns from an administrative and logistical point of view."
+         "Without prejudice to the rules provided for in Regulation (EU) 2024/900 of the European Parliament and of the Council, and in order to address the risks of undue external interference with the right to vote enshrined in Article 39 of the Charter, and of adverse effects on democracy and the rule of law, AI systems intended to be used to influence the outcome of an election or referendum or the voting behaviour of natural persons in the exercise of their vote in elections or referenda should be classified as high-risk AI systems with the exception of AI systems whose output natural persons are not directly exposed to, such as tools used to organise, optimise and structure political campaigns from an administrative and logistical point of view."
         ]
        ],
        "tags": []
@@ -113659,7 +113309,7 @@
    "title": "rct-78",
    "versions": {
     "32024R1689": [
-     "29117fe43ff09b94"
+     "723298e741a3d8e3"
     ]
    },
    "comparisons": [
@@ -113669,12 +113319,12 @@
      "pairs": [
       {
        "from_unit": null,
-       "to_unit": "29117fe43ff09b94",
+       "to_unit": "723298e741a3d8e3",
        "status": "added",
        "ops": [
         [
          "ins",
-         "The conformity assessment procedure provided by this Regulation should apply in relation to the essential cybersecurity requirements of a product with digital elements covered by a regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements and classified as a high-risk AI system under this Regulation. However, this rule should not result in reducing the necessary level of assurance for critical products with digital elements covered by a regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements. Therefore, by way of derogation from this rule, high-risk AI systems that fall within the scope of this Regulation and are also qualified as important and critical products with digital elements pursuant to a regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements and to which the conformity assessment procedure based on internal control set out in an annex to this Regulation applies, are subject to the conformity assessment provisions of a regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements insofar as the essential cybersecurity requirements of that regulation are concerned. In this case, for all the other aspects covered by this Regulation the respective provisions on conformity assessment based on internal control set out in an annex to this Regulation should apply. Building on the knowledge and expertise of ENISA on the cybersecurity policy and tasks assigned to ENISA under the Regulation (EU) 2019/881 of the European Parliament and of the Council , the Commission should cooperate with ENISA on issues related to cybersecurity of AI systems."
+         "The conformity assessment procedure provided by this Regulation should apply in relation to the essential cybersecurity requirements of a product with digital elements covered by a regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements and classified as a high-risk AI system under this Regulation. However, this rule should not result in reducing the necessary level of assurance for critical products with digital elements covered by a regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements. Therefore, by way of derogation from this rule, high-risk AI systems that fall within the scope of this Regulation and are also qualified as important and critical products with digital elements pursuant to a regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements and to which the conformity assessment procedure based on internal control set out in an annex to this Regulation applies, are subject to the conformity assessment provisions of a regulation of the European Parliament and of the Council on horizontal cybersecurity requirements for products with digital elements insofar as the essential cybersecurity requirements of that regulation are concerned. In this case, for all the other aspects covered by this Regulation the respective provisions on conformity assessment based on internal control set out in an annex to this Regulation should apply. Building on the knowledge and expertise of ENISA on the cybersecurity policy and tasks assigned to ENISA under the Regulation (EU) 2019/881 of the European Parliament and of the Council, the Commission should cooperate with ENISA on issues related to cybersecurity of AI systems."
         ]
        ],
        "tags": []
@@ -115181,7 +114831,7 @@
    "title": "rct-92",
    "versions": {
     "32024R1689": [
-     "585ab36f79be012b"
+     "fca23ad92cc482ca"
     ]
    },
    "comparisons": [
@@ -115191,12 +114841,12 @@
      "pairs": [
       {
        "from_unit": null,
-       "to_unit": "585ab36f79be012b",
+       "to_unit": "fca23ad92cc482ca",
        "status": "added",
        "ops": [
         [
          "ins",
-         "This Regulation is without prejudice to obligations for employers to inform or to inform and consult workers or their representatives under Union or national law and practice, including Directive 2002/14/EC of the European Parliament and of the Council , on decisions to put into service or use AI systems. It remains necessary to ensure information of workers and their representatives on the planned deployment of high-risk AI systems at the workplace where the conditions for those information or information and consultation obligations in other legal instruments are not fulfilled. Moreover, such information right is ancillary and necessary to the objective of protecting fundamental rights that underlies this Regulation. Therefore, an information requirement to that effect should be laid down in this Regulation, without affecting any existing rights of workers."
+         "This Regulation is without prejudice to obligations for employers to inform or to inform and consult workers or their representatives under Union or national law and practice, including Directive 2002/14/EC of the European Parliament and of the Council, on decisions to put into service or use AI systems. It remains necessary to ensure information of workers and their representatives on the planned deployment of high-risk AI systems at the workplace where the conditions for those information or information and consultation obligations in other legal instruments are not fulfilled. Moreover, such information right is ancillary and necessary to the objective of protecting fundamental rights that underlies this Regulation. Therefore, an information requirement to that effect should be laid down in this Regulation, without affecting any existing rights of workers."
         ]
        ],
        "tags": []
@@ -115529,7 +115179,7 @@
    "title": "rct-104",
    "versions": {
     "32024R1689": [
-     "b63fac5a2ac509f7"
+     "5e0dc90461b544b1"
     ]
    },
    "comparisons": [
@@ -115539,12 +115189,12 @@
      "pairs": [
       {
        "from_unit": null,
-       "to_unit": "b63fac5a2ac509f7",
+       "to_unit": "5e0dc90461b544b1",
        "status": "added",
        "ops": [
         [
          "ins",
-         "The providers of general-purpose AI models that are released under a free and open-source licence, and whose parameters, including the weights, the information on the model architecture, and the information on model usage, are made publicly available should be subject to exceptions as regards the transparency-related requirements imposed on general-purpose AI models, unless they can be considered to present a systemic risk, in which case the circumstance that the model is transparent and accompanied by an open-source license should not be considered to be a sufficient reason to exclude compliance with the obligations under this Regulation. In any case, given that the release of general-purpose AI models under free and open-source licence does not necessarily reveal substantial information on the data set used for the training or fine-tuning of the model and on how compliance of copyright law was thereby ensured, the exception provided for general-purpose AI models from compliance with the transparency-related requirements should not concern the obligation to produce a summary about the content used for model training and the obligation to put in place a policy to comply with Union copyright law, in particular to identify and comply with the reservation of rights pursuant to Article 4(3) of Directive (EU) 2019/790 of the European Parliament and of the Council ."
+         "The providers of general-purpose AI models that are released under a free and open-source licence, and whose parameters, including the weights, the information on the model architecture, and the information on model usage, are made publicly available should be subject to exceptions as regards the transparency-related requirements imposed on general-purpose AI models, unless they can be considered to present a systemic risk, in which case the circumstance that the model is transparent and accompanied by an open-source license should not be considered to be a sufficient reason to exclude compliance with the obligations under this Regulation. In any case, given that the release of general-purpose AI models under free and open-source licence does not necessarily reveal substantial information on the data set used for the training or fine-tuning of the model and on how compliance of copyright law was thereby ensured, the exception provided for general-purpose AI models from compliance with the transparency-related requirements should not concern the obligation to produce a summary about the content used for model training and the obligation to put in place a policy to comply with Union copyright law, in particular to identify and comply with the reservation of rights pursuant to Article 4(3) of Directive (EU) 2019/790 of the European Parliament and of the Council."
         ]
        ],
        "tags": []
@@ -116025,10 +115675,10 @@
      "9e3e874726e76aa0"
     ],
     "ST-15698-2022-INIT": [
-     "0e733311f898ecac"
+     "7411d9f1cee5f56f"
     ],
     "32024R1689": [
-     "1901ec583075dd19"
+     "53ddc530f7598d7b"
     ]
    },
    "comparisons": [
@@ -116038,7 +115688,7 @@
      "pairs": [
       {
        "from_unit": "9e3e874726e76aa0",
-       "to_unit": "0e733311f898ecac",
+       "to_unit": "7411d9f1cee5f56f",
        "status": "modified",
        "ops": [
         [
@@ -116055,7 +115705,19 @@
         ],
         [
          "eq",
-         " Compliance with harmonised standards as defined in Regulation (EU) No 1025/2012 of the European Parliament and of the Council "
+         " Compliance with harmonised standards as defined in Regulation (EU) No 1025/2012 of the European Parliament and of the "
+        ],
+        [
+         "del",
+         "Council"
+        ],
+        [
+         "ins",
+         "Council,"
+        ],
+        [
+         "eq",
+         " "
         ],
         [
          "del",
@@ -116063,7 +115725,7 @@
         ],
         [
          "ins",
-         ", which are normally expected to reflect the state of the art,should"
+         "which are normally expected to reflect the state of the art,should"
         ],
         [
          "eq",
@@ -116249,8 +115911,8 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "0e733311f898ecac",
-       "to_unit": "1901ec583075dd19",
+       "from_unit": "7411d9f1cee5f56f",
+       "to_unit": "53ddc530f7598d7b",
        "status": "modified",
        "ops": [
         [
@@ -116275,7 +115937,7 @@
         ],
         [
          "eq",
-         " Regulation (EU) No 1025/2012 of the European Parliament and of the Council , which are normally expected to reflect the state of the "
+         " Regulation (EU) No 1025/2012 of the European Parliament and of the Council, which are normally expected to reflect the state of the "
         ],
         [
          "del",
@@ -117798,7 +117460,7 @@
      "79b5c90ebeccbc64"
     ],
     "ST-15698-2022-INIT": [
-     "5e9d2e58377d7b80"
+     "b330aeaa4341322c"
     ],
     "32024R1689": [
      "87ad77eeb6b5b798"
@@ -117811,7 +117473,7 @@
      "pairs": [
       {
        "from_unit": "79b5c90ebeccbc64",
-       "to_unit": "5e9d2e58377d7b80",
+       "to_unit": "b330aeaa4341322c",
        "status": "modified",
        "ops": [
         [
@@ -117832,19 +117494,7 @@
         ],
         [
          "eq",
-         " The Commission should be the controller of that database, in accordance with Regulation (EU) 2018/1725 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council."
-        ],
-        [
-         "ins",
-         "Council ."
-        ],
-        [
-         "eq",
-         " In order to ensure the full functionality of the database, when deployed, the procedure for setting the database should include the elaboration of functional specifications by the Commission and an independent audit report."
+         " The Commission should be the controller of that database, in accordance with Regulation (EU) 2018/1725 of the European Parliament and of the Council. In order to ensure the full functionality of the database, when deployed, the procedure for setting the database should include the elaboration of functional specifications by the Commission and an independent audit report."
         ]
        ],
        "tags": []
@@ -117856,7 +117506,7 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "5e9d2e58377d7b80",
+       "from_unit": "b330aeaa4341322c",
        "to_unit": "87ad77eeb6b5b798",
        "status": "modified",
        "ops": [
@@ -117986,7 +117636,7 @@
         ],
         [
          "del",
-         "2018/1725 of the European Parliament and of the Council ."
+         "2018/1725 of the European Parliament and of the Council."
         ],
         [
          "ins",
@@ -121503,10 +121153,10 @@
      "fd5d25901933e2bc"
     ],
     "ST-15698-2022-INIT": [
-     "312159475007a206"
+     "5229a297f5fc1ab7"
     ],
     "32024R1689": [
-     "1f5806d2fd1fbb10"
+     "1e3a713ef401ccf6"
     ]
    },
    "comparisons": [
@@ -121516,7 +121166,7 @@
      "pairs": [
       {
        "from_unit": "fd5d25901933e2bc",
-       "to_unit": "312159475007a206",
+       "to_unit": "5229a297f5fc1ab7",
        "status": "modified",
        "ops": [
         [
@@ -121545,19 +121195,7 @@
         ],
         [
          "eq",
-         " To further enhance the consistency between this Regulation and the rules applicable to credit institutions regulated under Directive 2013/36/EU of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " it is also appropriate to integrate"
+         " To further enhance the consistency between this Regulation and the rules applicable to credit institutions regulated under Directive 2013/36/EU of the European Parliament and of the Council, it is also appropriate to integrate"
         ],
         [
          "del",
@@ -121583,8 +121221,8 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "312159475007a206",
-       "to_unit": "1f5806d2fd1fbb10",
+       "from_unit": "5229a297f5fc1ab7",
+       "to_unit": "1e3a713ef401ccf6",
        "status": "modified",
        "ops": [
         [
@@ -121685,7 +121323,7 @@
         ],
         [
          "ins",
-         "and of the Council and Directives 2008/48/EC , 2009/138/EC , 2013/36/EU , 2014/17/EU and (EU) 2016/97 of the European Parliament and of the Council,"
+         "and of the Council and Directives 2008/48/EC, 2009/138/EC, 2013/36/EU, 2014/17/EU and (EU) 2016/97 of the European Parliament and of the Council,"
         ],
         [
          "eq",
@@ -121741,31 +121379,19 @@
         ],
         [
          "eq",
-         "established by Council Regulation "
+         "established by Council Regulation"
         ],
         [
          "ins",
-         "(EU) "
+         " (EU)"
         ],
         [
          "eq",
-         "No "
+         " No 1024/2013, should report, without delay, to the European Central Bank any information identified in the course of their market surveillance activities that may be of potential interest for the European Central Bank's prudential supervisory tasks as specified in that Regulation. To further enhance the consistency between this Regulation and the rules applicable to credit institutions regulated under Directive "
         ],
         [
          "del",
-         "1024/2013,"
-        ],
-        [
-         "ins",
-         "1024/2013 ,"
-        ],
-        [
-         "eq",
-         " should report, without delay, to the European Central Bank any information identified in the course of their market surveillance activities that may be of potential interest for the European Central Bank's prudential supervisory tasks as specified in that Regulation. To further enhance the consistency between this Regulation and the rules applicable to credit institutions regulated under Directive "
-        ],
-        [
-         "del",
-         "2013/36/EU of the European Parliament and of the Council ,"
+         "2013/36/EU of the European Parliament and of the Council,"
         ],
         [
          "ins",
@@ -122716,10 +122342,10 @@
      "ec969dd2388a58e2"
     ],
     "ST-15698-2022-INIT": [
-     "f1f5591bbac7c881"
+     "07a592f0303c2c75"
     ],
     "32024R1689": [
-     "6ef3cb2cfd143786"
+     "4abff60f1383e3d6"
     ]
    },
    "comparisons": [
@@ -122729,7 +122355,7 @@
      "pairs": [
       {
        "from_unit": "ec969dd2388a58e2",
-       "to_unit": "f1f5591bbac7c881",
+       "to_unit": "07a592f0303c2c75",
        "status": "modified",
        "ops": [
         [
@@ -122742,19 +122368,7 @@
         ],
         [
          "eq",
-         " the Union harmonisation legislation listed in Annex II, the high-risk AI systems listed in Annex III, the provisions regarding technical documentation listed in Annex IV, the content of the EU declaration of conformity in Annex V, the provisions regarding the conformity assessment procedures in Annex VI and VII and the provisions establishing the high-risk AI systems to which the conformity assessment procedure based on assessment of the quality management system and assessment of the technical documentation should apply. It is of particular importance that the Commission carry out appropriate consultations during its preparatory work, including at expert level, and that those consultations be conducted in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better "
-        ],
-        [
-         "del",
-         "Law-Making."
-        ],
-        [
-         "ins",
-         "Law-Making ."
-        ],
-        [
-         "eq",
-         " In particular, to ensure equal participation in the preparation of delegated acts, the European Parliament and the Council receive all documents at the same time as Member States' experts, and their experts systematically have access to meetings of Commission expert groups dealing with the preparation of delegated acts."
+         " the Union harmonisation legislation listed in Annex II, the high-risk AI systems listed in Annex III, the provisions regarding technical documentation listed in Annex IV, the content of the EU declaration of conformity in Annex V, the provisions regarding the conformity assessment procedures in Annex VI and VII and the provisions establishing the high-risk AI systems to which the conformity assessment procedure based on assessment of the quality management system and assessment of the technical documentation should apply. It is of particular importance that the Commission carry out appropriate consultations during its preparatory work, including at expert level, and that those consultations be conducted in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making. In particular, to ensure equal participation in the preparation of delegated acts, the European Parliament and the Council receive all documents at the same time as Member States' experts, and their experts systematically have access to meetings of Commission expert groups dealing with the preparation of delegated acts."
         ],
         [
          "ins",
@@ -122770,8 +122384,8 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "f1f5591bbac7c881",
-       "to_unit": "6ef3cb2cfd143786",
+       "from_unit": "07a592f0303c2c75",
+       "to_unit": "4abff60f1383e3d6",
        "status": "modified",
        "ops": [
         [
@@ -122924,7 +122538,7 @@
         ],
         [
          "eq",
-         " It is of particular importance that the Commission carry out appropriate consultations during its preparatory work, including at expert level, and that those consultations be conducted in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making . In particular, to ensure equal participation in the preparation of delegated acts, the European Parliament and the Council receive all documents at the same time as Member States' experts, and their experts systematically have access to meetings of Commission expert groups dealing with the preparation of delegated acts."
+         " It is of particular importance that the Commission carry out appropriate consultations during its preparatory work, including at expert level, and that those consultations be conducted in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making. In particular, to ensure equal participation in the preparation of delegated acts, the European Parliament and the Council receive all documents at the same time as Member States' experts, and their experts systematically have access to meetings of Commission expert groups dealing with the preparation of delegated acts."
         ],
         [
          "del",
@@ -122976,10 +122590,10 @@
      "d381359fa36f535c"
     ],
     "ST-15698-2022-INIT": [
-     "58e5c68e74fa9a32"
+     "2f47b4b0c35a2ebf"
     ],
     "32024R1689": [
-     "e0513a2757080aa5"
+     "be584a9ef176336a"
     ]
    },
    "comparisons": [
@@ -122989,20 +122603,16 @@
      "pairs": [
       {
        "from_unit": "d381359fa36f535c",
-       "to_unit": "58e5c68e74fa9a32",
+       "to_unit": "2f47b4b0c35a2ebf",
        "status": "modified",
        "ops": [
         [
          "eq",
-         "In order to ensure uniform conditions for the implementation of this Regulation, implementing powers should be conferred on the Commission. Those powers should be exercised in accordance with Regulation (EU) No 182/2011 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council."
+         "In order to ensure uniform conditions for the implementation of this Regulation, implementing powers should be conferred on the Commission. Those powers should be exercised in accordance with Regulation (EU) No 182/2011 of the European Parliament and of the Council."
         ],
         [
          "ins",
-         "Council . It is of particular importance that, in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making, whenever broader expertise is needed in the early preparation of draft implementing acts, the Commission makes use of expert groups, consults targeted stakeholders or carries out public consultations, as appropriate. Such consultations and advisory support should also be carried out in the framework of the activities of the AI Board and its subgroups, including the preparation of implementing acts in relation to Articles 4, 4b and 6."
+         " It is of particular importance that, in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making, whenever broader expertise is needed in the early preparation of draft implementing acts, the Commission makes use of expert groups, consults targeted stakeholders or carries out public consultations, as appropriate. Such consultations and advisory support should also be carried out in the framework of the activities of the AI Board and its subgroups, including the preparation of implementing acts in relation to Articles 4, 4b and 6."
         ]
        ],
        "tags": [
@@ -123017,13 +122627,13 @@
      "to_doc": "32024R1689",
      "pairs": [
       {
-       "from_unit": "58e5c68e74fa9a32",
-       "to_unit": "e0513a2757080aa5",
+       "from_unit": "2f47b4b0c35a2ebf",
+       "to_unit": "be584a9ef176336a",
        "status": "modified",
        "ops": [
         [
          "eq",
-         "In order to ensure uniform conditions for the implementation of this Regulation, implementing powers should be conferred on the Commission. Those powers should be exercised in accordance with Regulation (EU) No 182/2011 of the European Parliament and of the Council ."
+         "In order to ensure uniform conditions for the implementation of this Regulation, implementing powers should be conferred on the Commission. Those powers should be exercised in accordance with Regulation (EU) No 182/2011 of the European Parliament and of the Council."
         ],
         [
          "del",

@@ -1779,13 +1779,13 @@
    "targets": []
   },
   {
-   "id": "a5cabb07c3e039a7",
+   "id": "dfe81b45ede019df",
    "document_id": "52021PC0206",
    "kind": "point",
    "key": "art-3/s1/36",
    "provision": "art-3",
    "locator": "Art. 3, subpara. 1, point (36)",
-   "text": "'remote biometric identification system' means an AI system for the purpose of identifying natural persons at a distance through the comparison of a person's biometric data with the biometric data contained in a reference database, and without prior knowledge of the user of the AI system whether the person will be present and can be identified ;",
+   "text": "'remote biometric identification system' means an AI system for the purpose of identifying natural persons at a distance through the comparison of a person's biometric data with the biometric data contained in a reference database, and without prior knowledge of the user of the AI system whether the person will be present and can be identified;",
    "order": 148,
    "amended_by": null,
    "targets": []
@@ -8535,13 +8535,13 @@
    "targets": []
   },
   {
-   "id": "52bf58794e002b90",
+   "id": "4097b3ae892cf50e",
    "document_id": "52021PC0206",
    "kind": "paragraph",
    "key": "art-81/s15",
    "provision": "art-81",
    "locator": "Art. 81, subpara. 15",
-   "text": "\"3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components in the meaning of Regulation (EU) YYY/XX [on Artificial Intelligence] , the requirements set out in Title III, Chapter 2 of that Regulation shall be taken into account.\".",
+   "text": "\"3. When adopting delegated acts pursuant to paragraphs 1 and 2 concerning Artificial Intelligence systems which are safety components in the meaning of Regulation (EU) YYY/XX [on Artificial Intelligence], the requirements set out in Title III, Chapter 2 of that Regulation shall be taken into account.\".",
    "order": 711,
    "amended_by": null,
    "targets": []

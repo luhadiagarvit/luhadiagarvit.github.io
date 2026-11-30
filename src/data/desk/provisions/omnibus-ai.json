@@ -389,7 +389,7 @@
      "bcd82089fbe7d1be"
     ],
     "32026R1744": [
-     "2fa04540446d92f5"
+     "c1846c5560bfd9f2"
     ]
    },
    "comparisons": [
@@ -399,7 +399,7 @@
      "pairs": [
       {
        "from_unit": "c9399f8599dbb2a3",
-       "to_unit": "2fa04540446d92f5",
+       "to_unit": "c1846c5560bfd9f2",
        "status": "modified",
        "ops": [
         [
@@ -556,7 +556,7 @@
         ],
         [
          "ins",
-         "(EU) 2025/1099 , respectively."
+         "(EU) 2025/1099, respectively."
         ]
        ],
        "tags": [
@@ -646,7 +646,7 @@
      "f947ad9b420c10fc"
     ],
     "32026R1744": [
-     "14dbc6c4f07f847f"
+     "99d62eca058cdd0a"
     ]
    },
    "comparisons": [
@@ -656,7 +656,7 @@
      "pairs": [
       {
        "from_unit": "f947ad9b420c10fc",
-       "to_unit": "14dbc6c4f07f847f",
+       "to_unit": "99d62eca058cdd0a",
        "status": "modified",
        "ops": [
         [
@@ -765,11 +765,23 @@
         ],
         [
          "del",
-         "Council."
+         "Council. Given that discrimination might result also from those other AI systems and models, it is therefore appropriate that Regulation (EU) 2024/1689 should provide for a legal basis for the processing of special categories of personal data also by providers and deployers of other AI systems and AI models as well as deployers of high-risk AI systems. The legal basis is established in compliance with Article 9(2), point (g) of Regulation (EU) 2016/679"
         ],
         [
          "ins",
+         "Council,"
+        ],
+        [
+         "eq",
+         " Article 10(2), point (g) of Regulation (EU) 2018/1725 of the European Parliament and of the Council and Article 10, point (a) of Directive (EU) 2016/680 of the European Parliament and of the "
+        ],
+        [
+         "del",
          "Council"
+        ],
+        [
+         "ins",
+         "Council."
         ],
         [
          "eq",
@@ -777,23 +789,11 @@
         ],
         [
          "del",
-         "Given that discrimination might result also from those other AI systems and models, it is therefore appropriate that Regulation (EU) 2024/1689 should provide for a legal basis for the processing of special categories of personal data also by providers and deployers of other AI systems and AI models as well as deployers of high-risk AI systems. The legal basis is established in compliance with Article 9(2), point (g) of Regulation (EU) 2016/679"
-        ],
-        [
-         "ins",
-         ","
-        ],
-        [
-         "eq",
-         " Article 10(2), point (g) of Regulation (EU) 2018/1725 of the European Parliament and of the Council and Article 10, point (a) of Directive (EU) 2016/680 of the European Parliament and of the Council "
-        ],
-        [
-         "del",
          "provides"
         ],
         [
          "ins",
-         "."
+         "Furthermore,"
         ],
         [
          "eq",
@@ -805,7 +805,7 @@
         ],
         [
          "ins",
-         "Furthermore, to enable providers of high-risk AI systems to lawfully undertake bias detection and correction activities in preparation for compliance with the requirements for high-risk AI systems, including Article 10(2), points (f) and (g), of Regulation (EU) 2024/1689, the"
+         "to enable providers of high-risk AI systems to lawfully undertake bias detection and correction activities in preparation for compliance with the requirements for high-risk AI systems, including Article 10(2), points (f) and (g), of Regulation (EU) 2024/1689, the"
         ],
         [
          "eq",
@@ -1037,7 +1037,7 @@
    "title": "rct-13",
    "versions": {
     "32026R1744": [
-     "76668fb73c742d53"
+     "62cd596660ce0e01"
     ]
    },
    "comparisons": [
@@ -1047,12 +1047,12 @@
      "pairs": [
       {
        "from_unit": null,
-       "to_unit": "76668fb73c742d53",
+       "to_unit": "62cd596660ce0e01",
        "status": "added",
        "ops": [
         [
          "ins",
-         "The prohibition on child sexual abuse material should not prevent the placing on the market, putting into service or use of an AI system where a 'without right' defence applies under national law, as referred to in Article 5(1) of Directive 2011/93/EU of the European Parliament and of the Council . This includes activities carried out under domestic legal powers, such as the legitimate generation, or manipulation of child sexual abuse material by the authorities in order to conduct criminal proceedings or to prevent, detect or investigate crime, as well as the legitimate use of the AI system in the context of red-teaming and evaluation activities for the purpose of assessing the system's compliance with the prohibition laid down in this Regulation."
+         "The prohibition on child sexual abuse material should not prevent the placing on the market, putting into service or use of an AI system where a 'without right' defence applies under national law, as referred to in Article 5(1) of Directive 2011/93/EU of the European Parliament and of the Council. This includes activities carried out under domestic legal powers, such as the legitimate generation, or manipulation of child sexual abuse material by the authorities in order to conduct criminal proceedings or to prevent, detect or investigate crime, as well as the legitimate use of the AI system in the context of red-teaming and evaluation activities for the purpose of assessing the system's compliance with the prohibition laid down in this Regulation."
         ]
        ],
        "tags": []
@@ -1066,7 +1066,7 @@
    "title": "rct-14",
    "versions": {
     "32026R1744": [
-     "f86fd40cffa81774"
+     "8a15262e43a7d1f6"
     ]
    },
    "comparisons": [
@@ -1076,12 +1076,12 @@
      "pairs": [
       {
        "from_unit": null,
-       "to_unit": "f86fd40cffa81774",
+       "to_unit": "8a15262e43a7d1f6",
        "status": "added",
        "ops": [
         [
          "ins",
-         "These prohibitions constitute justified interferences with the freedom of expression and information and the freedom to conduct a business. They pursue objectives of general interest and protect the rights and freedoms of others, including those set out in Article 1, Article 3(1) and Articles 4, 7, 8, 21, 23 and 24 of the Charter of Fundamental Rights of the European Union (the Charter). They are closely tailored. In the case of intimate material, they are limited to realistic depictions of identifiable natural persons and to cases where the AI system is used to increase the level of nudity or explicitness; and exclude generation or manipulation with the person's consent. Moreover, they are limited to requiring providers to implement 'reasonable and adequate' measures and safeguards in the case of systems not intended to generate or manipulate the prohibited material. They are also aligned with existing Union law, including Directive 2011/93/EU and Directive (EU) 2024/1385 of the European Parliament and of the Council . The interferences respect the essence of Articles 11 and 16 of the Charter, are prescribed by law, and are proportionate."
+         "These prohibitions constitute justified interferences with the freedom of expression and information and the freedom to conduct a business. They pursue objectives of general interest and protect the rights and freedoms of others, including those set out in Article 1, Article 3(1) and Articles 4, 7, 8, 21, 23 and 24 of the Charter of Fundamental Rights of the European Union (the Charter). They are closely tailored. In the case of intimate material, they are limited to realistic depictions of identifiable natural persons and to cases where the AI system is used to increase the level of nudity or explicitness; and exclude generation or manipulation with the person's consent. Moreover, they are limited to requiring providers to implement 'reasonable and adequate' measures and safeguards in the case of systems not intended to generate or manipulate the prohibited material. They are also aligned with existing Union law, including Directive 2011/93/EU and Directive (EU) 2024/1385 of the European Parliament and of the Council. The interferences respect the essence of Articles 11 and 16 of the Charter, are prescribed by law, and are proportionate."
         ]
        ],
        "tags": []
@@ -2326,7 +2326,7 @@
      "2a9513d39d735b80"
     ],
     "32026R1744": [
-     "2ec53fc3f02d95a8"
+     "780e5b1222c67e9c"
     ]
    },
    "comparisons": [
@@ -2336,7 +2336,7 @@
      "pairs": [
       {
        "from_unit": "14e9eead68d0840d",
-       "to_unit": "2ec53fc3f02d95a8",
+       "to_unit": "780e5b1222c67e9c",
        "status": "modified",
        "ops": [
         [
@@ -2349,19 +2349,7 @@
         ],
         [
          "eq",
-         " the existing supervisory and enforcement system under Regulation (EU) 2022/2065 of the European Parliament and of the "
-        ],
-        [
-         "del",
-         "Council,"
-        ],
-        [
-         "ins",
-         "Council ,"
-        ],
-        [
-         "eq",
-         " it is appropriate to grant the Commission the powers of a competent market surveillance authority "
+         " the existing supervisory and enforcement system under Regulation (EU) 2022/2065 of the European Parliament and of the Council, it is appropriate to grant the Commission the powers of a competent market surveillance authority "
         ],
         [
          "del",
@@ -4223,7 +4211,7 @@
    "title": "rct-45",
    "versions": {
     "32026R1744": [
-     "565c47a537523305"
+     "71c6803173fd995b"
     ]
    },
    "comparisons": [
@@ -4233,12 +4221,12 @@
      "pairs": [
       {
        "from_unit": null,
-       "to_unit": "565c47a537523305",
+       "to_unit": "71c6803173fd995b",
        "status": "added",
        "ops": [
         [
          "ins",
-         "In order to amend certain non-essential elements of Regulations (EU) 2024/1689 and (EU) 2023/1230, the power to adopt acts in accordance with Article 290 of the Treaty on the Functioning of the European Union should be delegated to the Commission in respect of: - limiting the application of specific requirements or obligations laid down in Regulation (EU) 2024/1689 where Union harmonisation legislation listed in Section A of Annex I of that Regulation lays down requirements providing for an equivalent level of protection, - amending the list of codes, categories, and corresponding types of AI systems in Annex XIV of Regulation (EU) 2024/1689, and - amending Annex III of Regulation (EU) 2023/1230 to reflect the relevant requirements of Regulation (EU) 2024/1689. It is of particular importance that the Commission carry out appropriate consultations during its preparatory work, including at expert level, and that those consultations be conducted in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making . In particular, to ensure equal participation in the preparation of delegated acts, the European Parliament and the Council receive all documents at the same time as Member States' experts, and their experts systematically have access to meetings of Commission expert groups dealing with the preparation of delegated acts."
+         "In order to amend certain non-essential elements of Regulations (EU) 2024/1689 and (EU) 2023/1230, the power to adopt acts in accordance with Article 290 of the Treaty on the Functioning of the European Union should be delegated to the Commission in respect of: - limiting the application of specific requirements or obligations laid down in Regulation (EU) 2024/1689 where Union harmonisation legislation listed in Section A of Annex I of that Regulation lays down requirements providing for an equivalent level of protection, - amending the list of codes, categories, and corresponding types of AI systems in Annex XIV of Regulation (EU) 2024/1689, and - amending Annex III of Regulation (EU) 2023/1230 to reflect the relevant requirements of Regulation (EU) 2024/1689. It is of particular importance that the Commission carry out appropriate consultations during its preparatory work, including at expert level, and that those consultations be conducted in accordance with the principles laid down in the Interinstitutional Agreement of 13 April 2016 on Better Law-Making. In particular, to ensure equal participation in the preparation of delegated acts, the European Parliament and the Council receive all documents at the same time as Member States' experts, and their experts systematically have access to meetings of Commission expert groups dealing with the preparation of delegated acts."
         ]
        ],
        "tags": []
@@ -4410,95 +4398,95 @@
     "32026R1744": [
      "7a32f5973b5e95d7",
      "49949aa345af2aec",
-     "c174337adc363487",
+     "fe4e3e1a696156c1",
      "f63561be48fb43cc",
-     "391536aafee1cde1",
-     "a602ac43cc59d401",
-     "7c0d2ad711397bda",
+     "67cfd74e0e5ba74c",
+     "9e0953b8b927795d",
+     "2973f7c01304043e",
      "925adb416bc9d418",
-     "6465acb962c014f8",
-     "01c0b212f89f1aea",
+     "b20bb6220c384c75",
+     "60a8c4844ce29f08",
      "ac9238cacce2e2c0",
-     "1ce286fc1d10552f",
-     "e386b597d0b9c76e",
+     "092a18ae43483235",
+     "e09cfc78094f73ad",
      "ff78680878b8cb30",
-     "a796e49305544bc3",
+     "0d3df78371e8e2b3",
      "439e998a00664fe8",
-     "a52eb804eda4d271",
-     "2ab6b4dc1215e512",
+     "3ed8ef2a807b4b76",
+     "1e664d8ae3b145ea",
      "a7545ef3d77855cc",
-     "c2a33e8fd6ed8060",
+     "c8dd38e2c5d5ace9",
      "39c6744614377411",
-     "27a0f05f0dd2a7f7",
-     "9b8a1955db37fa76",
-     "29830814eaea3b0f",
+     "37fa956c1af387ff",
+     "d6c6c5a0d4328753",
+     "9bd09706656bee1d",
      "8519b6cec037cb50",
-     "c74fb5e1d6076179",
-     "3dfac1f762906c9c",
+     "27d48bf110dd5cbf",
+     "d4ef765688a9234a",
      "b610518adee2623c",
-     "0a3fe01034019f4f",
-     "e7c975bef81252bc",
-     "050a28a176d9cb5b",
-     "90aee35a2868e285",
-     "eb8e56a4f14a508f",
-     "fd3678a8c2818528",
-     "c9bf3b04ab21872d",
-     "c7bd910fe68363e9",
-     "e1384e66d731bfe3",
-     "883f895655005e7e",
+     "278760ba187f3bbc",
+     "1dd0e934c6686cc9",
+     "e8f30d1351638aab",
+     "e9b7126678a0b7ce",
+     "b322da1293482c5d",
+     "99ae14dd0688821a",
+     "2ed718e65223d9c9",
+     "d5d6eba57dd2ca86",
+     "7a968cfb1d2d559c",
+     "02fd90285f8bcd2a",
      "7fc598a0732560cd",
-     "fb4df7d3d6211783",
-     "d8c386183eca5f98",
-     "90c3b5d52168819d",
-     "e0d44ab24ac4f354",
-     "0577b4bdb7750568",
-     "879c16f0e9ecf70d",
-     "1978e401bbad9800",
+     "a53feb75e23c1e97",
+     "9150ffff7cbde58d",
+     "d4120d38479c855f",
+     "b3aa3f0f37fd965b",
+     "083003439e060332",
+     "1dc19effe86df895",
+     "20638cf135f7f226",
      "5f5946417dc3c9b5",
-     "94743d040e655736",
-     "2c5d64c1fa69b1d6",
+     "0970e35b103c7218",
+     "8f8f15993193c9e4",
      "d9f4e876c47863bf",
-     "f18cfb59bc1457ab",
-     "a7bb5d4ce83c84f9",
-     "7657a261cdebf93e",
-     "9038b19443e0a5cd",
-     "bc22d3599fa39c0c",
-     "08f69586a0065a4d",
-     "ab8b176805c86ded",
-     "2e04727f53c79c75",
+     "a0532be371596887",
+     "03bc7690d9eb12a7",
+     "caa251786b143a6b",
+     "361e8f92112bbc68",
+     "5a416d450852e8b6",
+     "183e449fb480d98b",
+     "764cd3b5cd3aea29",
+     "8b396a26af8b95fd",
      "7b4e078911dcd040",
-     "9d92062e2faa6b7d",
-     "48b42f07bf9b847c",
-     "2de8f9796908de4d",
-     "66117ea3e23c4142",
-     "43324579699f38a1",
-     "895e8aae9b0dc154",
+     "d7a942c78c061a35",
+     "821d920ae1a5bba5",
+     "57685a1353f8b7f9",
+     "9dd0eb6ba7e84e87",
+     "1f0fb682252120df",
+     "ec075d125acf3ed8",
      "25425c741605ba19",
-     "aef5f775566c0b2e",
-     "3612b1b8c80340ac",
-     "e7cd1f94d5a0c0f5",
-     "778b205d16a9b748",
+     "38b8b5cdf30bafcf",
+     "1ecd216c5d87e925",
+     "c5819b082d4c49f9",
+     "b3ced62838e22b05",
      "4d74612ffcfa4fb4",
-     "a856e18c8f9fb386",
-     "0472e975f2568082",
-     "a2e8913bfb3d672c",
+     "c18c1f56f30d1324",
+     "8a1a240a8f2f5e13",
+     "41225037bb9f0763",
      "024e71a739d89868",
-     "0fb0784af7a1b7ce",
-     "124dfcc2c5264501",
+     "03b73c186c59f943",
+     "e1d7c974c3c4900f",
      "80271620580085a8",
-     "424085a94236c690",
-     "35df47f4d2193556",
-     "a4f7a364e3b702c3",
+     "836722300dce8fdd",
+     "e21c10145cd4a04a",
+     "cb285e2131e27e41",
      "8666a645baa246e4",
-     "f0d26e3ed761924b",
-     "e9710761ed02b91f",
+     "9148a90c7f94fcae",
+     "60ea13e1733511f2",
      "2ce1d84bb80953a1",
-     "344f0b243289ebe1",
-     "8ef6577d811d1ce8",
-     "83644260c8e813f7",
+     "188e7a305d9cfe12",
+     "0c4f04474f3a885a",
+     "67e1ff643858c6d8",
      "0d36f3b00c539c17",
      "cd85634d44a82a2f",
-     "85a2d5da1888f2a0",
+     "6a91659081ca9d74",
      "75d0974f480c021f",
      "aa7c1192151f559f"
     ]
@@ -4534,48 +4522,48 @@
       },
       {
        "from_unit": null,
-       "to_unit": "391536aafee1cde1",
+       "to_unit": "67cfd74e0e5ba74c",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraph 2 is replaced by the following: '2. For AI systems classified as high-risk AI systems in accordance with Article 6(1) related to products covered by the Union harmonisation legislation listed in Section B of Annex I, only Article 6(1), Article 60a and Articles 102 to 112 shall apply. Articles 57, 58 and 59 shall apply only in so far as the requirements for high-risk AI systems under this Regulation have been integrated in that Union harmonisation legislation.'"
+         "paragraph 2 is replaced by the following: '2. For AI systems classified as high-risk AI systems in accordance with Article 6(1) related to products covered by the Union harmonisation legislation listed in Section B of Annex I, only Article 6(1), Article 60a and Articles 102 to 112 shall apply. Articles 57, 58 and 59 shall apply only in so far as the requirements for high-risk AI systems under this Regulation have been integrated in that Union harmonisation legislation.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "a602ac43cc59d401",
+       "to_unit": "9e0953b8b927795d",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraph 7 is replaced by the following: '7. Union law on the protection of personal data, privacy and the confidentiality of communications applies to personal data processed in connection with the rights and obligations laid down in this Regulation. Without prejudice to Articles 4a and 59 of this Regulation, this Regulation shall not affect Regulation (EU) 2016/679 or (EU) 2018/1725, or Directive 2002/58/EC or (EU) 2016/680.'"
+         "paragraph 7 is replaced by the following: '7. Union law on the protection of personal data, privacy and the confidentiality of communications applies to personal data processed in connection with the rights and obligations laid down in this Regulation. Without prejudice to Articles 4a and 59 of this Regulation, this Regulation shall not affect Regulation (EU) 2016/679 or (EU) 2018/1725, or Directive 2002/58/EC or (EU) 2016/680.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "6465acb962c014f8",
+       "to_unit": "b20bb6220c384c75",
        "status": "added",
        "ops": [
         [
          "ins",
-         "point (14) is amended as follows: '(14) \"safety component\" means a component of a product or of an AI system which fulfils a safety function for that product or AI system, or the failure or malfunctioning of which endangers the health and safety of persons or property; for the purposes of this definition, a component fulfils a safety function where its intended purpose is to prevent or mitigate risks to health and safety of persons or property;' ;"
+         "point (14) is amended as follows: '(14) \"safety component\" means a component of a product or of an AI system which fulfils a safety function for that product or AI system, or the failure or malfunctioning of which endangers the health and safety of persons or property; for the purposes of this definition, a component fulfils a safety function where its intended purpose is to prevent or mitigate risks to health and safety of persons or property;';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "01c0b212f89f1aea",
+       "to_unit": "60a8c4844ce29f08",
        "status": "added",
        "ops": [
         [
          "ins",
-         "the following points are inserted: '(14a) \"micro, small and medium-sized enterprise\" or \"SME\" means a micro, small or medium-sized enterprise as defined in Article 2 of the Annex to Recommendation 2003/361/EC; ;"
+         "the following points are inserted: '(14a) \"micro, small and medium-sized enterprise\" or \"SME\" means a micro, small or medium-sized enterprise as defined in Article 2 of the Annex to Recommendation 2003/361/EC;;"
         ]
        ],
        "tags": []
@@ -4594,12 +4582,12 @@
       },
       {
        "from_unit": null,
-       "to_unit": "a796e49305544bc3",
+       "to_unit": "0d3df78371e8e2b3",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in paragraph 1, the first subparagraph, the following points are inserted: '(ba) the placing on the market, the putting into service or the use of an AI system that generates or manipulates realistic images, videos, audio or similar material of an identifiable natural person's intimate parts, or of an identifiable natural person engaged in sexually explicit activities, without that person's freely-given, specific, informed, unambiguous and explicit consent for that generation or manipulation; ;"
+         "in paragraph 1, the first subparagraph, the following points are inserted: '(ba) the placing on the market, the putting into service or the use of an AI system that generates or manipulates realistic images, videos, audio or similar material of an identifiable natural person's intimate parts, or of an identifiable natural person engaged in sexually explicit activities, without that person's freely-given, specific, informed, unambiguous and explicit consent for that generation or manipulation;;"
         ]
        ],
        "tags": []
@@ -4618,32 +4606,24 @@
       },
       {
        "from_unit": null,
-       "to_unit": "a52eb804eda4d271",
+       "to_unit": "3ed8ef2a807b4b76",
        "status": "added",
        "ops": [
         [
          "ins",
-         "the following paragraphs are inserted: '1a. For the purposes of paragraph 1, first subparagraph, points (ba) and (bb): (a) the placing on the market or putting into service of an AI system that generates or manipulates the material or performance referred to in paragraph 1, first subparagraph, point (ba) or (bb) is only prohibited where: (i) that generation or manipulation is the intended purpose of the AI system; or (ii) the system's design, training, architecture, capabilities or user-facing functionalities make that generation or manipulation a reasonably foreseeable and reproducible outcome, without requiring significant technical modification, and the system does not have reasonable and adequate technical safety measures and other safeguards to reliably prevent that generation or manipulation, taking into account reasonably foreseeable misuse, and to correct observed or reported misuse; (b) the use of an AI system that generates or manipulates the material or performance referred to in paragraph 1, first subparagraph, points (ba) and (bb) is only prohibited where the deployer uses the system for the purpose of generating or manipulating such material or performance. 1b. For the purposes of paragraph 1, first subparagraph, point (ba), an AI system that manipulates material in a way that does not increase the exposure of any depicted intimate parts or alter the nature of any depicted sexually explicit activities shall not constitute manipulation.'"
+         "the following paragraphs are inserted: '1a. For the purposes of paragraph 1, first subparagraph, points (ba) and (bb): (a) the placing on the market or putting into service of an AI system that generates or manipulates the material or performance referred to in paragraph 1, first subparagraph, point (ba) or (bb) is only prohibited where: (i) that generation or manipulation is the intended purpose of the AI system; or (ii) the system's design, training, architecture, capabilities or user-facing functionalities make that generation or manipulation a reasonably foreseeable and reproducible outcome, without requiring significant technical modification, and the system does not have reasonable and adequate technical safety measures and other safeguards to reliably prevent that generation or manipulation, taking into account reasonably foreseeable misuse, and to correct observed or reported misuse; (b) the use of an AI system that generates or manipulates the material or performance referred to in paragraph 1, first subparagraph, points (ba) and (bb) is only prohibited where the deployer uses the system for the purpose of generating or manipulating such material or performance. 1b. For the purposes of paragraph 1, first subparagraph, point (ba), an AI system that manipulates material in a way that does not increase the exposure of any depicted intimate parts or alter the nature of any depicted sexually explicit activities shall not constitute manipulation.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "cece50e7d63dff9f",
-       "to_unit": "c2a33e8fd6ed8060",
-       "status": "modified",
+       "to_unit": "c8dd38e2c5d5ace9",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "paragraph 1 is replaced by the following: '1. High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet the quality criteria referred to in paragraphs 2, 3 and 4 of this Article and in Article 4a(1) whenever such data sets are "
-        ],
-        [
-         "del",
-         "used.';"
-        ],
-        [
-         "ins",
-         "used.'"
+         "paragraph 1 is replaced by the following: '1. High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet the quality criteria referred to in paragraphs 2, 3 and 4 of this Article and in Article 4a(1) whenever such data sets are used.';"
         ]
        ],
        "tags": [
@@ -4666,20 +4646,12 @@
       },
       {
        "from_unit": "2a6aa5545259b58b",
-       "to_unit": "27a0f05f0dd2a7f7",
-       "status": "modified",
+       "to_unit": "37fa956c1af387ff",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "paragraph 6 is replaced by the following: '6. For the development of high-risk AI systems not using techniques involving the training of AI models, paragraphs 2, 3 and 4 of this Article and Article 4a(1) shall apply only to the testing data "
-        ],
-        [
-         "del",
-         "sets.';"
-        ],
-        [
-         "ins",
-         "sets.'"
+         "paragraph 6 is replaced by the following: '6. For the development of high-risk AI systems not using techniques involving the training of AI models, paragraphs 2, 3 and 4 of this Article and Article 4a(1) shall apply only to the testing data sets.';"
         ]
        ],
        "tags": [
@@ -4688,89 +4660,79 @@
       },
       {
        "from_unit": null,
-       "to_unit": "c74fb5e1d6076179",
+       "to_unit": "27d48bf110dd5cbf",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraph 2 is replaced by the following: '2. Where the circumstances referred to in paragraph 1 occur, the provider that initially placed the AI system on the market or put it into service shall no longer be considered to be a provider of that specific AI system for the purposes of this Regulation. That initial provider shall closely cooperate with new providers and shall make available the necessary information and provide the reasonably expected technical access and other assistance that are required for the fulfilment of the obligations set out in this Regulation, in particular with regard to compliance with the conformity assessment of high-risk AI systems. In particular, the obligation laid down in the second subparagraph shall include, where relevant for the purposes specified therein, the following: (a) making available of technical documentation sufficient to assess compliance with the requirements laid down in Article 16; (b) informing the new providers about known limitations and failure modes; and (c) providing the new providers with targeted technical access, including for testing and validation. This paragraph shall not apply in cases where the initial provider has clearly specified that its AI system is not to be changed into a high-risk AI system and therefore does not fall under the obligation to cooperate with the new providers and hand over the documentation.'"
+         "paragraph 2 is replaced by the following: '2. Where the circumstances referred to in paragraph 1 occur, the provider that initially placed the AI system on the market or put it into service shall no longer be considered to be a provider of that specific AI system for the purposes of this Regulation. That initial provider shall closely cooperate with new providers and shall make available the necessary information and provide the reasonably expected technical access and other assistance that are required for the fulfilment of the obligations set out in this Regulation, in particular with regard to compliance with the conformity assessment of high-risk AI systems. In particular, the obligation laid down in the second subparagraph shall include, where relevant for the purposes specified therein, the following: (a) making available of technical documentation sufficient to assess compliance with the requirements laid down in Article 16; (b) informing the new providers about known limitations and failure modes; and (c) providing the new providers with targeted technical access, including for testing and validation. This paragraph shall not apply in cases where the initial provider has clearly specified that its AI system is not to be changed into a high-risk AI system and therefore does not fall under the obligation to cooperate with the new providers and hand over the documentation.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "3dfac1f762906c9c",
+       "to_unit": "d4ef765688a9234a",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in paragraph 4, the first subparagraph is replaced by the following: '4. The provider of a high-risk AI system and the third party that supplies an AI system, AI model, tools, services, components, or processes that are used or integrated in a high-risk AI system shall, by written agreement, specify the necessary information, capabilities, technical access and other assistance based on the generally acknowledged state of the art, in order to enable the provider of the high-risk AI system to fully comply with the obligations set out in this Regulation. This paragraph shall not apply to third parties making accessible to the public tools, services, processes, or components, other than general-purpose AI models, under a free and open-source licence.'"
+         "in paragraph 4, the first subparagraph is replaced by the following: '4. The provider of a high-risk AI system and the third party that supplies an AI system, AI model, tools, services, components, or processes that are used or integrated in a high-risk AI system shall, by written agreement, specify the necessary information, capabilities, technical access and other assistance based on the generally acknowledged state of the art, in order to enable the provider of the high-risk AI system to fully comply with the obligations set out in this Regulation. This paragraph shall not apply to third parties making accessible to the public tools, services, processes, or components, other than general-purpose AI models, under a free and open-source licence.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "0a3fe01034019f4f",
+       "to_unit": "278760ba187f3bbc",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraph 4 is replaced by the following: '4. If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the deployer may, when conducting the fundamental rights impact assessment referred to in paragraph 1 of this Article, include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment.'"
+         "paragraph 4 is replaced by the following: '4. If any of the obligations laid down in this Article is already met through the data protection impact assessment conducted pursuant to Article 35 of Regulation (EU) 2016/679 or Article 27 of Directive (EU) 2016/680, the deployer may, when conducting the fundamental rights impact assessment referred to in paragraph 1 of this Article, include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "e7c975bef81252bc",
+       "to_unit": "1dd0e934c6686cc9",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraph 5 is replaced by the following: '5. The AI Office shall develop a template for a questionnaire, including through an automated tool, to facilitate deployers in complying with their obligations under this Article in a simplified manner. This template shall, where relevant, give deployers the possibility to include cross-references to the relevant sections of the data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment pursuant to paragraph 4.'"
+         "paragraph 5 is replaced by the following: '5. The AI Office shall develop a template for a questionnaire, including through an automated tool, to facilitate deployers in complying with their obligations under this Article in a simplified manner. This template shall, where relevant, give deployers the possibility to include cross-references to the relevant sections of the data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment pursuant to paragraph 4.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "fb4df7d3d6211783",
+       "to_unit": "a53feb75e23c1e97",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in paragraph 1, the first subparagraph is replaced by the following: '1. Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027. That sandbox may also be established jointly with the competent authorities of other Member States. The Commission may provide technical support, advice and tools for the establishment and operation of AI regulatory sandboxes.'"
+         "in paragraph 1, the first subparagraph is replaced by the following: '1. Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027. That sandbox may also be established jointly with the competent authorities of other Member States. The Commission may provide technical support, advice and tools for the establishment and operation of AI regulatory sandboxes.';"
         ]
        ],
        "tags": []
       },
       {
-       "from_unit": "a1b97fe85f924f88",
-       "to_unit": "d8c386183eca5f98",
-       "status": "modified",
+       "from_unit": null,
+       "to_unit": "9150ffff7cbde58d",
+       "status": "added",
        "ops": [
         [
-         "eq",
-         "paragraph 3 is "
-        ],
-        [
-         "del",
-         "deleted."
-        ],
-        [
          "ins",
-         "replaced by the following: '3. The European Data Protection Supervisor may establish an AI regulatory sandbox for Union institutions, bodies, offices and agencies. For this purpose, references to national competent authorities in this Chapter shall be construed as references to the European Data Protection Supervisor.'"
+         "paragraph 3 is replaced by the following: '3. The European Data Protection Supervisor may establish an AI regulatory sandbox for Union institutions, bodies, offices and agencies. For this purpose, references to national competent authorities in this Chapter shall be construed as references to the European Data Protection Supervisor.';"
         ]
        ],
-       "tags": [
-        "number-change"
-       ]
+       "tags": []
       },
       {
        "from_unit": "1086200a027f8f10",
-       "to_unit": "90c3b5d52168819d",
+       "to_unit": "d4120d38479c855f",
        "status": "modified",
        "ops": [
         [
@@ -4847,7 +4809,7 @@
         ],
         [
          "ins",
-         "SMEs, including start-ups, and SMCs. The establishment of a Union level AI regulatory sandbox by the AI Office shall be without prejudice to the competences of Member States to establish and supervise AI regulatory sandboxes for AI systems under their supervision.'"
+         "SMEs, including start-ups, and SMCs. The establishment of a Union level AI regulatory sandbox by the AI Office shall be without prejudice to the competences of Member States to establish and supervise AI regulatory sandboxes for AI systems under their supervision.';"
         ]
        ],
        "tags": [
@@ -4856,7 +4818,7 @@
       },
       {
        "from_unit": "84e4986a799453d4",
-       "to_unit": "e0d44ab24ac4f354",
+       "to_unit": "b3aa3f0f37fd965b",
        "status": "modified",
        "ops": [
         [
@@ -4901,7 +4863,7 @@
         ],
         [
          "ins",
-         "plan referred to in Articles 60 and 60a.'"
+         "plan referred to in Articles 60 and 60a.';"
         ]
        ],
        "tags": [
@@ -4911,7 +4873,7 @@
       },
       {
        "from_unit": "cea37ba329bd489e",
-       "to_unit": "0577b4bdb7750568",
+       "to_unit": "083003439e060332",
        "status": "modified",
        "ops": [
         [
@@ -4936,7 +4898,7 @@
         ],
         [
          "ins",
-         "start-ups, and SMCs.' ;"
+         "start-ups, and SMCs.';"
         ]
        ],
        "tags": [
@@ -4945,19 +4907,19 @@
       },
       {
        "from_unit": null,
-       "to_unit": "879c16f0e9ecf70d",
+       "to_unit": "1dc19effe86df895",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraph 10 is replaced by the following: '10. National competent authorities shall ensure that, to the extent the innovative AI systems involve the processing of personal data or otherwise fall under the supervisory remit of other national authorities or competent authorities providing or supporting access to data, the competent data protection authorities and those other national or competent authorities are associated with the operation of the AI regulatory sandbox and involved in the supervision of those aspects to the extent of their respective tasks and powers.'"
+         "paragraph 10 is replaced by the following: '10. National competent authorities shall ensure that, to the extent the innovative AI systems involve the processing of personal data or otherwise fall under the supervisory remit of other national authorities or competent authorities providing or supporting access to data, the competent data protection authorities and those other national or competent authorities are associated with the operation of the AI regulatory sandbox and involved in the supervision of those aspects to the extent of their respective tasks and powers.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "97cd3924a518ccf1",
-       "to_unit": "1978e401bbad9800",
+       "to_unit": "20638cf135f7f226",
        "status": "modified",
        "ops": [
         [
@@ -5006,7 +4968,7 @@
         ],
         [
          "ins",
-         "sectors, and exchange best practices on related matters.'"
+         "sectors, and exchange best practices on related matters.';"
         ]
        ],
        "tags": [
@@ -5016,31 +4978,31 @@
       },
       {
        "from_unit": null,
-       "to_unit": "94743d040e655736",
+       "to_unit": "0970e35b103c7218",
        "status": "added",
        "ops": [
         [
          "ins",
-         "the introductory part is replaced by the following: '1. In order to avoid fragmentation across the Union, the Commission shall adopt implementing acts specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes. Those implementing acts shall include common principles on the following issues:'"
+         "the introductory part is replaced by the following: '1. In order to avoid fragmentation across the Union, the Commission shall adopt implementing acts specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes. Those implementing acts shall include common principles on the following issues:';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "2c5d64c1fa69b1d6",
+       "to_unit": "8f8f15993193c9e4",
        "status": "added",
        "ops": [
         [
          "ins",
-         "the following point is added: '(d) the detailed rules applicable to the governance of AI regulatory sandboxes covered pursuant to Article 57, including as regards the involvement of and supervision by the competent data protection authorities, where relevant, and the coordination and cooperation at national and Union level.' ;"
+         "the following point is added: '(d) the detailed rules applicable to the governance of AI regulatory sandboxes covered pursuant to Article 57, including as regards the involvement of and supervision by the competent data protection authorities, where relevant, and the coordination and cooperation at national and Union level.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "1709a321d0110039",
-       "to_unit": "f18cfb59bc1457ab",
+       "to_unit": "a0532be371596887",
        "status": "modified",
        "ops": [
         [
@@ -5057,15 +5019,7 @@
         ],
         [
          "eq",
-         " of high-risk AI systems in real world conditions outside AI regulatory sandboxes may be conducted by providers or prospective providers of high-risk AI systems listed in Annex III or covered by Union harmonisation legislation listed in Section A of Annex I, in accordance with this Article and the real-world testing plan referred to in this Article, without prejudice to the prohibitions under Article "
-        ],
-        [
-         "del",
-         "5.';"
-        ],
-        [
-         "ins",
-         "5.'"
+         " of high-risk AI systems in real world conditions outside AI regulatory sandboxes may be conducted by providers or prospective providers of high-risk AI systems listed in Annex III or covered by Union harmonisation legislation listed in Section A of Annex I, in accordance with this Article and the real-world testing plan referred to in this Article, without prejudice to the prohibitions under Article 5.';"
         ]
        ],
        "tags": [
@@ -5075,7 +5029,7 @@
       },
       {
        "from_unit": "8db7899f81338536",
-       "to_unit": "a7bb5d4ce83c84f9",
+       "to_unit": "03bc7690d9eb12a7",
        "status": "modified",
        "ops": [
         [
@@ -5088,15 +5042,7 @@
         ],
         [
          "eq",
-         "AI system on their own or in partnership with one or more deployers or prospective "
-        ],
-        [
-         "del",
-         "deployers.';"
-        ],
-        [
-         "ins",
-         "deployers.'"
+         "AI system on their own or in partnership with one or more deployers or prospective deployers.';"
         ]
        ],
        "tags": [
@@ -5105,7 +5051,7 @@
       },
       {
        "from_unit": "8293903a76c8f836",
-       "to_unit": "9d92062e2faa6b7d",
+       "to_unit": "d7a942c78c061a35",
        "status": "modified",
        "ops": [
         [
@@ -5118,15 +5064,7 @@
         ],
         [
          "eq",
-         " is replaced by the following: 'Market surveillance and control of AI systems and mutual "
-        ],
-        [
-         "del",
-         "assistance';"
-        ],
-        [
-         "ins",
-         "assistance'"
+         " is replaced by the following: 'Market surveillance and control of AI systems and mutual assistance';"
         ]
        ],
        "tags": [
@@ -5136,48 +5074,56 @@
       },
       {
        "from_unit": null,
-       "to_unit": "48b42f07bf9b847c",
+       "to_unit": "821d920ae1a5bba5",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraph 1 is replaced by the following: '1. The AI Office shall be exclusively competent for the supervision and enforcement of the obligations under this Regulation in relation to the following AI systems: (a) AI systems based on general-purpose AI models where the model and the system are developed by the same provider, or by providers forming part of the same undertaking as that provider, with the exception of: (i) AI systems related to products covered by the Union harmonisation legislation listed in Annex I; (ii) AI systems referred to in point 2 of Annex III; (iii) AI systems provided by law enforcement authorities, border management authorities and financial institutions, insofar as those AI systems fall under Article 74(6); and (iv) AI systems referred to in point 8 of Annex III as regards the administration of justice; (b) AI systems that constitute or that are integrated into a very large online platform or very large online search engine designated in accordance with Regulation (EU) 2022/2065. The exclusive competence referred to in the first subparagraph shall apply to the providers of those systems. It shall apply to the deployers of those systems only when they are also the provider or form part of the same undertaking as the provider.'"
+         "paragraph 1 is replaced by the following: '1. The AI Office shall be exclusively competent for the supervision and enforcement of the obligations under this Regulation in relation to the following AI systems: (a) AI systems based on general-purpose AI models where the model and the system are developed by the same provider, or by providers forming part of the same undertaking as that provider, with the exception of: (i) AI systems related to products covered by the Union harmonisation legislation listed in Annex I; (ii) AI systems referred to in point 2 of Annex III; (iii) AI systems provided by law enforcement authorities, border management authorities and financial institutions, insofar as those AI systems fall under Article 74(6); and (iv) AI systems referred to in point 8 of Annex III as regards the administration of justice; (b) AI systems that constitute or that are integrated into a very large online platform or very large online search engine designated in accordance with Regulation (EU) 2022/2065. The exclusive competence referred to in the first subparagraph shall apply to the providers of those systems. It shall apply to the deployers of those systems only when they are also the provider or form part of the same undertaking as the provider.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "2de8f9796908de4d",
+       "to_unit": "57685a1353f8b7f9",
        "status": "added",
        "ops": [
         [
          "ins",
-         "the following paragraphs are inserted: '1a. By way of derogation from Article 73, providers of high-risk AI systems subject to the competence of the AI Office pursuant to paragraph 1 of this Article shall report any serious incidents to the AI Office. Article 73 (2) to (9), shall apply mutatis mutandis. The AI Office shall promptly transmit the relevant information to the market surveillance authority of the Member State in the territory of which the provider or its legal representative is situated. 1b. The authorities involved in the application of this Regulation shall cooperate actively with the AI Office and provide the AI Office the necessary assistance for the exercise of its powers, including, where necessary, in connection with inspections or other enforcement measures carried out in the territory of a Member State. To that end, those authorities shall enjoy the powers provided for pursuant to this Regulation and Regulation (EU) 2019/1020, and where relevant and limited to what is necessary to fulfil their tasks under this paragraph, in accordance with the applicable national procedures. 1c. When taking investigatory or enforcement action in the territory of a Member State that involves access to a public authority's data or AI system, the AI Office shall be assisted by the relevant market surveillance authority. 1d. Before taking a decision that would have the effect of prohibiting or restricting the AI system being made available or put into service on a national market, or a decision to withdraw or recall the AI system from such market, the AI Office shall, without undue delay, notify the market surveillance authority competent for that market of its intention to take such a decision. The AI Office shall consult the authorities involved in the application of this Regulation, where appropriate, on any matter relating to the application and enforcement of this Regulation. 1e. The AI Office shall be responsible for conformity assessments and tests of AI systems referred to in paragraph 1 of this Article that are classified as high-risk and subject to a third-party conformity assessment pursuant to Article 43 before such AI systems are placed on the market or put into service. Those tests and assessments shall verify that the systems comply with the relevant requirements of this Regulation and may be placed on the market or put into service in the Union in accordance with this Regulation. The Commission shall entrust the performance of those tests or assessments to notified bodies designated in accordance with this Regulation, in which case the notified body shall act on behalf of the Commission. If a notified body to which the Commission has delegated tasks under this paragraph does not perform those tasks adequately, the Commission may withdraw the delegation with immediate effect. The fees for testing and assessment activities shall be levied on the provider of a high-risk AI system who has applied for a third-party conformity assessment to the Commission. The provider shall pay the costs related to the services entrusted by the Commission to the notified bodies in accordance with this Article directly to the notified body.'"
+         "the following paragraphs are inserted: '1a. By way of derogation from Article 73, providers of high-risk AI systems subject to the competence of the AI Office pursuant to paragraph 1 of this Article shall report any serious incidents to the AI Office. Article 73 (2) to (9), shall apply mutatis mutandis. The AI Office shall promptly transmit the relevant information to the market surveillance authority of the Member State in the territory of which the provider or its legal representative is situated. 1b. The authorities involved in the application of this Regulation shall cooperate actively with the AI Office and provide the AI Office the necessary assistance for the exercise of its powers, including, where necessary, in connection with inspections or other enforcement measures carried out in the territory of a Member State. To that end, those authorities shall enjoy the powers provided for pursuant to this Regulation and Regulation (EU) 2019/1020, and where relevant and limited to what is necessary to fulfil their tasks under this paragraph, in accordance with the applicable national procedures. 1c. When taking investigatory or enforcement action in the territory of a Member State that involves access to a public authority's data or AI system, the AI Office shall be assisted by the relevant market surveillance authority. 1d. Before taking a decision that would have the effect of prohibiting or restricting the AI system being made available or put into service on a national market, or a decision to withdraw or recall the AI system from such market, the AI Office shall, without undue delay, notify the market surveillance authority competent for that market of its intention to take such a decision. The AI Office shall consult the authorities involved in the application of this Regulation, where appropriate, on any matter relating to the application and enforcement of this Regulation. 1e. The AI Office shall be responsible for conformity assessments and tests of AI systems referred to in paragraph 1 of this Article that are classified as high-risk and subject to a third-party conformity assessment pursuant to Article 43 before such AI systems are placed on the market or put into service. Those tests and assessments shall verify that the systems comply with the relevant requirements of this Regulation and may be placed on the market or put into service in the Union in accordance with this Regulation. The Commission shall entrust the performance of those tests or assessments to notified bodies designated in accordance with this Regulation, in which case the notified body shall act on behalf of the Commission. If a notified body to which the Commission has delegated tasks under this paragraph does not perform those tasks adequately, the Commission may withdraw the delegation with immediate effect. The fees for testing and assessment activities shall be levied on the provider of a high-risk AI system who has applied for a third-party conformity assessment to the Commission. The provider shall pay the costs related to the services entrusted by the Commission to the notified bodies in accordance with this Article directly to the notified body.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "66117ea3e23c4142",
+       "to_unit": "9dd0eb6ba7e84e87",
        "status": "added",
        "ops": [
         [
          "ins",
-         "the following paragraph is inserted: '2a. Where a market surveillance authority has well-founded and sufficient reasons to suspect that a provider or a deployer of an AI system referred to in paragraph 1 of this Article has infringed this Regulation, it may request, through the relevant single point of contact designated in accordance with Article 70(2), the AI Office to assess the matter in order to take the necessary supervisory and enforcement measures to ensure prompt compliance with this Regulation. Such a request shall be duly reasoned and shall include at least: (a) the name of the provider or the deployer concerned; (b) a description of the relevant facts, the provisions of this Regulation that have allegedly been infringed, and any well-founded and sufficient reasons for suspecting an infringement, including, where applicable, the description of the negative effects of the alleged infringement; (c) the market surveillance authority making the request. The AI Office shall take utmost account of the request and the market surveillance authority shall cooperate actively and provide the AI Office the necessary assistance for the exercise of its powers in accordance with paragraph 1a. The AI Office shall, without undue delay and in any event no later than four months following receipt of the request, inform the single point of contact of its intention to exercise its powers in accordance with Article 75a or of its reasons for not exercising its powers. If the AI Office decides to exercise its powers in accordance with Article 75a, it shall periodically inform that single point of contact about major developments in the proceedings and the outcome of such proceedings, without disclosing any confidential information.'"
+         "the following paragraph is inserted: '2a. Where a market surveillance authority has well-founded and sufficient reasons to suspect that a provider or a deployer of an AI system referred to in paragraph 1 of this Article has infringed this Regulation, it may request, through the relevant single point of contact designated in accordance with Article 70(2), the AI Office to assess the matter in order to take the necessary supervisory and enforcement measures to ensure prompt compliance with this Regulation. Such a request shall be duly reasoned and shall include at least: (a) the name of the provider or the deployer concerned; (b) a description of the relevant facts, the provisions of this Regulation that have allegedly been infringed, and any well-founded and sufficient reasons for suspecting an infringement, including, where applicable, the description of the negative effects of the alleged infringement; (c) the market surveillance authority making the request. The AI Office shall take utmost account of the request and the market surveillance authority shall cooperate actively and provide the AI Office the necessary assistance for the exercise of its powers in accordance with paragraph 1a. The AI Office shall, without undue delay and in any event no later than four months following receipt of the request, inform the single point of contact of its intention to exercise its powers in accordance with Article 75a or of its reasons for not exercising its powers. If the AI Office decides to exercise its powers in accordance with Article 75a, it shall periodically inform that single point of contact about major developments in the proceedings and the outcome of such proceedings, without disclosing any confidential information.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "f072db066af12753",
-       "to_unit": "aef5f775566c0b2e",
-       "status": "unchanged",
+       "to_unit": "38b8b5cdf30bafcf",
+       "status": "modified",
        "ops": [
         [
          "eq",
-         "the heading is replaced by the following: 'Powers of authorities protecting fundamental rights and cooperation with market surveillance authorities'"
+         "the heading is replaced by the following: 'Powers of authorities protecting fundamental rights and cooperation with market surveillance "
+        ],
+        [
+         "del",
+         "authorities'"
+        ],
+        [
+         "ins",
+         "authorities';"
         ]
        ],
        "tags": [
@@ -5186,7 +5132,7 @@
       },
       {
        "from_unit": "ca16ade818e55573",
-       "to_unit": "3612b1b8c80340ac",
+       "to_unit": "1ecd216c5d87e925",
        "status": "modified",
        "ops": [
         [
@@ -5235,7 +5181,7 @@
         ],
         [
          "ins",
-         "jurisdiction. This Article is without prejudice to the competences, tasks, powers and independence of the relevant national public authorities or bodies under their mandates.'"
+         "jurisdiction. This Article is without prejudice to the competences, tasks, powers and independence of the relevant national public authorities or bodies under their mandates.';"
         ]
        ],
        "tags": [
@@ -5244,7 +5190,7 @@
       },
       {
        "from_unit": "0f7c6daf7f64d065",
-       "to_unit": "e7cd1f94d5a0c0f5",
+       "to_unit": "c5819b082d4c49f9",
        "status": "modified",
        "ops": [
         [
@@ -5337,15 +5283,7 @@
         ],
         [
          "eq",
-         " This shall include, in particular, exchange of information where necessary for the effective supervision or enforcement of this Regulation and the respective other Union "
-        ],
-        [
-         "del",
-         "legislation.';"
-        ],
-        [
-         "ins",
-         "legislation.'"
+         " This shall include, in particular, exchange of information where necessary for the effective supervision or enforcement of this Regulation and the respective other Union legislation.';"
         ]
        ],
        "tags": [
@@ -5355,67 +5293,67 @@
       },
       {
        "from_unit": null,
-       "to_unit": "a856e18c8f9fb386",
+       "to_unit": "c18c1f56f30d1324",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in the first subparagraph, point (a) is replaced by the following: '(a) the application of the requirements and obligations referred to in Articles 8 to 15 and in Articles 25 and 26;' ;"
+         "in the first subparagraph, point (a) is replaced by the following: '(a) the application of the requirements and obligations referred to in Articles 8 to 15 and in Articles 25 and 26;';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "0472e975f2568082",
+       "to_unit": "8a1a240a8f2f5e13",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in the first subparagraph, the following point is added: '(g) the practical implementation of Article 8(2), Article 9(10) and Article 17(3) in accordance with the principle of complementarity and proportionality, with a view to ensuring consistency, avoiding duplication and minimising additional burdens when complying with the requirements of this Regulation and the requirements of the Union harmonisation legislation listed in Section A of Annex I; such guidelines shall be published by 1 August 2027.' ;"
+         "in the first subparagraph, the following point is added: '(g) the practical implementation of Article 8(2), Article 9(10) and Article 17(3) in accordance with the principle of complementarity and proportionality, with a view to ensuring consistency, avoiding duplication and minimising additional burdens when complying with the requirements of this Regulation and the requirements of the Union harmonisation legislation listed in Section A of Annex I; such guidelines shall be published by 1 August 2027.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "a2e8913bfb3d672c",
+       "to_unit": "41225037bb9f0763",
        "status": "added",
        "ops": [
         [
          "ins",
-         "the second subparagraph is replaced by the following: 'When issuing such guidelines, the Commission shall involve the Board and pay particular attention to the needs of SMEs, including start-ups, and SMCs, of local public authorities and of the sectors most likely to be affected by this Regulation.'"
+         "the second subparagraph is replaced by the following: 'When issuing such guidelines, the Commission shall involve the Board and pay particular attention to the needs of SMEs, including start-ups, and SMCs, of local public authorities and of the sectors most likely to be affected by this Regulation.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "0fb0784af7a1b7ce",
+       "to_unit": "03b73c186c59f943",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraphs 2 and 3 are replaced by the following: '2. The power to adopt delegated acts referred to in Article 6(6) and (7), Article 7(1) and (3), Article 11(3), Article 43(5) and (6), Article 47(5), Article 51(3), Article 52(4) and Article 53(5) and (6) shall be conferred on the Commission for a period of five years from 1 August 2024. The power to adopt delegated acts referred to in Article 2(13) and Article 30(2) shall be conferred on the Commission for a period of five years from 27 July 2026. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension no later than three months before the end of each period. 3. The delegation of power referred to in Article 2(13), Article 6(6) and (7), Article 7(1) and (3), Article 11(3), Article 30(2), Article 43(5) and (6), Article 47(5), Article 51(3), Article 52(4) and Article 53(5) and (6) may be revoked at any time by the European Parliament or by the Council. A decision of revocation shall put an end to the delegation of power specified in that decision. It shall take effect the day following that of its publication in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.'"
+         "paragraphs 2 and 3 are replaced by the following: '2. The power to adopt delegated acts referred to in Article 6(6) and (7), Article 7(1) and (3), Article 11(3), Article 43(5) and (6), Article 47(5), Article 51(3), Article 52(4) and Article 53(5) and (6) shall be conferred on the Commission for a period of five years from 1 August 2024. The power to adopt delegated acts referred to in Article 2(13) and Article 30(2) shall be conferred on the Commission for a period of five years from 27 July 2026. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension no later than three months before the end of each period. 3. The delegation of power referred to in Article 2(13), Article 6(6) and (7), Article 7(1) and (3), Article 11(3), Article 30(2), Article 43(5) and (6), Article 47(5), Article 51(3), Article 52(4) and Article 53(5) and (6) may be revoked at any time by the European Parliament or by the Council. A decision of revocation shall put an end to the delegation of power specified in that decision. It shall take effect the day following that of its publication in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "124dfcc2c5264501",
+       "to_unit": "e1d7c974c3c4900f",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraph 6 is replaced by the following: '6. Any delegated act adopted pursuant to Article 2(13), Article 6(6) or (7), Article 7(1) or (3), Article 11(3), Article 30(2), Article 43(5) or (6), Article 47(5), Article 51(3), Article 52(4) or Article 53(5) or (6) shall enter into force only if no objection has been expressed by either the European Parliament or the Council within a period of three months of notification of that act to the European Parliament and the Council or if, before the expiry of that period, the European Parliament and the Council have both informed the Commission that they will not object. That period shall be extended by three months at the initiative of the European Parliament or of the Council.'"
+         "paragraph 6 is replaced by the following: '6. Any delegated act adopted pursuant to Article 2(13), Article 6(6) or (7), Article 7(1) or (3), Article 11(3), Article 30(2), Article 43(5) or (6), Article 47(5), Article 51(3), Article 52(4) or Article 53(5) or (6) shall enter into force only if no objection has been expressed by either the European Parliament or the Council within a period of three months of notification of that act to the European Parliament and the Council or if, before the expiry of that period, the European Parliament and the Council have both informed the Commission that they will not object. That period shall be extended by three months at the initiative of the European Parliament or of the Council.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "ebc0932930b6303c",
-       "to_unit": "424085a94236c690",
+       "to_unit": "836722300dce8fdd",
        "status": "modified",
        "ops": [
         [
@@ -5456,15 +5394,7 @@
         ],
         [
          "eq",
-         " and their economic viability when imposing "
-        ],
-        [
-         "del",
-         "penalties.';"
-        ],
-        [
-         "ins",
-         "penalties.'"
+         " and their economic viability when imposing penalties.';"
         ]
        ],
        "tags": [
@@ -5473,31 +5403,126 @@
       },
       {
        "from_unit": null,
-       "to_unit": "35df47f4d2193556",
+       "to_unit": "e21c10145cd4a04a",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in paragraph 4, the following point is inserted: '(da) obligations of providers and operators pursuant to Article 25(2) and (4)' ;"
+         "in paragraph 4, the following point is inserted: '(da) obligations of providers and operators pursuant to Article 25(2) and (4)';"
         ]
        ],
        "tags": []
       },
       {
-       "from_unit": null,
-       "to_unit": "a4f7a364e3b702c3",
-       "status": "added",
+       "from_unit": "b136656161ae5554",
+       "to_unit": "cb285e2131e27e41",
+       "status": "modified",
        "ops": [
         [
          "ins",
-         "the following paragraph is inserted: '6a. In the case of SMCs, each fine referred to in paragraphs 4 and 5 shall be up to the percentages or amount referred therein, whichever is lower.'"
+         "the following "
+        ],
+        [
+         "eq",
+         "paragraph"
+        ],
+        [
+         "del",
+         " 6"
+        ],
+        [
+         "eq",
+         " is "
+        ],
+        [
+         "del",
+         "replaced"
+        ],
+        [
+         "ins",
+         "inserted:"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "by the following: '6."
+        ],
+        [
+         "ins",
+         "'6a."
+        ],
+        [
+         "eq",
+         " In the case of "
+        ],
+        [
+         "del",
+         "SMCs and SMEs, including start-ups,"
+        ],
+        [
+         "ins",
+         "SMCs,"
+        ],
+        [
+         "eq",
+         " each fine referred to in "
+        ],
+        [
+         "del",
+         "this"
+        ],
+        [
+         "ins",
+         "paragraphs"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "Article"
+        ],
+        [
+         "ins",
+         "4 and 5"
+        ],
+        [
+         "eq",
+         " shall be up to the percentages or amount referred "
+        ],
+        [
+         "del",
+         "to in paragraphs 3, 4 and 5,"
+        ],
+        [
+         "ins",
+         "therein,"
+        ],
+        [
+         "eq",
+         " whichever"
+        ],
+        [
+         "del",
+         " thereof"
+        ],
+        [
+         "eq",
+         " is lower.';"
         ]
        ],
-       "tags": []
+       "tags": [
+        "number-change",
+        "renumbered"
+       ]
       },
       {
        "from_unit": "c9105f60c5fecc88",
-       "to_unit": "f0d26e3ed761924b",
+       "to_unit": "9148a90c7f94fcae",
        "status": "modified",
        "ops": [
         [
@@ -5522,15 +5547,7 @@
         ],
         [
          "eq",
-         " referred to in Article 113, only if, as from that date, those systems are subject to significant changes in their designs. In any case, the providers and deployers of high-risk AI systems intended to be used by public authorities shall take the necessary steps to comply with the requirements and obligations laid down in this Regulation by 2 August "
-        ],
-        [
-         "del",
-         "2030.';"
-        ],
-        [
-         "ins",
-         "2030.'"
+         " referred to in Article 113, only if, as from that date, those systems are subject to significant changes in their designs. In any case, the providers and deployers of high-risk AI systems intended to be used by public authorities shall take the necessary steps to comply with the requirements and obligations laid down in this Regulation by 2 August 2030.';"
         ]
        ],
        "tags": [
@@ -5540,7 +5557,7 @@
       },
       {
        "from_unit": "babb4ee89c794ce2",
-       "to_unit": "e9710761ed02b91f",
+       "to_unit": "60ea13e1733511f2",
        "status": "modified",
        "ops": [
         [
@@ -5573,7 +5590,7 @@
         ],
         [
          "ins",
-         "2026.'"
+         "2026.';"
         ]
        ],
        "tags": [
@@ -5584,36 +5601,127 @@
       },
       {
        "from_unit": null,
-       "to_unit": "344f0b243289ebe1",
+       "to_unit": "188e7a305d9cfe12",
        "status": "added",
        "ops": [
         [
          "ins",
-         "point (a) is replaced by the following: '(a) Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026;' ;"
+         "point (a) is replaced by the following: '(a) Chapters I and II shall apply from 2 February 2025, with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026;';"
         ]
        ],
        "tags": []
       },
       {
-       "from_unit": null,
-       "to_unit": "8ef6577d811d1ce8",
-       "status": "added",
+       "from_unit": "eafb83cb65f64305",
+       "to_unit": "0c4f04474f3a885a",
+       "status": "modified",
        "ops": [
         [
+         "del",
+         "in"
+        ],
+        [
          "ins",
-         "point (c) is replaced by the following: '(c) Chapter III, Sections 1, 2, and 3, with the exception of Article 6(5), shall apply from: (i) 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and (ii) 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I;' ;"
+         "point (c) is replaced by"
+        ],
+        [
+         "eq",
+         " the "
+        ],
+        [
+         "del",
+         "third"
+        ],
+        [
+         "ins",
+         "following:"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "paragraph, point (d) is added: '(d)"
+        ],
+        [
+         "ins",
+         "'(c)"
+        ],
+        [
+         "eq",
+         " Chapter III, Sections 1, 2, and 3, "
+        ],
+        [
+         "ins",
+         "with the exception of Article 6(5), "
+        ],
+        [
+         "eq",
+         "shall apply "
+        ],
+        [
+         "del",
+         "following the adoption of a decision of the Commission confirming that adequate measures in support of compliance with Chapter III are available, from the following dates:"
+        ],
+        [
+         "ins",
+         "from:"
+        ],
+        [
+         "eq",
+         " (i)"
+        ],
+        [
+         "del",
+         " 6 months after the adoption of that decision as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and (ii) 12 months after the adoption of the decision as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I. In the absence of the adoption of the decision within the meaning of subparagraph 1, or where the dates below are earlier than those that follow the adoption of that decision, Chapter III, Sections 1, 2, and 3, shall apply: (i) on"
+        ],
+        [
+         "eq",
+         " 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex "
+        ],
+        [
+         "del",
+         "III,"
+        ],
+        [
+         "ins",
+         "III;"
+        ],
+        [
+         "eq",
+         " and (ii)"
+        ],
+        [
+         "del",
+         " on"
+        ],
+        [
+         "eq",
+         " 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex "
+        ],
+        [
+         "del",
+         "I.';"
+        ],
+        [
+         "ins",
+         "I;';"
         ]
        ],
-       "tags": []
+       "tags": [
+        "number-change",
+        "renumbered"
+       ]
       },
       {
        "from_unit": null,
-       "to_unit": "83644260c8e813f7",
+       "to_unit": "67e1ff643858c6d8",
        "status": "added",
        "ops": [
         [
          "ins",
-         "the following point is added: '(d) Articles 102 to 110 shall apply from 27 July 2026.' ;"
+         "the following point is added: '(d) Articles 102 to 110 shall apply from 27 July 2026.';"
         ]
        ],
        "tags": []
@@ -5632,12 +5740,12 @@
       },
       {
        "from_unit": null,
-       "to_unit": "85a2d5da1888f2a0",
+       "to_unit": "6a91659081ca9d74",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Section B, the following point is added: '21. Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery and repealing Directive 2006/42/EC of the European Parliament and of the Council and Council Directive 73/361/EEC (OJ L 165, 29.6.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1230/oj).' ;"
+         "in Section B, the following point is added: '21. Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery and repealing Directive 2006/42/EC of the European Parliament and of the Council and Council Directive 73/361/EEC (OJ L 165, 29.6.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1230/oj).';"
         ]
        ],
        "tags": []
@@ -5667,6 +5775,18 @@
        "tags": []
       },
       {
+       "from_unit": "a1b97fe85f924f88",
+       "to_unit": null,
+       "status": "deleted",
+       "ops": [
+        [
+         "del",
+         "paragraph 3 is deleted."
+        ]
+       ],
+       "tags": []
+      },
+      {
        "from_unit": "ae3e65f949507594",
        "to_unit": null,
        "status": "deleted",
@@ -5691,30 +5811,6 @@
        "tags": []
       },
       {
-       "from_unit": "b136656161ae5554",
-       "to_unit": null,
-       "status": "deleted",
-       "ops": [
-        [
-         "del",
-         "paragraph 6 is replaced by the following: '6. In the case of SMCs and SMEs, including start-ups, each fine referred to in this Article shall be up to the percentages or amount referred to in paragraphs 3, 4 and 5, whichever thereof is lower.';"
-        ]
-       ],
-       "tags": []
-      },
-      {
-       "from_unit": "eafb83cb65f64305",
-       "to_unit": null,
-       "status": "deleted",
-       "ops": [
-        [
-         "del",
-         "in the third paragraph, point (d) is added: '(d) Chapter III, Sections 1, 2, and 3, shall apply following the adoption of a decision of the Commission confirming that adequate measures in support of compliance with Chapter III are available, from the following dates: (i) 6 months after the adoption of that decision as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and (ii) 12 months after the adoption of the decision as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I. In the absence of the adoption of the decision within the meaning of subparagraph 1, or where the dates below are earlier than those that follow the adoption of that decision, Chapter III, Sections 1, 2, and 3, shall apply: (i) on 2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and (ii) on 2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I.';"
-        ]
-       ],
-       "tags": []
-      },
-      {
        "from_unit": "0b1aed3255c49055",
        "to_unit": null,
        "status": "deleted",
@@ -5728,20 +5824,12 @@
       },
       {
        "from_unit": "e854bcc2413dc3e3",
-       "to_unit": "c174337adc363487",
-       "status": "modified",
+       "to_unit": "fe4e3e1a696156c1",
+       "status": "unchanged",
        "ops": [
         [
          "eq",
-         "in Article 1(2), point (g) is replaced by the following: '(g) measures to support innovation, with a particular focus on small mid-cap enterprises (SMCs) and small and medium-sized enterprises (SMEs), including "
-        ],
-        [
-         "del",
-         "start-ups.';"
-        ],
-        [
-         "ins",
-         "start-ups.' ;"
+         "in Article 1(2), point (g) is replaced by the following: '(g) measures to support innovation, with a particular focus on small mid-cap enterprises (SMCs) and small and medium-sized enterprises (SMEs), including start-ups.';"
         ]
        ],
        "tags": []
@@ -5760,7 +5848,7 @@
       },
       {
        "from_unit": "894d42aaae44e7a8",
-       "to_unit": "7c0d2ad711397bda",
+       "to_unit": "2973f7c01304043e",
        "status": "modified",
        "ops": [
         [
@@ -6261,7 +6349,7 @@
         ],
         [
          "ins",
-         "limited, the conditions under which such limitation applies, and the scope of the limitation.'"
+         "limited, the conditions under which such limitation applies, and the scope of the limitation.';"
         ]
        ],
        "tags": [
@@ -6333,7 +6421,7 @@
       },
       {
        "from_unit": "6ba4b79403c9c0fc",
-       "to_unit": "1ce286fc1d10552f",
+       "to_unit": "092a18ae43483235",
        "status": "modified",
        "ops": [
         [
@@ -6438,7 +6526,7 @@
         ],
         [
          "ins",
-         "used. This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual. 2. The Commission and the Member States shall support and facilitate the efforts of providers and deployers of AI systems, in particular SMEs, in fulfilling their obligation under paragraph 1 of this Article. For that purpose, the Commission shall publish practical examples of how to comply with that obligation on the single information platform referred to in Article 62(3), point (b). 3. The Board shall adopt recommendations, taking into account European competence frameworks, to support the Commission and Member States in the promotion of AI literacy required under paragraph 1, including by setting out common objectives.'"
+         "used. This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual. 2. The Commission and the Member States shall support and facilitate the efforts of providers and deployers of AI systems, in particular SMEs, in fulfilling their obligation under paragraph 1 of this Article. For that purpose, the Commission shall publish practical examples of how to comply with that obligation on the single information platform referred to in Article 62(3), point (b). 3. The Board shall adopt recommendations, taking into account European competence frameworks, to support the Commission and Member States in the promotion of AI literacy required under paragraph 1, including by setting out common objectives.';"
         ]
        ],
        "tags": [
@@ -6447,7 +6535,7 @@
       },
       {
        "from_unit": "a77c0bd308159fb8",
-       "to_unit": "e386b597d0b9c76e",
+       "to_unit": "e09cfc78094f73ad",
        "status": "modified",
        "ops": [
         [
@@ -6720,7 +6808,7 @@
         ],
         [
          "ins",
-         "1 are applied. This paragraph does not create any obligation to conduct such bias detection and correction.'"
+         "1 are applied. This paragraph does not create any obligation to conduct such bias detection and correction.';"
         ]
        ],
        "tags": [
@@ -6740,8 +6828,8 @@
        "tags": []
       },
       {
-       "from_unit": "1146499eead73644",
-       "to_unit": "2ab6b4dc1215e512",
+       "from_unit": "9dd9a38c0138c4c9",
+       "to_unit": "1e664d8ae3b145ea",
        "status": "modified",
        "ops": [
         [
@@ -6750,7 +6838,7 @@
         ],
         [
          "del",
-         "49,"
+         "6(4),"
         ],
         [
          "ins",
@@ -6762,7 +6850,7 @@
         ],
         [
          "del",
-         "2"
+         "4"
         ],
         [
          "ins",
@@ -6774,11 +6862,203 @@
         ],
         [
          "del",
-         "deleted;"
+         "replaced"
         ],
         [
          "ins",
-         "required to undergo a third-party conformity assessment solely due to risks other than risks to health and safety, in particular risks relating to the distribution of radio spectrum or electromagnetic interference that do not affect health and safety, shall not be considered as fulfilling the condition in paragraph 1, point (b).'"
+         "required"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "by"
+        ],
+        [
+         "ins",
+         "to undergo a third-party conformity assessment solely due to risks other than risks to health and safety, in particular risks relating to"
+        ],
+        [
+         "eq",
+         " the "
+        ],
+        [
+         "del",
+         "following:"
+        ],
+        [
+         "ins",
+         "distribution"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "'4."
+        ],
+        [
+         "ins",
+         "of"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "A"
+        ],
+        [
+         "ins",
+         "radio"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "provider"
+        ],
+        [
+         "ins",
+         "spectrum"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "who"
+        ],
+        [
+         "ins",
+         "or"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "considers"
+        ],
+        [
+         "ins",
+         "electromagnetic interference"
+        ],
+        [
+         "eq",
+         " that "
+        ],
+        [
+         "del",
+         "an"
+        ],
+        [
+         "ins",
+         "do"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "AI"
+        ],
+        [
+         "ins",
+         "not"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "system"
+        ],
+        [
+         "ins",
+         "affect"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "referred"
+        ],
+        [
+         "ins",
+         "health"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "to"
+        ],
+        [
+         "ins",
+         "and safety, shall not be considered as fulfilling the condition"
+        ],
+        [
+         "eq",
+         " in "
+        ],
+        [
+         "del",
+         "Annex"
+        ],
+        [
+         "ins",
+         "paragraph"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "III"
+        ],
+        [
+         "ins",
+         "1,"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "is"
+        ],
+        [
+         "ins",
+         "point"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "not high-risk shall document its assessment before that system is placed on the market or put into service. Upon request of national competent authorities, the provider shall provide the documentation of the assessment.';"
+        ],
+        [
+         "ins",
+         "(b).';"
         ]
        ],
        "tags": [
@@ -6799,7 +7079,7 @@
       },
       {
        "from_unit": "ff00d522f5268e4f",
-       "to_unit": "9b8a1955db37fa76",
+       "to_unit": "d6c6c5a0d4328753",
        "status": "modified",
        "ops": [
         [
@@ -6856,22 +7136,14 @@
         ],
         [
          "eq",
-         " opts to provide the information required in Annex IV in a simplified manner, it shall use the form referred to in this paragraph. Notified bodies shall accept the form for the purposes of the conformity "
-        ],
-        [
-         "del",
-         "assessment.';"
-        ],
-        [
-         "ins",
-         "assessment.'"
+         " opts to provide the information required in Annex IV in a simplified manner, it shall use the form referred to in this paragraph. Notified bodies shall accept the form for the purposes of the conformity assessment.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "45f244ccec7de0a0",
-       "to_unit": "29830814eaea3b0f",
+       "to_unit": "9bd09706656bee1d",
        "status": "modified",
        "ops": [
         [
@@ -6896,15 +7168,7 @@
         ],
         [
          "eq",
-         " Providers shall, in any event, respect the degree of rigour and the level of protection required to ensure the compliance of their high-risk AI systems with this "
-        ],
-        [
-         "del",
-         "Regulation.';"
-        ],
-        [
-         "ins",
-         "Regulation.'"
+         " Providers shall, in any event, respect the degree of rigour and the level of protection required to ensure the compliance of their high-risk AI systems with this Regulation.';"
         ]
        ],
        "tags": []
@@ -6935,7 +7199,7 @@
       },
       {
        "from_unit": "1b14be7ceaa930e9",
-       "to_unit": "050a28a176d9cb5b",
+       "to_unit": "e8f30d1351638aab",
        "status": "modified",
        "ops": [
         [
@@ -7172,7 +7436,7 @@
         ],
         [
          "ins",
-         "legislation. 9. A notifying authority that has been designated pursuant to the Union harmonisation legislation listed in Section A of Annex I is also the notifying authority for the application of the single application and unified assessment procedure referred to in paragraph 8, unless the Member State designates another notifying authority for this Regulation.'"
+         "legislation. 9. A notifying authority that has been designated pursuant to the Union harmonisation legislation listed in Section A of Annex I is also the notifying authority for the application of the single application and unified assessment procedure referred to in paragraph 8, unless the Member State designates another notifying authority for this Regulation.';"
         ]
        ],
        "tags": [
@@ -7181,7 +7445,7 @@
       },
       {
        "from_unit": "946951a62e553b1f",
-       "to_unit": "90aee35a2868e285",
+       "to_unit": "e9b7126678a0b7ce",
        "status": "modified",
        "ops": [
         [
@@ -7266,22 +7530,14 @@
         ],
         [
          "eq",
-         " that Union harmonisation legislation. The notified body shall update the documentation referred to in paragraphs 2 and 3 of this Article whenever relevant changes occur, in order to enable the authority responsible for notified bodies to monitor and verify continuous compliance with all the requirements laid down in Article "
-        ],
-        [
-         "del",
-         "31.';"
-        ],
-        [
-         "ins",
-         "31.'"
+         " that Union harmonisation legislation. The notified body shall update the documentation referred to in paragraphs 2 and 3 of this Article whenever relevant changes occur, in order to enable the authority responsible for notified bodies to monitor and verify continuous compliance with all the requirements laid down in Article 31.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "a287391d6a1f09bc",
-       "to_unit": "eb8e56a4f14a508f",
+       "to_unit": "b322da1293482c5d",
        "status": "modified",
        "ops": [
         [
@@ -7302,46 +7558,38 @@
         ],
         [
          "eq",
-         " light of technical progress, advances in knowledge or new scientific evidence by adding to the list of codes, categories, and corresponding types of AI systems a new code, a category or a type of AI system, withdrawing an existing code, category or a type of AI system from that list or moving a code or type of AI system from one category to "
-        ],
-        [
-         "del",
-         "another.';"
-        ],
-        [
-         "ins",
-         "another.'"
+         " light of technical progress, advances in knowledge or new scientific evidence by adding to the list of codes, categories, and corresponding types of AI systems a new code, a category or a type of AI system, withdrawing an existing code, category or a type of AI system from that list or moving a code or type of AI system from one category to another.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "fd3678a8c2818528",
+       "to_unit": "99ae14dd0688821a",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 40(2), the following subparagraph is added: 'The Commission shall request, in accordance with Regulation (EU) No 1025/2012 of the European Parliament and of the Council and without undue delay, the European standardisation organisations to develop standardisation deliverables, including, as appropriate, harmonised standards, to facilitate the joint compliance and presumption of conformity with the requirements or obligations set out in Chapter III, Sections 2 and 3 of this Regulation, and the relevant requirements and obligations laid down in the Union harmonisation legislation listed in Annex I to this Regulation.'"
+         "in Article 40(2), the following subparagraph is added: 'The Commission shall request, in accordance with Regulation (EU) No 1025/2012 of the European Parliament and of the Council and without undue delay, the European standardisation organisations to develop standardisation deliverables, including, as appropriate, harmonised standards, to facilitate the joint compliance and presumption of conformity with the requirements or obligations set out in Chapter III, Sections 2 and 3 of this Regulation, and the relevant requirements and obligations laid down in the Union harmonisation legislation listed in Annex I to this Regulation.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": null,
-       "to_unit": "c9bf3b04ab21872d",
+       "to_unit": "2ed718e65223d9c9",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 42, the following paragraph is added: '3. Where high-risk AI systems fall within the scope of Regulation (EU) 2024/2847 and the conditions laid down in Article 12(1) of that Regulation are fulfilled, such systems shall be deemed to comply with the cybersecurity requirements set out in Article 15 of this Regulation.'"
+         "in Article 42, the following paragraph is added: '3. Where high-risk AI systems fall within the scope of Regulation (EU) 2024/2847 and the conditions laid down in Article 12(1) of that Regulation are fulfilled, such systems shall be deemed to comply with the cybersecurity requirements set out in Article 15 of this Regulation.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "22db8fbcd517bd1d",
-       "to_unit": "c7bd910fe68363e9",
+       "to_unit": "d5d6eba57dd2ca86",
        "status": "modified",
        "ops": [
         [
@@ -7538,15 +7786,7 @@
         ],
         [
          "eq",
-         " the relevant Union harmonisation legislation listed in Section A of Annex "
-        ],
-        [
-         "del",
-         "I.';"
-        ],
-        [
-         "ins",
-         "I.'"
+         " the relevant Union harmonisation legislation listed in Section A of Annex I.';"
         ]
        ],
        "tags": [
@@ -7556,7 +7796,7 @@
       },
       {
        "from_unit": "b0b89f03f6699dc3",
-       "to_unit": "e1384e66d731bfe3",
+       "to_unit": "7a968cfb1d2d559c",
        "status": "modified",
        "ops": [
         [
@@ -7681,15 +7921,7 @@
         ],
         [
          "eq",
-         " the Commission may adopt an implementing act specifying common rules for the implementation of those obligations in accordance with the examination procedure laid down in Article "
-        ],
-        [
-         "del",
-         "98(2).';"
-        ],
-        [
-         "ins",
-         "98(2).'"
+         " the Commission may adopt an implementing act specifying common rules for the implementation of those obligations in accordance with the examination procedure laid down in Article 98(2).';"
         ]
        ],
        "tags": [
@@ -7699,7 +7931,7 @@
       },
       {
        "from_unit": "a37452b9c790a528",
-       "to_unit": "883f895655005e7e",
+       "to_unit": "02fd90285f8bcd2a",
        "status": "modified",
        "ops": [
         [
@@ -7740,15 +7972,7 @@
         ],
         [
          "eq",
-         " is replaced by the following: '6. The Commission and the Board shall regularly monitor and evaluate the achievement of the objectives of the codes of practice by the participants and their contribution to the proper application of this Regulation. The Commission, taking utmost account of the opinion of the Board, shall assess whether the codes of practice cover the obligations provided for in Articles 53 and 55, and shall regularly monitor and evaluate the achievement of their objectives. The Commission shall publish its assessment of the adequacy of the codes of "
-        ],
-        [
-         "del",
-         "practice.';"
-        ],
-        [
-         "ins",
-         "practice.'"
+         " is replaced by the following: '6. The Commission and the Board shall regularly monitor and evaluate the achievement of the objectives of the codes of practice by the participants and their contribution to the proper application of this Regulation. The Commission, taking utmost account of the opinion of the Board, shall assess whether the codes of practice cover the obligations provided for in Articles 53 and 55, and shall regularly monitor and evaluate the achievement of their objectives. The Commission shall publish its assessment of the adequacy of the codes of practice.';"
         ]
        ],
        "tags": []
@@ -7766,17 +7990,21 @@
        "tags": []
       },
       {
-       "from_unit": "37e38d15fd4b2184",
+       "from_unit": "590e9124aaa5102d",
        "to_unit": "5f5946417dc3c9b5",
        "status": "modified",
        "ops": [
         [
+         "ins",
+         "in "
+        ],
+        [
          "eq",
-         "in Article "
+         "Article "
         ],
         [
          "del",
-         "96(1),"
+         "58,"
         ],
         [
          "ins",
@@ -7784,23 +8012,35 @@
         ],
         [
          "eq",
-         " the "
+         " "
         ],
         [
          "del",
-         "second"
+         "paragraph"
         ],
         [
          "ins",
-         "first"
+         "the"
         ],
         [
          "eq",
-         " subparagraph is "
+         " "
         ],
         [
          "del",
-         "replaced"
+         "1,"
+        ],
+        [
+         "ins",
+         "first subparagraph"
+        ],
+        [
+         "eq",
+         " is "
+        ],
+        [
+         "del",
+         "replaced by the following: '1. In order to avoid fragmentation across the Union, the Commission shall adopt implementing acts specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes. The implementing acts shall include common principles on the following issues: (a) eligibility and selection criteria for participation in the AI regulatory sandbox; (b) procedures for the application, participation, monitoring, exiting from and termination of the AI regulatory sandbox, including the sandbox plan and the exit report; (c) the terms and conditions applicable to the participants; (d) the detailed rules applicable to the governance of AI regulatory sandboxes covered under Article 57, including"
         ],
         [
          "ins",
@@ -7808,23 +8048,11 @@
         ],
         [
          "eq",
-         " "
+         " as "
         ],
         [
          "del",
-         "by"
-        ],
-        [
-         "ins",
-         "as"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the following: 'When issuing such guidelines, the Commission shall pay particular attention to the needs of SMCs and SMEs including start-ups, of local public authorities and of the sectors most likely to be affected by this Regulation.';"
+         "regards the exercise of the tasks of the competent authorities and the coordination and cooperation at national and EU level.';"
         ],
         [
          "ins",
@@ -7849,7 +8077,7 @@
       },
       {
        "from_unit": "beb8ebfedae4ffe7",
-       "to_unit": "7657a261cdebf93e",
+       "to_unit": "caa251786b143a6b",
        "status": "modified",
        "ops": [
         [
@@ -8670,7 +8898,7 @@
         ],
         [
          "ins",
-         "enable the testing referred to in paragraph 1.'"
+         "enable the testing referred to in paragraph 1.';"
         ]
        ],
        "tags": [
@@ -8679,7 +8907,7 @@
       },
       {
        "from_unit": "5ba4a03ff9c88587",
-       "to_unit": "9038b19443e0a5cd",
+       "to_unit": "361e8f92112bbc68",
        "status": "modified",
        "ops": [
         [
@@ -8712,15 +8940,7 @@
         ],
         [
          "eq",
-         " For that purpose, the Commission shall develop guidelines on the elements of the quality management system which may be complied with in a simplified manner considering the needs of SMEs, without affecting the level of protection or the need for compliance with the requirements in respect of high-risk AI "
-        ],
-        [
-         "del",
-         "systems.';"
-        ],
-        [
-         "ins",
-         "systems.'"
+         " For that purpose, the Commission shall develop guidelines on the elements of the quality management system which may be complied with in a simplified manner considering the needs of SMEs, without affecting the level of protection or the need for compliance with the requirements in respect of high-risk AI systems.';"
         ]
        ],
        "tags": [
@@ -8729,19 +8949,19 @@
       },
       {
        "from_unit": null,
-       "to_unit": "bc22d3599fa39c0c",
+       "to_unit": "5a416d450852e8b6",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 64, the following paragraph is added: '3. Without prejudice to the budgetary procedure, the AI Office shall be allocated adequate resources to effectively perform its duties and exercise its powers in relation to the enforcement of this Regulation.'"
+         "in Article 64, the following paragraph is added: '3. Without prejudice to the budgetary procedure, the AI Office shall be allocated adequate resources to effectively perform its duties and exercise its powers in relation to the enforcement of this Regulation.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "f7e14c4e5771746a",
-       "to_unit": "08f69586a0065a4d",
+       "to_unit": "183e449fb480d98b",
        "status": "modified",
        "ops": [
         [
@@ -8794,7 +9014,7 @@
         ],
         [
          "ins",
-         "the following: '2. The Member States may be required to pay fees for the advice and support provided by the experts at a rate equivalent to the remuneration fees applicable to the Commission pursuant to the implementing act referred to in Article 68(1).'"
+         "the following: '2. The Member States may be required to pay fees for the advice and support provided by the experts at a rate equivalent to the remuneration fees applicable to the Commission pursuant to the implementing act referred to in Article 68(1).';"
         ]
        ],
        "tags": [
@@ -8803,7 +9023,7 @@
       },
       {
        "from_unit": "6d9961d73fcf81e1",
-       "to_unit": "ab8b176805c86ded",
+       "to_unit": "764cd3b5cd3aea29",
        "status": "modified",
        "ops": [
         [
@@ -8824,22 +9044,14 @@
         ],
         [
          "eq",
-         " taking into account the guidance and advice of the Board and the Commission, as appropriate. Whenever national competent authorities intend to provide guidance and advice with regard to an AI system in areas covered by other Union law, the national competent authorities under that Union law shall be consulted, as "
-        ],
-        [
-         "del",
-         "appropriate.';"
-        ],
-        [
-         "ins",
-         "appropriate.'"
+         " taking into account the guidance and advice of the Board and the Commission, as appropriate. Whenever national competent authorities intend to provide guidance and advice with regard to an AI system in areas covered by other Union law, the national competent authorities under that Union law shall be consulted, as appropriate.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "96cfd252f5cc44b8",
-       "to_unit": "2e04727f53c79c75",
+       "to_unit": "8b396a26af8b95fd",
        "status": "modified",
        "ops": [
         [
@@ -8876,7 +9088,7 @@
         ],
         [
          "ins",
-         "plan by 2 September 2027.'"
+         "plan by 2 September 2027.';"
         ]
        ],
        "tags": [
@@ -8896,387 +9108,25 @@
        "tags": []
       },
       {
-       "from_unit": "9dd9a38c0138c4c9",
-       "to_unit": "43324579699f38a1",
-       "status": "modified",
-       "ops": [
-        [
-         "ins",
-         "the following articles are inserted: 'Article 75a Supervisory and enforcement powers of the AI Office 1. When exercising its tasks of supervision and enforcement laid down "
-        ],
-        [
-         "eq",
-         "in Article "
-        ],
-        [
-         "del",
-         "6(4),"
-        ],
-        [
-         "ins",
-         "75(1)"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "paragraph"
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "4"
-        ],
-        [
-         "ins",
-         "this"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "is"
-        ],
-        [
-         "ins",
-         "Regulation,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "replaced"
-        ],
-        [
-         "ins",
-         "the AI Office shall have all the powers of a market surveillance authority provided for in this Section and in Article 14(4) and Article 16(3) of Regulation (EU) 2019/1020. The AI Office shall be authorised to fully reclaim from the relevant operator the totality of the costs of its supervision and enforcement activities with respect to instances of non-compliance, including costs for human and technical resources, in accordance with Article 15 of Regulation (EU) 2019/1020. Article 17 of Regulation (EU) 2019/1020 shall apply mutatis mutandis. 2. Where the AI Office has reasonable grounds to suspect non-compliance with this Regulation"
-        ],
-        [
-         "eq",
-         " by "
-        ],
-        [
-         "del",
-         "the following: '4. A"
-        ],
-        [
-         "ins",
-         "a"
-        ],
-        [
-         "eq",
-         " provider "
-        ],
-        [
-         "del",
-         "who"
-        ],
-        [
-         "ins",
-         "or"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "considers"
-        ],
-        [
-         "ins",
-         "a"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "that"
-        ],
-        [
-         "ins",
-         "deployer of"
-        ],
-        [
-         "eq",
-         " an AI system referred to in "
-        ],
-        [
-         "del",
-         "Annex"
-        ],
-        [
-         "ins",
-         "Article"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "III"
-        ],
-        [
-         "ins",
-         "75(1) of this Regulation, it may adopt a decision to start an investigation into that non-compliance in accordance with Article 14(4), point (f) of Regulation (EU) 2019/1020. Upon starting such an investigation, the AI Office shall notify the operator of the AI system concerned. The AI Office may exercise the powers referred to in paragraph 1 of this Article on its own initiative or following a complaint received pursuant to Article 85 of this Regulation, even before starting an investigation pursuant to Article 14(4), point (f) of Regulation (EU) 2019/1020. Where a market surveillance authority has reason to suspect non-compliance with this Regulation by a provider or a deployer of an AI system referred to in Article 75(1), it may send a request to the AI Office to assess the matter. 3. The AI Office may exercise the powers listed in Article 14(4), points (a), (b) and (c) of Regulation (EU) 2019/1020 and Article 74(12) and (13) of this Regulation by simple request or by decision. When requesting information, the AI Office shall state the legal basis and the purpose of the request, specify what information"
-        ],
-        [
-         "eq",
-         " is "
-        ],
-        [
-         "del",
-         "not"
-        ],
-        [
-         "ins",
-         "required,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "high-risk"
-        ],
-        [
-         "ins",
-         "and set the period within which the information is to be provided. Where the request is a simple request, the AI Office"
-        ],
-        [
-         "eq",
-         " shall "
-        ],
-        [
-         "del",
-         "document"
-        ],
-        [
-         "ins",
-         "additionally indicate that although there is no obligation to provide the information requested, in the case of a voluntary reply, the information must be correct and not misleading, and indicate the potential fines provided for in Article 99(5) for supplying incorrect or misleading information. Where the request is made by decision, the AI Office shall additionally indicate the fines provided for in Article 99(5) for supplying incorrect, incomplete or misleading information and indicate the right to have the decision reviewed by the Court of Justice of the European Union. The AI Office shall send a copy of the request to the market surveillance authority of the Member State in the territory of which the operator or"
-        ],
-        [
-         "eq",
-         " its "
-        ],
-        [
-         "del",
-         "assessment"
-        ],
-        [
-         "ins",
-         "legal"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "before"
-        ],
-        [
-         "ins",
-         "representative is situated. 4. In order to carry out the tasks assigned to it under this Section, the AI Office may conduct all necessary remote or on-site inspections pursuant to the powers laid down in Article 14(4), points (d) and (e) of Regulation (EU) 2019/1020 and Article 74(5) of this Regulation. When conducting an inspection, the AI Office shall inform the provider concerned of the subject matter and purpose of the investigation, the relevant fines referred to in Article 99(5) of this Regulation, and the right to have the decision reviewed by the Court of Justice of the European Union. Prior to conducting an inspection, the AI Office shall inform the market surveillance authority of the Member State in the territory of which the operator or its legal representative is situated. During such an inspection, the officials of the AI Office shall be empowered to: (a) enter any of the business premises, land or property located in the Union of the operator concerned; (b) examine the books, data and other material relevant to the execution of their tasks, irrespective of the medium on which they are stored; (c) take or obtain in any form copies of or extracts from books, data and other records; (d) ask any of the persons subject to the inspection, or their representatives, or staff, for oral or written explanations on factors or documents relating to the subject matter and purpose of the inspection, and to record the answers; (e) seal any business premises and books or records for the duration of, and to the extent necessary for, the inspection. Where the AI Office finds"
-        ],
-        [
-         "eq",
-         " that "
-        ],
-        [
-         "del",
-         "system"
-        ],
-        [
-         "ins",
-         "a natural or legal person opposes or obstructs an inspection, the national competent authority of the Member State concerned shall afford it the necessary assistance, requesting, where appropriate, the assistance of the police or an equivalent enforcement authority, to enable it to conduct its on-site inspection. Where an on-site inspection of business premises, land or property requires authorisation by a judicial authority in accordance with national law, the AI Office shall apply for such an authorisation. The AI Office may also apply for such authorisation as a precautionary measure. Where such an authorisation"
-        ],
-        [
-         "eq",
-         " is "
-        ],
-        [
-         "del",
-         "placed"
-        ],
-        [
-         "ins",
-         "applied for, the national judicial authority shall promptly verify that the coercive measures envisaged are neither arbitrary nor excessive having regard to the subject matter of the investigation or inspection and the documents provided by the AI Office with the decision. In its verification of the proportionality of coercive measures, the national judicial authority may ask the AI Office for detailed explanations, in particular relating to the grounds the AI Office has for suspecting that an infringement of this Regulation has taken place and the seriousness of the suspected infringement and, where relevant, the nature of the involvement of the person subject to the coercive measures. The national judicial authority shall not review the necessity of the investigation or inspection nor demand information from the case file of the AI Office. In accordance with the Treaties, the legality of the decision of the AI Office is subject to review only by the Court of Justice of the European Union. 5. At the request of the AI Office, the competent market surveillance authority of a Member State may in its own territory carry out any investigation, inspection or other fact-finding measure on behalf and for the account of the AI Office in order to establish whether there has been an infringement of this Regulation. The officials of the competent authorities of the Member States who are responsible for conducting such investigations, inspections, or fact-finding measures, as well as those authorised or appointed by them, shall exercise their powers in accordance with their national law. 6. In addition to the powers set out in paragraph 1 of this Article, the AI Office, in the exercise of its competences referred to in Article 75(1), may: (a) order operators to provide access to, and explanations relating to, their AI systems; (b) impose an obligation on an operator to retain all data and documents deemed to be necessary to assess the implementation of and compliance with the obligations under this Regulation. 7. To assist it in monitoring the effective implementation and compliance with the relevant provisions of this Regulation and to provide it with specific expertise or knowledge in the exercise of its competences under Article 75(1), the AI Office may appoint independent external experts and auditors, as well as experts, investigative teams and auditors from the Member State's competent authorities with the agreement of the authority concerned. Information obtained as a result of such monitoring actions shall be shared with the relevant competent authorities of the Member States. 8. Information collected pursuant to this Article shall be used only for the purpose of this Regulation. Article 75b Commitments If, during proceedings under Article 75a(2), the operator concerned offers commitments to ensure compliance with the relevant provisions of this Regulation, the AI Office may, by decision, make those commitments binding"
-        ],
-        [
-         "eq",
-         " on the "
-        ],
-        [
-         "del",
-         "market"
-        ],
-        [
-         "ins",
-         "operator concerned and declare that there are no further grounds for action. The AI Office may, upon request"
-        ],
-        [
-         "eq",
-         " or "
-        ],
-        [
-         "del",
-         "put"
-        ],
-        [
-         "ins",
-         "on"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "into"
-        ],
-        [
-         "ins",
-         "its"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "service."
-        ],
-        [
-         "ins",
-         "own"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Upon"
-        ],
-        [
-         "ins",
-         "initiative,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "request"
-        ],
-        [
-         "ins",
-         "reopen the proceedings where: (a) there has been a material change in any"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "national"
-        ],
-        [
-         "ins",
-         "the"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "competent"
-        ],
-        [
-         "ins",
-         "facts"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "authorities,"
-        ],
-        [
-         "ins",
-         "on which"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "provider"
-        ],
-        [
-         "ins",
-         "decision was based; (b) the operator acts contrary to its commitments; or (c) the decision was based on incomplete, incorrect or misleading information provided by the operator concerned. Where the AI Office considers that the commitments offered by the operator concerned are unable to ensure effective compliance with the relevant provisions of this Regulation, it shall reject those commitments in a reasoned decision when concluding the proceedings. Article 75c Non-compliance, fines and periodic penalty payments 1. Where the AI Office finds that an operator falling within the scope of Article 75(1) does not comply with the relevant provisions of this Regulation or with commitments made binding pursuant to Article 75b, it shall adopt a decision establishing such non-compliance. 2. Before adopting a decision pursuant to paragraph 1, the AI Office shall communicate its preliminary findings to the operator concerned. In the preliminary findings, the AI Office shall explain the measures that it is considering taking, or that it considers that the operator concerned should take, in order to effectively address the preliminary findings. 3. In the decision pursuant to paragraph 1 of this Article, the AI Office shall, where relevant, order the operator concerned to take the necessary measures to ensure compliance with the relevant provisions of this Regulation within a reasonable period specified therein and to provide information on the measures that that operator intends to take to comply with the decision. The operator concerned"
-        ],
-        [
-         "eq",
-         " shall provide the "
-        ],
-        [
-         "del",
-         "documentation"
-        ],
-        [
-         "ins",
-         "AI Office with a description"
-        ],
-        [
-         "eq",
-         " of the "
-        ],
-        [
-         "del",
-         "assessment.';"
-        ],
-        [
-         "ins",
-         "measures it has taken to ensure compliance with the decision upon their implementation. Prior to requesting any measure, the AI Office may engage in a structured dialogue with the operator of the AI system in question. During this dialogue, the operator may propose commitments in accordance with Article 75b. 4. A decision adopted pursuant to paragraph 1 of this Article may be accompanied by the imposition of penalties in accordance with Article 99(3) to (7), which provisions shall apply mutatis mutandis to the AI Office in the execution of its supervision and enforcement tasks referred to in Article 75(1). In particular, the following shall be subject to administrative fines as referred to in Article 99(4): (a) infringement of any applicable provision of this Regulation, including those not listed in Article 99(4); (b) failure to comply with decisions or measures adopted pursuant to the powers listed in Article 14(4) or Article 16(3) of Regulation (EU) 2019/1020, as well as those specified in Article 75a of this Regulation; (c) failure to comply with a commitment made binding by a decision pursuant to Article 75b. The supply of incorrect, incomplete or misleading information to the AI Office in reply to a request shall be subject to administrative fines as referred to in Article 99(5). 5. The AI Office may adopt a decision imposing periodic penalty payments to compel the operators subject to its competence pursuant to Article 75(1) to the following: (a) to submit to an investigation; (b) to comply with an information request ordered by a decision adopted under Article 75a(3); (c) to submit to an inspection ordered by a decision pursuant to Article 75a(4); (d) to provide correct or complete answers or explanations in the context of an inspection ordered by a decision pursuant to Article 75a(4); (e) to comply with corrective actions ordered pursuant to the power listed in Article 16 of Regulation (EU) 2019/1020; (f) to comply with commitments made legally binding by a decision pursuant to Article 75b; or (g) to comply with a decision pursuant to the paragraph (1) of this Article. Those penalty payments shall be effective and proportionate, and, where applicable, shall not exceed 5 % of the average daily income or worldwide annual turnover in the preceding financial year per day, calculated from the date appointed by the decision. 6. The Court of Justice of the European Union shall have unlimited jurisdiction to review decisions of the AI Office fixing a fine or periodic penalty payment pursuant to this Article. It may cancel, reduce or increase the fine or periodic penalty payment imposed. 7. Funds collected through the imposition of fines or periodic penalty payments pursuant to this Article shall contribute to the general budget of the Union. 8. The powers conferred on the AI Office by this Article shall be subject to a limitation period of five years. The limitation period shall begin to run on the day on which the infringement is committed. However, in the case of continuing or repeated infringements, the limitation period shall begin to run on the day on which the infringement ceases. The power of the AI Office to enforce decisions taken pursuant to this Article shall be subject to a limitation period of five years. The limitation period shall begin to run on the day on which the decision becomes final. The implementing act referred to in Article 75d(3) shall specify the first and second subparagraphs of this paragraph, including the circumstances in which the limitation periods shall be interrupted. 9. Where the AI Office determines that there are no grounds to adopt a decision of non-compliance, it shall close the proceeding by a decision. That decision shall apply with immediate effect. Article 75d Safeguards and further specification 1. Article 18 of Regulation (EU) 2019/1020 shall apply mutatis mutandis to operators subject to the AI Office's competence pursuant to Article 75(1) of this Regulation, without prejudice to more specific procedural rights provided for in this Regulation. 2. The rights of defence and of access to the file of operators falling within the scope of Article 75(1) shall be fully respected in proceedings. In view of the possible adoption of decisions on the basis of Article 75c(1), those operators shall be entitled to have access to the AI Office file under the terms of a negotiated disclosure, subject to the legitimate interest of the operator or other person concerned in the protection of their business secrets. The AI Office shall have the power to adopt decisions setting out such terms of disclosure in the case of disagreement between the parties. The right of access to the file shall not extend to confidential information and internal documents of the AI Office, the Board, competent market surveillance authorities or other public authorities of the Member States. In particular, the right of access shall not extend to correspondence between the AI Office and those authorities. Nothing in this paragraph shall prevent the AI Office from disclosing and using information necessary to prove an infringement. 3. The Commission may adopt implementing acts concerning the practical arrangements for access to the file and the negotiated disclosure of information provided for in paragraph 2. 4. The AI Office shall publish the decisions it adopts pursuant to Articles 75b and 75c. Such publication shall state the names of the parties and the main content of the decision, including any penalties imposed. The publication shall have regard to the rights and legitimate interests of any person concerned in the protection of their confidential information.'"
-        ]
-       ],
-       "tags": [
-        "number-change"
-       ]
-      },
-      {
        "from_unit": null,
-       "to_unit": "895e8aae9b0dc154",
+       "to_unit": "1f0fb682252120df",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 76(1), the following subparagraph is added: 'Where testing in real world conditions is based on Article 60a, any reference to a market surveillance authority in this Article shall be construed as a reference to the national competent authority or appropriate authority under the Union harmonisation legislation listed in Section B of Annex I, and references to Article 60 shall be construed as references to Article 60a, as appropriate.'"
+         "the following articles are inserted: 'Article 75a Supervisory and enforcement powers of the AI Office 1. When exercising its tasks of supervision and enforcement laid down in Article 75(1) of this Regulation, the AI Office shall have all the powers of a market surveillance authority provided for in this Section and in Article 14(4) and Article 16(3) of Regulation (EU) 2019/1020. The AI Office shall be authorised to fully reclaim from the relevant operator the totality of the costs of its supervision and enforcement activities with respect to instances of non-compliance, including costs for human and technical resources, in accordance with Article 15 of Regulation (EU) 2019/1020. Article 17 of Regulation (EU) 2019/1020 shall apply mutatis mutandis. 2. Where the AI Office has reasonable grounds to suspect non-compliance with this Regulation by a provider or a deployer of an AI system referred to in Article 75(1) of this Regulation, it may adopt a decision to start an investigation into that non-compliance in accordance with Article 14(4), point (f) of Regulation (EU) 2019/1020. Upon starting such an investigation, the AI Office shall notify the operator of the AI system concerned. The AI Office may exercise the powers referred to in paragraph 1 of this Article on its own initiative or following a complaint received pursuant to Article 85 of this Regulation, even before starting an investigation pursuant to Article 14(4), point (f) of Regulation (EU) 2019/1020. Where a market surveillance authority has reason to suspect non-compliance with this Regulation by a provider or a deployer of an AI system referred to in Article 75(1), it may send a request to the AI Office to assess the matter. 3. The AI Office may exercise the powers listed in Article 14(4), points (a), (b) and (c) of Regulation (EU) 2019/1020 and Article 74(12) and (13) of this Regulation by simple request or by decision. When requesting information, the AI Office shall state the legal basis and the purpose of the request, specify what information is required, and set the period within which the information is to be provided. Where the request is a simple request, the AI Office shall additionally indicate that although there is no obligation to provide the information requested, in the case of a voluntary reply, the information must be correct and not misleading, and indicate the potential fines provided for in Article 99(5) for supplying incorrect or misleading information. Where the request is made by decision, the AI Office shall additionally indicate the fines provided for in Article 99(5) for supplying incorrect, incomplete or misleading information and indicate the right to have the decision reviewed by the Court of Justice of the European Union. The AI Office shall send a copy of the request to the market surveillance authority of the Member State in the territory of which the operator or its legal representative is situated. 4. In order to carry out the tasks assigned to it under this Section, the AI Office may conduct all necessary remote or on-site inspections pursuant to the powers laid down in Article 14(4), points (d) and (e) of Regulation (EU) 2019/1020 and Article 74(5) of this Regulation. When conducting an inspection, the AI Office shall inform the provider concerned of the subject matter and purpose of the investigation, the relevant fines referred to in Article 99(5) of this Regulation, and the right to have the decision reviewed by the Court of Justice of the European Union. Prior to conducting an inspection, the AI Office shall inform the market surveillance authority of the Member State in the territory of which the operator or its legal representative is situated. During such an inspection, the officials of the AI Office shall be empowered to: (a) enter any of the business premises, land or property located in the Union of the operator concerned; (b) examine the books, data and other material relevant to the execution of their tasks, irrespective of the medium on which they are stored; (c) take or obtain in any form copies of or extracts from books, data and other records; (d) ask any of the persons subject to the inspection, or their representatives, or staff, for oral or written explanations on factors or documents relating to the subject matter and purpose of the inspection, and to record the answers; (e) seal any business premises and books or records for the duration of, and to the extent necessary for, the inspection. Where the AI Office finds that a natural or legal person opposes or obstructs an inspection, the national competent authority of the Member State concerned shall afford it the necessary assistance, requesting, where appropriate, the assistance of the police or an equivalent enforcement authority, to enable it to conduct its on-site inspection. Where an on-site inspection of business premises, land or property requires authorisation by a judicial authority in accordance with national law, the AI Office shall apply for such an authorisation. The AI Office may also apply for such authorisation as a precautionary measure. Where such an authorisation is applied for, the national judicial authority shall promptly verify that the coercive measures envisaged are neither arbitrary nor excessive having regard to the subject matter of the investigation or inspection and the documents provided by the AI Office with the decision. In its verification of the proportionality of coercive measures, the national judicial authority may ask the AI Office for detailed explanations, in particular relating to the grounds the AI Office has for suspecting that an infringement of this Regulation has taken place and the seriousness of the suspected infringement and, where relevant, the nature of the involvement of the person subject to the coercive measures. The national judicial authority shall not review the necessity of the investigation or inspection nor demand information from the case file of the AI Office. In accordance with the Treaties, the legality of the decision of the AI Office is subject to review only by the Court of Justice of the European Union. 5. At the request of the AI Office, the competent market surveillance authority of a Member State may in its own territory carry out any investigation, inspection or other fact-finding measure on behalf and for the account of the AI Office in order to establish whether there has been an infringement of this Regulation. The officials of the competent authorities of the Member States who are responsible for conducting such investigations, inspections, or fact-finding measures, as well as those authorised or appointed by them, shall exercise their powers in accordance with their national law. 6. In addition to the powers set out in paragraph 1 of this Article, the AI Office, in the exercise of its competences referred to in Article 75(1), may: (a) order operators to provide access to, and explanations relating to, their AI systems; (b) impose an obligation on an operator to retain all data and documents deemed to be necessary to assess the implementation of and compliance with the obligations under this Regulation. 7. To assist it in monitoring the effective implementation and compliance with the relevant provisions of this Regulation and to provide it with specific expertise or knowledge in the exercise of its competences under Article 75(1), the AI Office may appoint independent external experts and auditors, as well as experts, investigative teams and auditors from the Member State's competent authorities with the agreement of the authority concerned. Information obtained as a result of such monitoring actions shall be shared with the relevant competent authorities of the Member States. 8. Information collected pursuant to this Article shall be used only for the purpose of this Regulation. Article 75b Commitments If, during proceedings under Article 75a(2), the operator concerned offers commitments to ensure compliance with the relevant provisions of this Regulation, the AI Office may, by decision, make those commitments binding on the operator concerned and declare that there are no further grounds for action. The AI Office may, upon request or on its own initiative, reopen the proceedings where: (a) there has been a material change in any of the facts on which the decision was based; (b) the operator acts contrary to its commitments; or (c) the decision was based on incomplete, incorrect or misleading information provided by the operator concerned. Where the AI Office considers that the commitments offered by the operator concerned are unable to ensure effective compliance with the relevant provisions of this Regulation, it shall reject those commitments in a reasoned decision when concluding the proceedings. Article 75c Non-compliance, fines and periodic penalty payments 1. Where the AI Office finds that an operator falling within the scope of Article 75(1) does not comply with the relevant provisions of this Regulation or with commitments made binding pursuant to Article 75b, it shall adopt a decision establishing such non-compliance. 2. Before adopting a decision pursuant to paragraph 1, the AI Office shall communicate its preliminary findings to the operator concerned. In the preliminary findings, the AI Office shall explain the measures that it is considering taking, or that it considers that the operator concerned should take, in order to effectively address the preliminary findings. 3. In the decision pursuant to paragraph 1 of this Article, the AI Office shall, where relevant, order the operator concerned to take the necessary measures to ensure compliance with the relevant provisions of this Regulation within a reasonable period specified therein and to provide information on the measures that that operator intends to take to comply with the decision. The operator concerned shall provide the AI Office with a description of the measures it has taken to ensure compliance with the decision upon their implementation. Prior to requesting any measure, the AI Office may engage in a structured dialogue with the operator of the AI system in question. During this dialogue, the operator may propose commitments in accordance with Article 75b. 4. A decision adopted pursuant to paragraph 1 of this Article may be accompanied by the imposition of penalties in accordance with Article 99(3) to (7), which provisions shall apply mutatis mutandis to the AI Office in the execution of its supervision and enforcement tasks referred to in Article 75(1). In particular, the following shall be subject to administrative fines as referred to in Article 99(4): (a) infringement of any applicable provision of this Regulation, including those not listed in Article 99(4); (b) failure to comply with decisions or measures adopted pursuant to the powers listed in Article 14(4) or Article 16(3) of Regulation (EU) 2019/1020, as well as those specified in Article 75a of this Regulation; (c) failure to comply with a commitment made binding by a decision pursuant to Article 75b. The supply of incorrect, incomplete or misleading information to the AI Office in reply to a request shall be subject to administrative fines as referred to in Article 99(5). 5. The AI Office may adopt a decision imposing periodic penalty payments to compel the operators subject to its competence pursuant to Article 75(1) to the following: (a) to submit to an investigation; (b) to comply with an information request ordered by a decision adopted under Article 75a(3); (c) to submit to an inspection ordered by a decision pursuant to Article 75a(4); (d) to provide correct or complete answers or explanations in the context of an inspection ordered by a decision pursuant to Article 75a(4); (e) to comply with corrective actions ordered pursuant to the power listed in Article 16 of Regulation (EU) 2019/1020; (f) to comply with commitments made legally binding by a decision pursuant to Article 75b; or (g) to comply with a decision pursuant to the paragraph (1) of this Article. Those penalty payments shall be effective and proportionate, and, where applicable, shall not exceed 5 % of the average daily income or worldwide annual turnover in the preceding financial year per day, calculated from the date appointed by the decision. 6. The Court of Justice of the European Union shall have unlimited jurisdiction to review decisions of the AI Office fixing a fine or periodic penalty payment pursuant to this Article. It may cancel, reduce or increase the fine or periodic penalty payment imposed. 7. Funds collected through the imposition of fines or periodic penalty payments pursuant to this Article shall contribute to the general budget of the Union. 8. The powers conferred on the AI Office by this Article shall be subject to a limitation period of five years. The limitation period shall begin to run on the day on which the infringement is committed. However, in the case of continuing or repeated infringements, the limitation period shall begin to run on the day on which the infringement ceases. The power of the AI Office to enforce decisions taken pursuant to this Article shall be subject to a limitation period of five years. The limitation period shall begin to run on the day on which the decision becomes final. The implementing act referred to in Article 75d(3) shall specify the first and second subparagraphs of this paragraph, including the circumstances in which the limitation periods shall be interrupted. 9. Where the AI Office determines that there are no grounds to adopt a decision of non-compliance, it shall close the proceeding by a decision. That decision shall apply with immediate effect. Article 75d Safeguards and further specification 1. Article 18 of Regulation (EU) 2019/1020 shall apply mutatis mutandis to operators subject to the AI Office's competence pursuant to Article 75(1) of this Regulation, without prejudice to more specific procedural rights provided for in this Regulation. 2. The rights of defence and of access to the file of operators falling within the scope of Article 75(1) shall be fully respected in proceedings. In view of the possible adoption of decisions on the basis of Article 75c(1), those operators shall be entitled to have access to the AI Office file under the terms of a negotiated disclosure, subject to the legitimate interest of the operator or other person concerned in the protection of their business secrets. The AI Office shall have the power to adopt decisions setting out such terms of disclosure in the case of disagreement between the parties. The right of access to the file shall not extend to confidential information and internal documents of the AI Office, the Board, competent market surveillance authorities or other public authorities of the Member States. In particular, the right of access shall not extend to correspondence between the AI Office and those authorities. Nothing in this paragraph shall prevent the AI Office from disclosing and using information necessary to prove an infringement. 3. The Commission may adopt implementing acts concerning the practical arrangements for access to the file and the negotiated disclosure of information provided for in paragraph 2. 4. The AI Office shall publish the decisions it adopts pursuant to Articles 75b and 75c. Such publication shall state the names of the parties and the main content of the decision, including any penalties imposed. The publication shall have regard to the rights and legitimate interests of any person concerned in the protection of their confidential information.';"
+        ]
+       ],
+       "tags": []
+      },
+      {
+       "from_unit": null,
+       "to_unit": "ec075d125acf3ed8",
+       "status": "added",
+       "ops": [
+        [
+         "ins",
+         "in Article 76(1), the following subparagraph is added: 'Where testing in real world conditions is based on Article 60a, any reference to a market surveillance authority in this Article shall be construed as a reference to the national competent authority or appropriate authority under the Union harmonisation legislation listed in Section B of Annex I, and references to Article 60 shall be construed as references to Article 60a, as appropriate.';"
         ]
        ],
        "tags": []
@@ -9295,7 +9145,7 @@
       },
       {
        "from_unit": "46b07b50a32a75d1",
-       "to_unit": "778b205d16a9b748",
+       "to_unit": "b3ced62838e22b05",
        "status": "modified",
        "ops": [
         [
@@ -9320,35 +9170,23 @@
         ],
         [
          "eq",
-         " when encouraging and facilitating the drawing up of codes of "
-        ],
-        [
-         "del",
-         "conduct.';"
-        ],
-        [
-         "ins",
-         "conduct.'"
+         " when encouraging and facilitating the drawing up of codes of conduct.';"
         ]
        ],
        "tags": []
       },
       {
-       "from_unit": "590e9124aaa5102d",
+       "from_unit": "37e38d15fd4b2184",
        "to_unit": "4d74612ffcfa4fb4",
        "status": "modified",
        "ops": [
         [
-         "ins",
-         "in "
-        ],
-        [
          "eq",
-         "Article "
+         "in Article "
         ],
         [
          "del",
-         "58,"
+         "96(1),"
         ],
         [
          "ins",
@@ -9356,11 +9194,23 @@
         ],
         [
          "eq",
-         " paragraph "
+         " "
         ],
         [
          "del",
-         "1,"
+         "the"
+        ],
+        [
+         "ins",
+         "paragraph"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "second subparagraph"
         ],
         [
          "ins",
@@ -9372,7 +9222,7 @@
         ],
         [
          "del",
-         "replaced by the following: '1. In order to avoid fragmentation across the Union, the Commission shall adopt implementing acts specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes. The implementing acts shall include common principles on the following issues: (a) eligibility and selection criteria for participation in the AI regulatory sandbox; (b) procedures for the application, participation, monitoring, exiting from and termination of the AI regulatory sandbox, including the sandbox plan and the exit report; (c) the terms and conditions applicable to the participants; (d) the detailed rules applicable to the governance of AI regulatory sandboxes covered under Article 57, including"
+         "replaced"
         ],
         [
          "ins",
@@ -9380,20 +9230,30 @@
         ],
         [
          "eq",
-         " as "
+         " "
         ],
         [
          "del",
-         "regards the exercise of the tasks of the competent authorities and the coordination and cooperation at national and EU level.';"
+         "by"
+        ],
+        [
+         "ins",
+         "as"
+        ],
+        [
+         "eq",
+         " "
+        ],
+        [
+         "del",
+         "the following: 'When issuing such guidelines, the Commission shall pay particular attention to the needs of SMCs and SMEs including start-ups, of local public authorities and of the sectors most likely to be affected by this Regulation.';"
         ],
         [
          "ins",
          "follows:"
         ]
        ],
-       "tags": [
-        "number-change"
-       ]
+       "tags": []
       },
       {
        "from_unit": null,
@@ -10610,6 +10470,18 @@
        "tags": [
         "number-change"
        ]
+      },
+      {
+       "from_unit": "1146499eead73644",
+       "to_unit": null,
+       "status": "deleted",
+       "ops": [
+        [
+         "del",
+         "in Article 49, paragraph 2 is deleted;"
+        ]
+       ],
+       "tags": []
       }
      ]
     }
@@ -10634,11 +10506,11 @@
      "edf5f22253b92ee1",
      "b56b4faf7a1b69b4",
      "39b348644972b8ea",
-     "494f58fbc8886e87",
-     "2ee79aaf9f2408d3",
-     "dc6d1839b734f534",
-     "41428ffcea26f454",
-     "d379e1597a802cfa",
+     "9ebbfc31bea0ddac",
+     "9a774bc63252edaa",
+     "70de11a767ed2b36",
+     "dd510196cbd46cb0",
+     "d201f88907952a13",
      "5749daeaf8929979"
     ]
    },
@@ -10701,7 +10573,7 @@
       },
       {
        "from_unit": "ad32258595de366c",
-       "to_unit": "494f58fbc8886e87",
+       "to_unit": "9ebbfc31bea0ddac",
        "status": "modified",
        "ops": [
         [
@@ -10730,22 +10602,14 @@
         ],
         [
          "eq",
-         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into "
-        ],
-        [
-         "del",
-         "account.';"
-        ],
-        [
-         "ins",
-         "account.'"
+         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "d025973258c1742b",
-       "to_unit": "2ee79aaf9f2408d3",
+       "to_unit": "9a774bc63252edaa",
        "status": "modified",
        "ops": [
         [
@@ -10774,22 +10638,14 @@
         ],
         [
          "eq",
-         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into "
-        ],
-        [
-         "del",
-         "account.';"
-        ],
-        [
-         "ins",
-         "account.'"
+         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "2d43a66fdf003a26",
-       "to_unit": "dc6d1839b734f534",
+       "to_unit": "70de11a767ed2b36",
        "status": "modified",
        "ops": [
         [
@@ -10818,22 +10674,14 @@
         ],
         [
          "eq",
-         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into "
-        ],
-        [
-         "del",
-         "account.';"
-        ],
-        [
-         "ins",
-         "account.'"
+         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "ca880eba13b66213",
-       "to_unit": "41428ffcea26f454",
+       "to_unit": "dd510196cbd46cb0",
        "status": "modified",
        "ops": [
         [
@@ -10862,22 +10710,14 @@
         ],
         [
          "eq",
-         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into "
-        ],
-        [
-         "del",
-         "account.';"
-        ],
-        [
-         "ins",
-         "account.'"
+         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
       },
       {
        "from_unit": "7923d6abc82d1862",
-       "to_unit": "d379e1597a802cfa",
+       "to_unit": "d201f88907952a13",
        "status": "modified",
        "ops": [
         [
@@ -10906,15 +10746,7 @@
         ],
         [
          "eq",
-         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into "
-        ],
-        [
-         "del",
-         "account.';"
-        ],
-        [
-         "ins",
-         "account.'"
+         " the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account.';"
         ]
        ],
        "tags": []
@@ -10975,9 +10807,9 @@
      "4d6cf646e3d21324",
      "f69003a39e4dad74",
      "59a636adcf349210",
-     "eddb8dad5f80156a",
+     "00e91b72540bc103",
      "68c1954a51b75c74",
-     "f451eee9eaf2d4d1",
+     "841dcf1826074c62",
      "7fc46a9c8a1ae19a"
     ]
    },
@@ -11024,12 +10856,12 @@
       },
       {
        "from_unit": null,
-       "to_unit": "eddb8dad5f80156a",
+       "to_unit": "00e91b72540bc103",
        "status": "added",
        "ops": [
         [
          "ins",
-         "in Article 20, the following paragraph is added: '10. Until harmonised standards or common specifications are referenced or adopted pursuant to this Article as regards high-risk AI systems, high-risk AI systems within the scope of this Regulation which comply with the relevant harmonised standards referenced, or common specifications adopted pursuant to Articles 40 and, respectively, 41 of Regulation (EU) 2024/1689 shall be presumed to be in conformity with the essential health and safety requirements set out in Annex III to this Regulation as regards high-risk AI systems.'"
+         "in Article 20, the following paragraph is added: '10. Until harmonised standards or common specifications are referenced or adopted pursuant to this Article as regards high-risk AI systems, high-risk AI systems within the scope of this Regulation which comply with the relevant harmonised standards referenced, or common specifications adopted pursuant to Articles 40 and, respectively, 41 of Regulation (EU) 2024/1689 shall be presumed to be in conformity with the essential health and safety requirements set out in Annex III to this Regulation as regards high-risk AI systems.';"
         ]
        ],
        "tags": []
@@ -11048,12 +10880,12 @@
       },
       {
        "from_unit": null,
-       "to_unit": "f451eee9eaf2d4d1",
+       "to_unit": "841dcf1826074c62",
        "status": "added",
        "ops": [
         [
          "ins",
-         "paragraphs 2 and 3 are replaced by the following: '2. The power to adopt delegated acts referred to in Article 6(2) and (11) and Article 7(2), shall be conferred on the Commission for a period of five years from 19 July 2023. The power to adopt delegated acts referred to in Article 8, third paragraph, shall be conferred on the Commission for a period of five years from 27 July 2026. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension no later than three months before the end of each period. 3. The delegation of power referred to in Article 6(2) and (11), Article 7(2) and Article 8, third paragraph, may be revoked at any time by the European Parliament or by the Council. A decision to revoke shall put an end to the delegation of the power specified in that decision. It shall take effect the day following the publication of the decision in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.'"
+         "paragraphs 2 and 3 are replaced by the following: '2. The power to adopt delegated acts referred to in Article 6(2) and (11) and Article 7(2), shall be conferred on the Commission for a period of five years from 19 July 2023. The power to adopt delegated acts referred to in Article 8, third paragraph, shall be conferred on the Commission for a period of five years from 27 July 2026. The Commission shall draw up a report in respect of the delegation of power not later than nine months before the end of the five-year period. The delegation of power shall be tacitly extended for periods of an identical duration, unless the European Parliament or the Council opposes such extension no later than three months before the end of each period. 3. The delegation of power referred to in Article 6(2) and (11), Article 7(2) and Article 8, third paragraph, may be revoked at any time by the European Parliament or by the Council. A decision to revoke shall put an end to the delegation of the power specified in that decision. It shall take effect the day following the publication of the decision in the Official Journal of the European Union or at a later date specified therein. It shall not affect the validity of any delegated acts already in force.';"
         ]
        ],
        "tags": []
