@@ -1,46 +1,71 @@
 ---
+interface Option {
+	value: string;
+	label: string;
+	detail?: string;
+}
 interface Props {
-	options: { value: string; label: string }[];
+	options: Option[];
 	selected: string;
 }
 const { options, selected } = Astro.props;
+// The inline script runs before the panels are parsed, so CSS (scoped to `.js`) shows only the
+// chosen panel from the first paint. Without JavaScript every panel stays visible, stacked.
 ---
 
-<fieldset class="desk-switcher" hidden data-desk-switcher>
-	<legend>Show</legend>
-	{
-		options.map((o) => (
-			<label>
-				<input type="radio" name="desk-version" value={o.value} checked={o.value === selected} />
-				{o.label}
-			</label>
-		))
-	}
+<script is:inline>
+	document.documentElement.classList.add("js");
+</script>
+<fieldset class="desk-switcher" data-desk-switcher data-pagefind-ignore>
+	<legend class="desk-switcher__legend">Show</legend>
+	<div class="desk-switcher__options">
+		{
+			options.map((o) => (
+				<label class="desk-switcher__option">
+					<input type="radio" name="desk-version" value={o.value} checked={o.value === selected} />
+					<span class="desk-switcher__text">
+						<span class="desk-switcher__label">{o.label}</span>
+						{o.detail && <span class="desk-switcher__detail">{o.detail}</span>}
+					</span>
+				</label>
+			))
+		}
+	</div>
 </fieldset>
 
 <script>
 	function init() {
 		const group = document.querySelector<HTMLFieldSetElement>("[data-desk-switcher]");
 		if (!group) return;
+		const inputs = Array.from(group.querySelectorAll<HTMLInputElement>("input[type=radio]"));
 		const panels = Array.from(document.querySelectorAll<HTMLElement>("[data-desk-panel]"));
 		const apply = (value: string) => {
-			for (const p of panels) p.hidden = p.dataset.deskPanel !== value;
+			for (const p of panels) p.toggleAttribute("data-current", p.dataset.deskPanel === value);
 		};
-		group.hidden = false;
-		const checked = group.querySelector<HTMLInputElement>("input:checked");
-		apply(checked?.value ?? "");
+		// The browser may restore a different choice on back/forward; follow the checked input.
+		const checked = inputs.find((i) => i.checked);
+		if (checked) apply(checked.value);
 		group.addEventListener("change", (e) => apply((e.target as HTMLInputElement).value));
-		// A unit anchor lives in a version panel; reveal it if the hash targets a hidden one.
-		const reveal = () => {
-			const el = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
-			const panel = el?.closest<HTMLElement>("[data-desk-panel]");
-			if (panel?.hidden) {
-				const v = panel.dataset.deskPanel ?? "";
-				const input = group.querySelector<HTMLInputElement>(`input[value="${v}"]`);
-				if (input) input.checked = true;
-				apply(v);
-				el?.scrollIntoView();
+
+		const targetOf = (hash: string): HTMLElement | null => {
+			if (hash.length < 2) return null;
+			try {
+				return document.getElementById(decodeURIComponent(hash.slice(1)));
+			} catch {
+				return null; // malformed escape in the hash
 			}
+		};
+		// A unit anchor lives in a version panel; reveal that panel if the hash targets a hidden one.
+		const reveal = () => {
+			const el = targetOf(location.hash);
+			const panel = el?.closest<HTMLElement>("[data-desk-panel]");
+			if (!el || !panel || panel.hasAttribute("data-current")) return;
+			const v = panel.dataset.deskPanel ?? "";
+			const input = inputs.find((i) => i.value === v);
+			if (input) input.checked = true;
+			apply(v);
+			const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+			el.scrollIntoView({ behavior: reduce ? "instant" : "smooth", block: "start" });
 		};
 		reveal();
 		window.addEventListener("hashchange", reveal);

@@ -1,0 +1,37 @@
+---
+import { formatDate } from "@/utils/desk/dates";
+import type { DateRecord } from "@/utils/desk/types";
+
+interface Props {
+	record: DateRecord;
+}
+const { record: r } = Astro.props;
+// Before and after are labelled in the markup (a definition list), so the relationship is
+// spoken, not just shown. A date that left the clause is struck; a date that arrived is marked
+// as inserted, in the same marks as the redlines. Each date stays on one line.
+const inBefore = new Set(r.dates_before);
+const inAfter = new Set(r.dates_after);
+const NONE = "no date";
+---
+
+{
+	r.status === "unchanged" ? (
+		<dl class="desk-dates desk-dates--same">
+			<div class="desk-dates__row">
+				<dt>In both texts</dt>
+				<dd>{r.dates_after.length === 0 ? <span class="desk-dates__none">{NONE}</span> : r.dates_after.map((d, i) => (<>{i > 0 && ", "}<span class="desk-date">{formatDate(d)}</span></>))}</dd>
+			</div>
+		</dl>
+	) : (
+		<dl class="desk-dates">
+			<div class="desk-dates__row">
+				<dt>Before</dt>
+				<dd>{r.dates_before.length === 0 ? <span class="desk-dates__none">{NONE}</span> : r.dates_before.map((d, i) => (<>{i > 0 && ", "}{inAfter.has(d) ? <span class="desk-date">{formatDate(d)}</span> : (<><span class="sr-only">{" deletion start "}</span><del class="desk-date">{formatDate(d)}</del><span class="sr-only">{" deletion end "}</span></>)}</>))}</dd>
+			</div>
+			<div class="desk-dates__row">
+				<dt>After</dt>
+				<dd>{r.dates_after.length === 0 ? <span class="desk-dates__none">{NONE}</span> : r.dates_after.map((d, i) => (<>{i > 0 && ", "}{inBefore.has(d) ? <span class="desk-date">{formatDate(d)}</span> : (<><span class="sr-only">{" insertion start "}</span><ins class="desk-date">{formatDate(d)}</ins><span class="sr-only">{" insertion end "}</span></>)}</>))}</dd>
+			</div>
+		</dl>
+	)
+}

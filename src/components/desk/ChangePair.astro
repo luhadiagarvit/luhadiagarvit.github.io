@@ -1,0 +1,32 @@
+---
+import { getUnit } from "@/utils/desk/data";
+import { pointDepth } from "@/utils/desk/display";
+import type { PairChange } from "@/utils/desk/types";
+import Redline from "./Redline.astro";
+
+interface Props {
+	pair: PairChange;
+}
+const { pair } = Astro.props;
+const from = pair.from_unit ? getUnit(pair.from_unit) : undefined;
+const to = pair.to_unit ? getUnit(pair.to_unit) : undefined;
+const main = to ?? from;
+// When a passage was renumbered, say where it was.
+const was = from && to && from.locator !== to.locator ? from.locator : "";
+const STATUS: Record<string, string> = { modified: "Changed", added: "Added", deleted: "Removed" };
+const status = STATUS[pair.status];
+const depth = main ? pointDepth(main) : 0;
+const heading = main?.kind === "article" || main?.kind === "annex";
+---
+
+<div
+	class:list={["desk-pair", `desk-pair--${pair.status}`, { "desk-pair--heading": heading }]}
+	style={depth > 0 ? `--desk-depth: ${depth}` : undefined}
+>
+	<p class="desk-pair__head">
+		{main && <span class="desk-pair__loc">{main.locator}</span>}
+		{was && <span class="desk-pair__was">was {was}</span>}
+		{status && <span class="desk-badge">{status}</span>}
+	</p>
+	<Redline ops={pair.ops} />
+</div>

@@ -1,20 +1,37 @@
 ---
-import { documentById, getProvisions } from "@/utils/desk/data";
-import type { Digest } from "@/utils/desk/types";
+import { documentById, getCorpus, provisionByKey, provisionHref } from "@/utils/desk/data";
+import { formatTimestamp, headingClass, provisionLabel, provisionTitle } from "@/utils/desk/display";
+import type { Digest, DigestItem } from "@/utils/desk/types";
 import DateList from "./DateList.astro";
 import ProseBlock from "./ProseBlock.astro";
 
 interface Props {
 	digest: Digest;
-	level?: 2 | 3;
+	level?: 2;
 }
 const { digest, level = 2 } = Astro.props;
 const dateRecords = digest.items.filter((i) => i.kind === "date_change" && i.date_record).map((i) => i.date_record!);
-const changed = digest.items.filter((i) => i.kind === "changed_provision");
+const changed = digest.items.filter((i) => i.kind === "changed_provision" && i.provision);
 const added = digest.items.filter((i) => i.kind === "new_document");
-const title = (line: string, key: string | null) =>
-	getProvisions(line).find((p) => p.key === key)?.title ?? "";
-const Hn = `h${level}` as "h2" | "h3";
+const lines = getCorpus().lines;
+const lineTitle = (id: string) => lines.find((l) => l.id === id)?.title ?? id;
+// Changed provisions, grouped by line in corpus order.
+const byLine = new Map<string, DigestItem[]>();
+for (const i of changed) byLine.set(i.line, [...(byLine.get(i.line) ?? []), i]);
+const groups = [...byLine].sort(
+	([a], [b]) => lines.findIndex((l) => l.id === a) - lines.findIndex((l) => l.id === b),
+);
+const titleOf = (i: DigestItem) => {
+	const p = i.provision ? provisionByKey(i.line, i.provision) : undefined;
+	return p ? provisionTitle(p) : "";
+};
+const changes = (i: DigestItem) => {
+	const n = i.pairs.filter((p) => p.status !== "unchanged").length;
+	return n === 1 ? "1 change" : `${n} changes`;
+};
+const docLabel = (id: string) => documentById(id)?.label ?? id;
+const Hn = `h${level}` as "h2";
+const Hm = `h${level + 1}` as "h3";
 const m = digest.manifest;
 ---
 
@@ -22,52 +39,54 @@ const m = digest.manifest;
 	<ProseBlock prose={digest.prose} />
 	{
 		dateRecords.length > 0 && (
-			<section>
-				<Hn class="title mb-3 text-xl">Date changes</Hn>
-				<DateList records={dateRecords} level={(level + 1) as 3 | 4} />
+			<section class="desk-digest__section">
+				<Hn class={headingClass(level)}>Date changes</Hn>
+				<DateList records={dateRecords} level={(level + 1) as 3} />
 			</section>
 		)
 	}
 	{
-		changed.length > 0 && (
-			<section>
-				<Hn class="title mb-3 text-xl">Changed provisions</Hn>
-				<ul class="desk-provisions">
-					{changed.map((i) => (
-						<li>
-							<a class="cactus-link" href={`/desk/${i.line}/${i.provision}/`}>{i.provision}</a>{" "}
-							<span class="desk-provisions__key">{title(i.line, i.provision)}</span>
-							<span class="desk-badge">
-								{i.pairs.filter((p) => p.status !== "unchanged").length} changed
-							</span>
-						</li>
-					))}
-				</ul>
+		groups.length > 0 && (
+			<section class="desk-digest__section">
+				<Hn class={headingClass(level)}>Changed provisions</Hn>
+				{groups.map(([line, items]) => (
+					<>
+						<Hm class={headingClass(level + 1)}>
+							{lineTitle(line)}{" "}<span class="desk-count">({items.length})</span>
+						</Hm>
+						<ul class="desk-toc">
+							{items.map((i) => (
+								<li class="desk-toc__row">
+									<a class="desk-toc__link" href={provisionHref(i.line, i.provision!)}>
+										<span class="desk-toc__label">{provisionLabel(i.provision!)}</span>
+										{titleOf(i) && <span class="desk-toc__title">{titleOf(i)}</span>}
+									</a>
+									<span class="desk-badge">{changes(i)}</span>
+								</li>
+							))}
+						</ul>
+					</>
+				))}
 			</section>
 		)
 	}
 	{
 		added.length > 0 && (
-			<section>
-				<Hn class="title mb-3 text-xl">New documents</Hn>
-				<ul class="desk-provisions">
+			<section class="desk-digest__section">
+				<Hn class={headingClass(level)}>New documents</Hn>
+				<ul class="desk-toc">
 					{added.map((i) => (
-						<li>
-							<a class="cactus-link" href={`/desk/${i.line}/`}>
-								{(i.document && documentById(i.document)?.label) ?? i.document}
-							</a>
+						<li class="desk-toc__row">
+							<a class="desk-link" href={`/desk/${i.line}/`}>{i.document ? docLabel(i.document) : lineTitle(i.line)}</a>
 						</li>
 					))}
 				</ul>
 			</section>
 		)
 	}
-	{
-		digest.coverage_gaps.map((g) => (
-			<p class="desk-note">Not reached this run: {g.source} ({g.reason})</p>
-		))
-	}
-	<p class="desk-note">
-		Generated {m.generated}, code revision {m.code_rev}, model {m.model ?? "none"}.
+	{digest.coverage_gaps.map((g) => <p class="desk-note">Not reached this run: {docLabel(g.source)} ({g.reason})</p>)}
+	<p class="desk-note desk-digest__manifest">
+		Generated {formatTimestamp(m.generated)} from code revision {m.code_rev}.
+		{m.model ? `Summary model: ${m.model}.` : "No model was used."}
 	</p>
 </div>

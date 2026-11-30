@@ -100,6 +100,9 @@ export function provisionOfUnit(id: string): { line: string; provision: string }
 	return provIndex.get(id);
 }
 
+/** The provision page URL. Every desk link to a provision or unit goes through this. */
+export const provisionHref = (lineId: string, key: string): string => `/desk/${lineId}/${key}/`;
+
 // The unit's own `provision` key can differ from the page that lists it (renumbering),
 // so link to the attached provision. If the index names a different line than `lineId`,
 // the index wins (it matches the engine's search index URLs).
@@ -107,8 +110,20 @@ export const unitHref = (u: Unit, lineId: string): string => {
 	const hit = provisionOfUnit(u.id);
 	const line = hit?.line ?? lineId;
 	const prov = hit?.provision ?? u.provision;
-	return `/desk/${line}/${prov}/#u-${u.id}`;
+	return `${provisionHref(line, prov)}#u-${u.id}`;
 };
+
+const provByKey = new Map<string, Map<string, Provision>>();
+
+/** A line's provision by key, if it exists. */
+export function provisionByKey(lineId: string, key: string): Provision | undefined {
+	let idx = provByKey.get(lineId);
+	if (!idx) {
+		idx = new Map(getProvisions(lineId).map((p) => [p.key, p]));
+		provByKey.set(lineId, idx);
+	}
+	return idx.get(key);
+}
 
 let edgeIndex: Map<string, Edge[]> | null = null;
 

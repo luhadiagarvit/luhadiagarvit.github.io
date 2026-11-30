@@ -1,5 +1,6 @@
 ---
 import { documentById, edgesOfUnit, getUnit, unitHref } from "@/utils/desk/data";
+import { DELETED_LABEL, isPlaceholder, pointDepth } from "@/utils/desk/display";
 import type { Unit } from "@/utils/desk/types";
 import Cite from "./Cite.astro";
 
@@ -12,11 +13,23 @@ const reuse = edgesOfUnit(unit.id)
 	.map((e) => getUnit(e.from_unit === unit.id ? e.to_unit : e.from_unit))
 	.filter((u): u is Unit => !!u)
 	.slice(0, 5);
+const depth = pointDepth(unit);
+const heading = unit.kind === "article" || unit.kind === "annex";
 ---
 
-<div class="desk-unit" id={`u-${unit.id}`}>
-	<p class="desk-unit__text">{unit.text}</p>
+<div
+	class:list={["desk-unit", { "desk-unit--heading": heading }]}
+	id={`u-${unit.id}`}
+	style={depth > 0 ? `--desk-depth: ${depth}` : undefined}
+>
 	<Cite unit={unit} />
+	{
+		unit.text.trim() !== "" && (
+			<p class="desk-unit__text">
+				{isPlaceholder(unit.text) ? <span class="desk-deleted">{DELETED_LABEL}</span> : unit.text}
+			</p>
+		)
+	}
 	{
 		reuse.length > 0 && (
 			<details class="desk-reuse">
@@ -24,9 +37,7 @@ const reuse = edgesOfUnit(unit.id)
 				<ul>
 					{reuse.map((o) => (
 						<li>
-							<a class="cactus-link" href={unitHref(o, line)}>
-								{o.locator}, {documentById(o.document_id)?.label ?? o.document_id}
-							</a>
+							<a class="desk-link" href={unitHref(o, line)}>{`${o.locator}, ${documentById(o.document_id)?.label ?? "another text"}`}</a>
 						</li>
 					))}
 				</ul>

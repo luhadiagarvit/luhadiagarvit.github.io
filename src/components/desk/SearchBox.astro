@@ -1,15 +1,36 @@
 ---
+import { getCorpus } from "@/utils/desk/data";
+import { DELETED_LABEL } from "@/utils/desk/display";
+
 const mode = process.env.DESK_FROZEN === "1" ? "pagefind" : "worker";
+const lines = getCorpus().lines;
 ---
 
-<div class="desk-search" data-mode={mode}>
+<div class="desk-search" data-mode={mode} data-deleted-label={DELETED_LABEL}>
 	<form class="desk-search__form" role="search" onsubmit="return false">
 		<label for="desk-q" class="desk-search__label">Search the texts</label>
 		<input id="desk-q" class="desk-search__input" type="search" name="q" autocomplete="off" />
 	</form>
 	<p class="desk-search__status" aria-live="polite"></p>
 	<ol class="desk-search__results"></ol>
-	<noscript><p>Search needs JavaScript.</p></noscript>
+	<noscript>
+		<style is:inline>
+			.desk-search__form,
+			.desk-search__status {
+				display: none;
+			}
+		</style>
+		<p class="desk-search__noscript">
+			Search needs JavaScript. You can still read {
+				lines.map((l, i) => (
+					<>
+						{i > 0 && (i === lines.length - 1 ? " or " : ", ")}
+						<a class="desk-link" href={`/desk/${l.id}/`}>the {l.title}</a>
+					</>
+				))
+			} clause by clause, or see the <a class="desk-link" href="/desk/dates/">Dates</a> page.
+		</p>
+	</noscript>
 </div>
 
 <script>
@@ -19,19 +40,32 @@ const mode = process.env.DESK_FROZEN === "1" ? "pagefind" : "worker";
 		const status = root.querySelector<HTMLElement>(".desk-search__status")!;
 		const list = root.querySelector<HTMLElement>(".desk-search__results")!;
 		const mode = root.dataset.mode;
+		const DELETED = root.dataset.deletedLabel ?? "";
 		const ENDPOINT = import.meta.env.DEV
 			? "https://luhadiagarvit.me/api/desk/search"
 			: "/api/desk/search";
 		const UNAVAILABLE = "Search is unavailable right now.";
+		const BUSY = "Searching…";
 		let timer: ReturnType<typeof setTimeout> | undefined;
 		let ctrl: AbortController | undefined;
 		let seq = 0;
 
+		const setBusy = (busy: boolean) => {
+			if (busy) list.setAttribute("aria-busy", "true");
+			else list.removeAttribute("aria-busy");
+		};
 		const clear = (msg = "") => {
 			list.replaceChildren();
+			setBusy(false);
 			status.textContent = msg;
 		};
 		const count = (n: number) => (n === 0 ? "No results." : n === 1 ? "1 result." : `${n} results.`);
+		// Only links into this site: a root-relative path (not "//host") or the site's own origin.
+		const safeHref = (href: string) =>
+			(href.startsWith("/") && !href.startsWith("//") && !href.startsWith("/\\")) ||
+			href.startsWith("https://luhadiagarvit.me/");
+		// Consolidated texts mark a deleted passage with a row of dashes.
+		const isPlaceholder = (text: string) => text.trim() !== "" && /^[\s\-\u2010-\u2015]+$/.test(text);
 
 		// Pagefind excerpts carry <mark> tags. Parse inertly and rebuild only text and <mark>
 		// nodes, so no markup from the index reaches the live DOM.
@@ -56,12 +90,12 @@ const mode = process.env.DESK_FROZEN === "1" ? "pagefind" : "worker";
 			const item = document.createElement("li");
 			item.className = "desk-search__item";
 			const a = document.createElement("a");
-			a.className = "cactus-link";
+			a.className = "desk-link";
 			a.href = href;
 			a.textContent = head;
 			const p = document.createElement("p");
 			p.className = "desk-search__snippet";
-			if (typeof snippet === "string") p.textContent = snippet;
+			if (typeof snippet === "string") p.textContent = isPlaceholder(snippet) ? DELETED : snippet;
 			else p.append(...snippet);
 			item.append(a, p);
 			return item;
@@ -75,6 +109,8 @@ const mode = process.env.DESK_FROZEN === "1" ? "pagefind" : "worker";
 		const run = async (q: string, mySeq: number) => {
 			ctrl?.abort();
 			ctrl = new AbortController();
+			status.textContent = BUSY;
+			setBusy(true);
 			try {
 				const items: HTMLElement[] = [];
 				if (mode === "pagefind") {
@@ -84,17 +120,20 @@ const mode = process.env.DESK_FROZEN === "1" ? "pagefind" : "worker";
 					}
 					const res = await pf.search(q);
 					const top = await Promise.all(res.results.slice(0, 10).map((r) => r.data()));
-					for (const d of top) items.push(li(d.url, d.meta?.title ?? d.url, excerptNodes(d.excerpt)));
+					for (const d of top) {
+						if (safeHref(d.url)) items.push(li(d.url, d.meta?.title ?? d.url, excerptNodes(d.excerpt)));
+					}
 				} else {
 					const r = await fetch(`${ENDPOINT}?q=${encodeURIComponent(q)}`, { signal: ctrl.signal });
 					if (!r.ok) throw new Error(String(r.status));
 					const body = (await r.json()) as { results: WorkerResult[] };
 					for (const x of body.results) {
-						items.push(li(x.url, `${x.locator} — ${x.document_label}`, x.snippet));
+						if (safeHref(x.url)) items.push(li(x.url, `${x.locator} — ${x.document_label}`, x.snippet));
 					}
 				}
 				if (mySeq !== seq) return;
 				list.replaceChildren(...items);
+				setBusy(false);
 				status.textContent = count(items.length);
 			} catch (e) {
 				if ((e as Error).name === "AbortError" || mySeq !== seq) return;

@@ -1,6 +1,6 @@
 ---
 import { getUnit, unitHref } from "@/utils/desk/data";
-import type { ProseResult } from "@/utils/desk/types";
+import type { ProseResult, Unit } from "@/utils/desk/types";
 
 interface Props {
 	prose: ProseResult;
@@ -18,33 +18,33 @@ const n = Object.values(prose.withheld).reduce((a, b) => a + b, 0);
 const cites = (units: string[]) =>
 	units
 		.map((id) => getUnit(id))
-		.filter((u) => !!u)
-		.map((u) => ({ u: u!, href: unitHref(u!, "") }));
+		.filter((u): u is Unit => !!u)
+		.map((u) => ({ u, href: unitHref(u, "") }));
 ---
 
 <div class="desk-prose">
 	{
 		prose.status === "ok" ? (
 			<>
-				<p class="desk-note">Drafted by a model. Every sentence was checked against the text it cites; {n} withheld.</p>
-				<p>
-					{prose.sentences.map((s) => (
-						<>
-							{s.text}
-							<sup>
-								{cites(s.citations.map((c) => c.unit)).map(({ u, href }, i) => (
-									<>
-										{i > 0 && " "}
-										<a class="cactus-link" href={href}>{u.locator}</a>
-									</>
-								))}
-							</sup>{" "}
-						</>
-					))}
+				<p class="desk-prose__label">
+					Drafted by a model. Every sentence was checked against the text it cites; {n} withheld.
+				</p>
+				<p class="desk-prose__text">
+					{prose.sentences.map((s) => {
+						const refs = cites(s.citations.map((c) => c.unit));
+						return (
+							<>
+								{s.text}
+								{refs.length > 0 && (
+									<sup class="desk-prose__cites">{refs.map(({ u, href }, i) => (<>{i > 0 && "; "}<a class="desk-link" href={href}>{u.locator}</a></>))}</sup>
+								)}{" "}
+							</>
+						);
+					})}
 				</p>
 			</>
 		) : (
-			<p>No written summary this run.</p>
+			<p class="desk-prose__none">No written summary this run.</p>
 		)
 	}
 	{

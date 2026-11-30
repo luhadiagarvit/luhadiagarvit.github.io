@@ -1,10 +1,18 @@
 ---
+import ChangePair from "@/components/desk/ChangePair.astro";
 import Cite from "@/components/desk/Cite.astro";
-import Redline from "@/components/desk/Redline.astro";
 import UnitText from "@/components/desk/UnitText.astro";
 import VersionSwitcher from "@/components/desk/VersionSwitcher.astro";
 import PageLayout from "@/layouts/Base.astro";
-import { getCorpus, getLinks, getProvisions, getUnit, unitHref } from "@/utils/desk/data";
+import { documentById, getCorpus, getLinks, getProvisions, getUnit, unitHref } from "@/utils/desk/data";
+import {
+	docDateNote,
+	foldRuns,
+	provisionHeading,
+	provisionLabel,
+	provisionTitle,
+	shortDocLabel,
+} from "@/utils/desk/display";
 import type { Unit } from "@/utils/desk/types";
 
 export function getStaticPaths() {
@@ -17,8 +25,11 @@ export function getStaticPaths() {
 }
 
 const { line, provision } = Astro.props;
-const corpus = getCorpus();
-const label = (id: string) => corpus.documents.find((d) => d.id === id)?.label ?? id;
+const label = (id: string) => documentById(id)?.label ?? "Unknown text";
+const dateNote = (id: string) => {
+	const d = documentById(id);
+	return d ? docDateNote(d.label, d.date) : "";
+};
 const units = (ids: string[]) => ids.map((id) => getUnit(id)).filter((u): u is Unit => !!u);
 
 const versionIds = line.documents.filter((id) => (provision.versions[id] ?? []).length > 0);
@@ -26,10 +37,15 @@ const lastComparison = provision.comparisons[provision.comparisons.length - 1];
 const hasChanges = !!lastComparison?.pairs.some((p) => p.status !== "unchanged");
 const newest = versionIds[versionIds.length - 1];
 const selected = hasChanges ? "changes" : (newest ?? "");
+// Short labels in the switcher ("As adopted" on the AI Act page), each with its date.
 const options = [
 	...(provision.comparisons.length > 0 ? [{ value: "changes", label: "Changes" }] : []),
-	...versionIds.map((id) => ({ value: id, label: label(id) })),
+	...versionIds.map((id) => {
+		const detail = dateNote(id);
+		return { value: id, label: shortDocLabel(label(id), line.title), ...(detail ? { detail } : {}) };
+	}),
 ];
+const current = (value: string) => (value === selected ? "" : undefined);
 
 const amended = getLinks().filter(
 	(l) => l.target_line === line.id && l.target.split("/")[0] === provision.key,
@@ -37,32 +53,57 @@ const amended = getLinks().filter(
 const adopted = units(amended.flatMap((l) => l.adopted));
 const proposed = units(amended.flatMap((l) => l.proposed));
 
-const meta = { title: `${provision.key} ${provision.title}`, description: provision.title };
+const name = provisionLabel(provision.key);
+const title = provisionTitle(provision);
+const meta = {
+	title: `${provisionHeading(provision)}, ${line.title}`,
+	description: `${line.title}, ${provisionHeading(provision)}: every version of the text and what changed between them.`,
+};
 ---
 
 <PageLayout meta={meta}>
-	<p class="text-muted mb-2 text-sm">
-		<a class="cactus-link" href={`/desk/${line.id}/`}>{line.title}</a>
-	</p>
-	<article data-pagefind-body>
-		<h1 class="title mb-4 text-2xl">{provision.key} {provision.title}</h1>
+	<nav class="desk-crumbs" aria-label="Breadcrumb">
+		<ol>
+			<li><a class="desk-link" href="/desk/">Desk</a></li>
+			<li><span class="desk-crumbs__sep" aria-hidden="true">›</span><a class="desk-link" href={`/desk/${line.id}/`}>{line.title}</a></li>
+		</ol>
+	</nav>
+	<article class="desk-provision desk-page-end" data-pagefind-body>
+		<h1 class="desk-h1 desk-title">
+			<span class="desk-title__name">{name}</span>{title && <span class="sr-only"> — </span>}{title && <span class="desk-title__heading">{title}</span>}
+		</h1>
 		{options.length > 1 && <VersionSwitcher options={options} selected={selected} />}
 
 		{
 			provision.comparisons.length > 0 && (
-				<section class="desk-panel" data-desk-panel="changes" aria-labelledby="desk-h-changes">
-					<h2 id="desk-h-changes" class="mb-2 text-lg">Changes</h2>
-					{provision.comparisons.map((c) => (
-						<div class="desk-comparison">
-							<h3 class="text-muted mb-2">
-								{label(c.from_doc)} to {label(c.to_doc)}
+				<section class="desk-panel" data-desk-panel="changes" data-current={current("changes")} aria-labelledby="desk-h-changes">
+					<h2 id="desk-h-changes" class="desk-h2">Changes</h2>
+					<p class="desk-legend" data-pagefind-ignore>
+						Removed text is <span class="desk-legend__del">struck through</span>. Added text is{" "}
+						<span class="desk-legend__ins">underlined and shaded</span>. A bar in the margin marks each passage that changed.
+					</p>
+					{provision.comparisons.map((c, ci) => (
+						<section class="desk-comparison" aria-labelledby={`desk-h-c${ci}`}>
+							<h3 id={`desk-h-c${ci}`} class="desk-h3 desk-comparison__head">
+								<span class="desk-comparison__side">From {label(c.from_doc)}{dateNote(c.from_doc) && <span class="desk-comparison__date">, {dateNote(c.from_doc)}</span>}</span>{" "}
+								<span class="desk-comparison__side">to {label(c.to_doc)}{dateNote(c.to_doc) && <span class="desk-comparison__date">, {dateNote(c.to_doc)}</span>}</span>
 							</h3>
-							{c.pairs.map((p) => (
-								<div class={`desk-pair desk-pair--${p.status}`}>
-									<Redline ops={p.ops} />
-								</div>
-							))}
-						</div>
+							{!c.pairs.some((p) => p.status !== "unchanged") && (
+								<p class="desk-note desk-comparison__none">No changes between these two texts.</p>
+							)}
+							{foldRuns(c.pairs).map((run) =>
+								run.fold ? (
+									<details class="desk-fold">
+										<summary data-pagefind-ignore>{run.pairs.length} unchanged passages</summary>
+										{run.pairs.map((p) => (
+											<ChangePair pair={p} />
+										))}
+									</details>
+								) : (
+									run.pairs.map((p) => <ChangePair pair={p} />)
+								),
+							)}
+						</section>
 					))}
 				</section>
 			)
@@ -70,8 +111,10 @@ const meta = { title: `${provision.key} ${provision.title}`, description: provis
 
 		{
 			versionIds.map((id) => (
-				<section class="desk-panel" data-desk-panel={id} aria-labelledby={`desk-h-${id}`}>
-					<h2 id={`desk-h-${id}`} class="mb-2 text-lg">{label(id)}</h2>
+				<section class="desk-panel" data-desk-panel={id} data-current={current(id)} aria-labelledby={`desk-h-${id}`}>
+					<h2 id={`desk-h-${id}`} class="desk-h2">
+						{label(id)}{dateNote(id) && <>{" "}<span class="desk-panel__date">{dateNote(id)}</span></>}
+					</h2>
 					{units(provision.versions[id] ?? []).map((u) => (
 						<UnitText unit={u} line={line.id} />
 					))}
@@ -81,28 +124,24 @@ const meta = { title: `${provision.key} ${provision.title}`, description: provis
 
 		{
 			(adopted.length > 0 || proposed.length > 0) && (
-				<section class="desk-amended mt-8" aria-labelledby="desk-h-amended">
-					<h2 id="desk-h-amended" class="mb-2 text-lg">Amended by</h2>
-					{adopted.length > 0 && (
-						<div>
-							{adopted.map((u) => (
-								<div class="desk-unit">
-									<p class="desk-unit__text"><a class="cactus-link" href={unitHref(u, line.id)}>{u.text}</a></p>
-									<Cite unit={u} />
-								</div>
-							))}
+				<section class="desk-amended" aria-labelledby="desk-h-amended">
+					<h2 id="desk-h-amended" class="desk-h2">Amended by</h2>
+					{adopted.map((u) => (
+						<div class="desk-unit desk-unit--quote">
+							<Cite unit={u} href={unitHref(u, line.id)} />
+							<p class="desk-unit__text">{u.text}</p>
 						</div>
-					)}
+					))}
 					{proposed.length > 0 && (
-						<div>
-							<h3 class="text-muted mt-4 mb-2">As proposed</h3>
+						<>
+							<h3 class="desk-h3">As proposed</h3>
 							{proposed.map((u) => (
-								<div class="desk-unit">
-									<p class="desk-unit__text"><a class="cactus-link" href={unitHref(u, line.id)}>{u.text}</a></p>
-									<Cite unit={u} />
+								<div class="desk-unit desk-unit--quote">
+									<Cite unit={u} href={unitHref(u, line.id)} />
+									<p class="desk-unit__text">{u.text}</p>
 								</div>
 							))}
-						</div>
+						</>
 					)}
 				</section>
 			)

@@ -1,36 +1,58 @@
 ---
-import DigestView from "@/components/desk/DigestView.astro";
+import DigestSummary from "@/components/desk/DigestSummary.astro";
 import PageLayout from "@/layouts/Base.astro";
-import { getCorpus, getDigests } from "@/utils/desk/data";
+import { documentById, getCorpus, getDigests } from "@/utils/desk/data";
+import { formatDate } from "@/utils/desk/dates";
 
 const corpus = getCorpus();
 const latest = getDigests()[0];
+// One plain line per text family: how many texts it holds and the span of their dates.
+const describe = (documents: string[]) => {
+	const dated = documents
+		.map((id) => documentById(id)?.date)
+		.filter((d): d is string => !!d)
+		.sort();
+	const first = dated[0];
+	const last = dated[dated.length - 1];
+	if (!first || !last) return "";
+	const n = documents.length === 1 ? "1 text" : `${documents.length} texts`;
+	return first === last ? `${n}, ${formatDate(first)}.` : `${n}, from ${formatDate(first)} to ${formatDate(last)}.`;
+};
 const meta = { title: "Desk", description: "Tracking changes to EU AI legislation, clause by clause." };
 ---
 
 <PageLayout meta={meta}>
-	<h1 class="title mb-4 text-2xl">Desk</h1>
-	<div class="mb-6">
-		<p class="mb-2">
-			Desk compares the texts of EU AI legislation, clause by clause, and records what changed between them.
-			Every change shown here is computed from the published texts; where a sentence was drafted by a model,
-			it is marked as such and checked against its sources.
-		</p>
-		<ul>
-			{corpus.lines.map((l) => <li><a class="cactus-link" href={`/desk/${l.id}/`}>{l.title}</a></li>)}
-			<li><a class="cactus-link" href="/desk/dates/">Dates</a></li>
-			<li><a class="cactus-link" href="/desk/search/">Search</a></li>
-			<li><a class="cactus-link" href="/desk/method/">Method</a></li>
-		</ul>
+	<h1 class="desk-h1">Desk</h1>
+	<p class="desk-lede">
+		Desk compares the texts of EU AI legislation, clause by clause, and records what changed between them.
+		Every change shown here is computed from the published texts; where a sentence was drafted by a model,
+		it is marked as such and checked against its sources.
+	</p>
+	<div class="desk-page-end">
+		<nav aria-label="Desk sections">
+			<ul class="desk-contents">
+				{
+					corpus.lines.map((l) => (
+						<li class="desk-contents__item">
+							<a class="desk-link" href={`/desk/${l.id}/`}>{l.title}</a>
+							<span class="desk-contents__desc">{describe(l.documents)}</span>
+						</li>
+					))
+				}
+				<li class="desk-contents__item">
+					<a class="desk-link" href="/desk/dates/">Dates</a>
+					<span class="desk-contents__desc">When each part of the AI Act applies, and which dates moved.</span>
+				</li>
+				<li class="desk-contents__item">
+					<a class="desk-link" href="/desk/search/">Search</a>
+					<span class="desk-contents__desc">Find a passage in any of the texts.</span>
+				</li>
+				<li class="desk-contents__item">
+					<a class="desk-link" href="/desk/method/">Method</a>
+					<span class="desk-contents__desc">How the texts are compared and how summaries are checked.</span>
+				</li>
+			</ul>
+		</nav>
+		{latest && <DigestSummary digest={latest} />}
 	</div>
-	{
-		latest && (
-			<>
-				<h2 class="title mb-3 text-xl">
-					Latest digest: <a class="cactus-link" href={`/desk/digests/${latest.id}/`}>{latest.id}</a>
-				</h2>
-				<DigestView digest={latest} level={3} />
-			</>
-		)
-	}
 </PageLayout>

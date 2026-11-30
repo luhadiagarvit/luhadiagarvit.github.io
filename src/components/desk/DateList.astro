@@ -1,77 +1,87 @@
 ---
-import { getUnit, unitHref } from "@/utils/desk/data";
-import { formatDate, groupDates, opsFor, STATUS_LABEL, STATUS_ORDER } from "@/utils/desk/dates";
-import type { ClauseRef, DateRecord } from "@/utils/desk/types";
+import { getUnit, provisionByKey, provisionOfUnit, unitHref } from "@/utils/desk/data";
+import { groupDates, opsFor, STATUS_LABEL, STATUS_ORDER } from "@/utils/desk/dates";
+import { DELETED_LABEL, headingClass, isPlaceholder, provisionTitle } from "@/utils/desk/display";
+import type { ClauseRef, DateRecord, Unit } from "@/utils/desk/types";
 import Cite from "./Cite.astro";
+import DateShift from "./DateShift.astro";
 import Redline from "./Redline.astro";
 
 interface Props {
 	records: DateRecord[];
-	level?: 2 | 3 | 4;
+	level?: 2 | 3;
 }
 const { records, level = 2 } = Astro.props;
-const G = `h${level}` as "h2" | "h3" | "h4";
-const H = `h${level + 1}` as "h3" | "h4" | "h5";
+const G = `h${level}` as "h2" | "h3";
+const H = `h${level + 1}` as "h3" | "h4";
 const groups = groupDates(records);
-const list = (d: string[]) => (d.length ? d.map(formatDate).join(", ") : "none");
-const ref = (c: ClauseRef | null, line: string) => {
-	const u = c ? getUnit(c.unit) : undefined;
-	return c && u ? { c, u, href: unitHref(u, line) } : undefined;
+const unitOf = (c: ClauseRef | null): Unit | undefined => (c ? getUnit(c.unit) : undefined);
+const titleOf = (u: Unit | undefined): string => {
+	const hit = u ? provisionOfUnit(u.id) : undefined;
+	const p = hit ? provisionByKey(hit.line, hit.provision) : undefined;
+	return p ? provisionTitle(p) : "";
 };
 ---
 
 {
 	STATUS_ORDER.filter((s) => groups[s].length > 0).map((s) => (
-		<section class="desk-dategroup">
-			<G class="title mb-3 text-lg">{STATUS_LABEL[s]} ({groups[s].length})</G>
-			{groups[s].map((b) => (
-				<article class="desk-dateblock">
-					<H class="desk-dateblock__head">{b.heading}</H>
-					{b.records.map((r) => {
-						const before = ref(r.before, r.line);
-						const after = ref(r.after, r.line);
-						const ops = r.before && r.after ? opsFor(r.line, r.before.unit, r.after.unit) : undefined;
-						return (
-							<div class="desk-daterec">
-								<p class="desk-daterec__dates">
-									<span class="desk-badge">{STATUS_LABEL[r.status]}</span>
-									{r.status === "unchanged" ? (
-										<span>{list(r.dates_after)}</span>
-									) : (
-										<span>
-											{list(r.dates_before)} <span aria-hidden="true">to</span> {list(r.dates_after)}
-										</span>
+		<section class={`desk-dategroup desk-dategroup--${s}`}>
+			<G class={headingClass(level)}>
+				{STATUS_LABEL[s]}{" "}<span class="desk-count">({groups[s].length})</span>
+			</G>
+			{groups[s].map((b) => {
+				const parent = b.records[0];
+				const pu = parent ? (unitOf(parent.after) ?? unitOf(parent.before)) : undefined;
+				const title = titleOf(pu);
+				// Name each record's own status only when the block mixes them (a date that moved).
+				const mixed = new Set(b.records.map((r) => r.status)).size > 1;
+				return (
+					<article class={`desk-dateblock desk-dateblock--${s}`}>
+						<H class={`${headingClass(level + 1)} desk-dateblock__head`}>
+							{pu && parent ? <a class="desk-link" href={unitHref(pu, parent.line)}>{b.heading}</a> : b.heading}
+						</H>
+						{title && <p class="desk-dateblock__title">{title}</p>}
+						{b.records.map((r, i) => {
+							const main = unitOf(r.after) ?? unitOf(r.before);
+							const ops = r.before && r.after ? opsFor(r.line, r.before.unit, r.after.unit) : undefined;
+							return (
+								<div class={`desk-daterec desk-daterec--${r.status}`}>
+									{i > 0 && (
+										<p class="desk-daterec__loc">
+											{main ? <a class="desk-link" href={unitHref(main, r.line)}>{(r.after ?? r.before)?.locator}</a> : (r.after ?? r.before)?.locator}
+										</p>
 									)}
-								</p>
-								{r.status === "changed" && ops && <Redline ops={ops} />}
-								{r.status === "changed" && !ops && (
-									<>
-										{before && (
-											<p class="desk-note">
-												Before: {before.c.text} <a class="cactus-link" href={before.href}>{before.c.locator}</a>
-											</p>
-										)}
-										{after && (
-											<p class="desk-note">
-												After: {after.c.text} <a class="cactus-link" href={after.href}>{after.c.locator}</a>
-											</p>
-										)}
-									</>
-								)}
-								{r.status !== "changed" && (after ?? before) && (
-									<p class="desk-unit__text">{(after ?? before)!.c.text}</p>
-								)}
-								{(after?.u ?? before?.u) && (
-									<p>
-										<a class="cactus-link" href={(after ?? before)!.href}>{(after ?? before)!.c.locator}</a>{" "}
-										<Cite unit={(after?.u ?? before?.u)!} />
-									</p>
-								)}
-							</div>
-						);
-					})}
-				</article>
-			))}
+									{mixed && (
+										<p class="desk-daterec__status">
+											<span class="desk-badge">{STATUS_LABEL[r.status]}</span>
+										</p>
+									)}
+									<DateShift record={r} />
+									{ops ? (
+										<Redline ops={ops} />
+									) : r.before && r.after && r.before.text !== r.after.text ? (
+										<dl class="desk-redline desk-redline--stacked">
+											<div class="desk-redline__side">
+												<dt>Before</dt>
+												<dd>{isPlaceholder(r.before.text) ? <span class="desk-deleted">{DELETED_LABEL}</span> : r.before.text}</dd>
+											</div>
+											<div class="desk-redline__side">
+												<dt>After</dt>
+												<dd>{isPlaceholder(r.after.text) ? <span class="desk-deleted">{DELETED_LABEL}</span> : r.after.text}</dd>
+											</div>
+										</dl>
+									) : (
+										(r.after ?? r.before) && (
+											<p class="desk-redline">{isPlaceholder((r.after ?? r.before)!.text) ? <span class="desk-deleted">{DELETED_LABEL}</span> : (r.after ?? r.before)!.text}</p>
+										)
+									)}
+									{main && <Cite unit={main} locator={false} />}
+								</div>
+							);
+						})}
+					</article>
+				);
+			})}
 		</section>
 	))
 }

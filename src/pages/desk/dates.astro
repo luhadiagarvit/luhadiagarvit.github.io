@@ -7,10 +7,21 @@ const meta = { title: "Dates", description: "Dates in the AI Act and the propose
 ---
 
 <PageLayout meta={meta}>
-	<h1 class="title mb-4 text-2xl">Dates</h1>
-	<p class="mb-6">
+	<nav class="desk-crumbs" aria-label="Breadcrumb">
+		<ol>
+			<li><a class="desk-link" href="/desk/">Desk</a></li>
+		</ol>
+	</nav>
+	<h1 class="desk-h1">Dates</h1>
+	<p class="desk-lede">
 		Every date found in the AI Act clauses, grouped by what happened to it between the adopted text and the
 		current one. Clauses that were split into sub-points are shown together.
 	</p>
-	<DateList records={getDates()} />
+	<p class="desk-legend">
+		A <span class="desk-legend__del">struck</span> date is no longer in the clause. An
+		<span class="desk-legend__ins">underlined, shaded</span> date is new to it.
+	</p>
+	<div class="desk-page-end">
+		<DateList records={getDates()} />
+	</div>
 </PageLayout>

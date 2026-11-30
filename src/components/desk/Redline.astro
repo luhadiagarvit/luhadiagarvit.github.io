@@ -1,16 +1,58 @@
 ---
+import { DELETED_LABEL, isHeavyChange, isPlaceholder } from "@/utils/desk/display";
 import type { DiffOp } from "@/utils/desk/types";
 
 interface Props {
 	ops: DiffOp[];
 }
 const { ops } = Astro.props;
+
+// Each side rebuilt from the ops: the old text is eq + del, the new text is eq + ins.
+const sideOps = (side: "del" | "ins") => ops.filter(([k]) => k === "eq" || k === side);
+const textOf = (side: "del" | "ins") =>
+	sideOps(side)
+		.map(([, t]) => t)
+		.join("");
+const oldText = textOf("del");
+const newText = textOf("ins");
+const hasDel = ops.some(([k, t]) => k === "del" && t !== "");
+const hasIns = ops.some(([k, t]) => k === "ins" && t !== "");
+
+// Unchanged text renders plain; a whole insertion or deletion renders marked. A modified pair
+// renders word by word, unless so much of it changed (or one side is a deletion placeholder)
+// that separate Before and After blocks read better.
+const layout =
+	!hasDel && !hasIns
+		? "plain"
+		: hasDel && hasIns && (isHeavyChange(ops) || isPlaceholder(oldText) || isPlaceholder(newText))
+			? "stacked"
+			: "inline";
+const placeholderOnly = (!hasDel && isPlaceholder(newText)) || (!hasIns && isPlaceholder(oldText));
+// Marks and their screen-reader cues are written on one line each: a line break between tags
+// would render as a space and split words where a change falls mid-word.
 ---
 
-<p class="desk-redline">
-	{
-		ops.map(([kind, text]) =>
-			kind === "del" ? <del>{text}</del> : kind === "ins" ? <ins>{text}</ins> : <span>{text}</span>,
-		)
-	}
-</p>
+{
+	layout === "plain" && (
+		<p class="desk-redline">{isPlaceholder(oldText) ? <span class="desk-deleted">{DELETED_LABEL}</span> : oldText}</p>
+	)
+}
+{
+	layout === "inline" && (
+		<p class="desk-redline">{placeholderOnly ? <span class="desk-deleted">{DELETED_LABEL}</span> : ops.map(([kind, text]) => kind === "del" ? (<><span class="sr-only" data-pagefind-ignore>{" deletion start "}</span><del>{text}</del><span class="sr-only" data-pagefind-ignore>{" deletion end "}</span></>) : kind === "ins" ? (<><span class="sr-only" data-pagefind-ignore>{" insertion start "}</span><ins>{text}</ins><span class="sr-only" data-pagefind-ignore>{" insertion end "}</span></>) : text)}</p>
+	)
+}
+{
+	layout === "stacked" && (
+		<dl class="desk-redline desk-redline--stacked">
+			<div class="desk-redline__side">
+				<dt>Before</dt>
+				<dd>{isPlaceholder(oldText) ? <span class="desk-deleted">{DELETED_LABEL}</span> : sideOps("del").map(([kind, text]) => kind === "del" ? (<><span class="sr-only" data-pagefind-ignore>{" deletion start "}</span><del>{text}</del><span class="sr-only" data-pagefind-ignore>{" deletion end "}</span></>) : text)}</dd>
+			</div>
+			<div class="desk-redline__side">
+				<dt>After</dt>
+				<dd>{isPlaceholder(newText) ? <span class="desk-deleted">{DELETED_LABEL}</span> : sideOps("ins").map(([kind, text]) => kind === "ins" ? (<><span class="sr-only" data-pagefind-ignore>{" insertion start "}</span><ins>{text}</ins><span class="sr-only" data-pagefind-ignore>{" insertion end "}</span></>) : text)}</dd>
+			</div>
+		</dl>
+	)
+}

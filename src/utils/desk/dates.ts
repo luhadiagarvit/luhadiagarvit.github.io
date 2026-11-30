@@ -65,7 +65,11 @@ export function groupDates(records: DateRecord[]): Record<Status, DateBlock[]> {
 		recs.sort((a, b) => depth(a) - depth(b) || order.get(a)! - order.get(b)!);
 		const parent = recs[0];
 		if (!parent) continue;
-		const status = recs.reduce<Status>((s, r) => (rank(r.status) < rank(s) ? r.status : s), "unchanged");
+		// A block whose records moved in different ways (a date removed from a clause and
+		// added to its new sub-points) is one moved date, so it files under "changed".
+		const moves = new Set(recs.map((r) => r.status).filter((s) => s !== "unchanged"));
+		const status: Status =
+			moves.size > 1 ? "changed" : recs.reduce<Status>((s, r) => (rank(r.status) < rank(s) ? r.status : s), "unchanged");
 		const dates = recs.flatMap((r) => [...r.dates_before, ...r.dates_after]).sort();
 		out[status].push({
 			key: k,

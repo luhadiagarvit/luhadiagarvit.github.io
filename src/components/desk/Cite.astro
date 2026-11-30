@@ -4,12 +4,13 @@ import type { Unit } from "@/utils/desk/types";
 
 interface Props {
 	unit: Unit;
+	/** Link the locator to the unit in context (used where the unit appears off its provision page). */
+	href?: string | undefined;
+	/** Leave the locator out when a heading right above already shows it. */
+	locator?: boolean | undefined;
 }
-const { unit } = Astro.props;
+const { unit, href, locator = true } = Astro.props;
 const doc = documentById(unit.document_id);
 ---
 
-<cite class="desk-cite">
-	{unit.locator}
-	{doc && <>, <a class="cactus-link" href={doc.human_url} rel="noreferrer">{doc.label}</a></>}
-</cite>
+<cite class="desk-cite">{locator && (href ? <a class="desk-link" href={href}>{unit.locator}</a> : unit.locator)}{locator && doc && ", "}{doc && <a class="desk-link" href={doc.human_url} rel="noreferrer">{doc.label}</a>}</cite>

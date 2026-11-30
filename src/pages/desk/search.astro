@@ -6,6 +6,13 @@ const meta = { title: "Desk search", description: "Search the texts tracked by D
 ---
 
 <PageLayout meta={meta}>
-	<h1 class="title mb-4 text-2xl">Search</h1>
-	<SearchBox />
+	<nav class="desk-crumbs" aria-label="Breadcrumb">
+		<ol>
+			<li><a class="desk-link" href="/desk/">Desk</a></li>
+		</ol>
+	</nav>
+	<h1 class="desk-h1">Search</h1>
+	<div class="desk-page-end">
+		<SearchBox />
+	</div>
 </PageLayout>

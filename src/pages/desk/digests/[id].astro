@@ -2,15 +2,29 @@
 import DigestView from "@/components/desk/DigestView.astro";
 import PageLayout from "@/layouts/Base.astro";
 import { getDigests } from "@/utils/desk/data";
+import { formatDate } from "@/utils/desk/dates";
 
 export function getStaticPaths() {
 	return getDigests().map((digest) => ({ params: { id: digest.id }, props: { digest } }));
 }
 const { digest } = Astro.props;
-const meta = { title: `Desk digest ${digest.id}`, description: `Desk digest ${digest.id}` };
+const when = formatDate(digest.id);
+const KIND_NOTE = {
+	baseline: "Baseline: the first run lists every difference found between the texts.",
+	update: "Update: what changed since the previous run.",
+} as const;
+const meta = { title: `Desk digest, ${when}`, description: `Desk digest of ${when}.` };
 ---
 
 <PageLayout meta={meta}>
-	<h1 class="title mb-4 text-2xl">Desk digest {digest.id}</h1>
-	<DigestView digest={digest} />
+	<nav class="desk-crumbs" aria-label="Breadcrumb">
+		<ol>
+			<li><a class="desk-link" href="/desk/">Desk</a></li>
+		</ol>
+	</nav>
+	<h1 class="desk-h1">Digest, {when}</h1>
+	<p class="desk-lede">{KIND_NOTE[digest.kind]}</p>
+	<div class="desk-page-end">
+		<DigestView digest={digest} />
+	</div>
 </PageLayout>
