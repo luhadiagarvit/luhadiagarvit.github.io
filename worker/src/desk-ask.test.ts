@@ -108,8 +108,8 @@ describe("toPassages", () => {
 		expect(out.map((p) => `${p.shows} ${p.locator} ${p.items.length}`)).toEqual(["rule Art. 5(1)(f) 0", "exception Art. 5(1)(h) 2"]);
 	});
 	it("never joins paragraphs up to the whole article", () => {
-		const one = [clause("art-85", "Complaints", "Art. 85"), clause("art-85/s1", "Anyone may complain.", "Art. 85, subpara. 1")];
-		expect(toPassages([pick(2, "rule")] as never, one)).toMatchObject([{ text: "Anyone may complain." }]);
+		const two = [clause("art-85", "Complaints", "Art. 85"), clause("art-85/s1", "Anyone may complain."), clause("art-85/s2", "Complaints are handled.")];
+		expect(toPassages([pick(2, "rule"), pick(3, "rule")] as never, two).map((p) => p.text)).toEqual(["Anyone may complain.", "Complaints are handled."]);
 	});
 	it("never shows a bare heading as an answer", () => {
 		expect(toPassages([pick(n("art-113"), "when")] as never, CLAUSES)).toEqual([]);

@@ -91,14 +91,15 @@ export function readPicks(raw: string, clauses: number): Pick[] {
 
 type Picked = { shows: Shows; clause: Clause };
 
-/** Points that together are all of a clause's points become that clause. */
+/** Two or more points that together are all of a clause's points become that clause. */
 function joinPoints(picked: Picked[], clauses: Clause[], byKey: Map<string, Clause>): Picked[] {
 	const keys = new Set(picked.map((p) => p.clause.key));
 	const joined = new Map<string, Picked>();
 	for (const p of picked) {
 		const parent = byKey.get(parentOf(p.clause.key));
-		const whole = parent && !isHeading(parent) && clauses.every((c) => parentOf(c.key) !== parent.key || keys.has(c.key));
-		const clause = whole ? parent : p.clause;
+		const points = clauses.filter((c) => parentOf(c.key) === parent?.key);
+		const whole = points.length > 1 && points.every((c) => keys.has(c.key));
+		const clause = parent && !isHeading(parent) && whole ? parent : p.clause;
 		if (!joined.has(clause.key)) joined.set(clause.key, { shows: p.shows, clause });
 	}
 	return [...joined.values()];
