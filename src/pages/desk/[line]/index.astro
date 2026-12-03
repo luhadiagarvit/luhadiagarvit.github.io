@@ -1,6 +1,6 @@
 ---
 import PageLayout from "@/layouts/Base.astro";
-import { getCorpus, getProvisions, newestParsedDocument, provisionHref } from "@/utils/desk/data";
+import { documentById, getCorpus, getProvisions, getUnits, newestParsedDocument, provisionHref } from "@/utils/desk/data";
 import { formatDate } from "@/utils/desk/dates";
 import { provisionLabel, provisionTitle } from "@/utils/desk/display";
 import type { Provision } from "@/utils/desk/types";
@@ -19,12 +19,21 @@ const provisions = getProvisions(line.id);
 // The badge always describes the change into the line's newest parsed text; a provision
 // with no comparison into that text has no badge.
 const newestId = newestParsedDocument(line.id)?.id;
+// A new article can hold text that moved from an old one (Article 4a holds old Article 10(5)), so
+// where both texts share their numbering, "new" means the earlier text has no such article.
+const earlier = new Map<string, Set<string>>();
+function isNew(p: Provision, fromDoc: string): boolean {
+	if (!newestId || documentById(newestId)?.kind !== "consolidated") return false;
+	let keys = earlier.get(fromDoc);
+	if (!keys) earlier.set(fromDoc, (keys = new Set(getUnits(fromDoc).map((u) => u.provision))));
+	return !keys.has(p.key);
+}
 function badge(p: Provision): string | null {
 	const last = newestId ? p.comparisons.find((c) => c.to_doc === newestId) : undefined;
 	if (!last) return null;
 	const changed = last.pairs.filter((x) => x.status !== "unchanged");
 	if (changed.length === 0) return null;
-	if (last.pairs.every((x) => x.status === "added")) return "added";
+	if (last.pairs.every((x) => x.status === "added") || isNew(p, last.from_doc)) return "added";
 	if (last.pairs.every((x) => x.status === "deleted")) return "removed";
 	return "changed";
 }

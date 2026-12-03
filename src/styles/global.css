@@ -1106,13 +1106,6 @@
 .desk-contents__item { display: grid; gap: 0.125rem; justify-items: start; }
 .desk-contents__item > .desk-link { font-size: 0.9375rem; font-weight: 600; }
 .desk-contents__desc { color: var(--color-muted); }
-.desk-summary__kind { margin: 0; }
-.desk-summary__items { margin: 1.5rem 0 0; padding: 0; list-style: none; border-top: 1px solid var(--color-rule); }
-.desk-summary__item { padding: 0.875rem 0; border-bottom: 1px solid var(--color-rule); }
-.desk-summary__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.125rem 0.75rem; margin: 0; }
-.desk-summary__title { color: var(--color-muted); }
-.desk-summary__item .desk-dates { margin-bottom: 0; }
-.desk-summary__sub { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.625rem; margin: 0.75rem 0 0; }
 .desk-summary__more { display: flex; flex-wrap: wrap; gap: 0 0.5rem; margin: 1.25rem 0 0; }
 
 /* Overview: questions first, then the timeline. */
@@ -1122,7 +1115,9 @@
 .desk-question > summary { padding: 0.75rem 0; font-size: 1rem; font-weight: 600; color: var(--color-accent-2); cursor: pointer; }
 .desk-question > summary:focus-visible, .desk-copy:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
 .desk-question__body { padding: 0 0 1.25rem; }
-.desk-question__answer { max-width: 62ch; margin: 0 0 0.5rem; font-size: 1.0625rem; line-height: 1.6; }
+.desk-question__answer { max-width: 62ch; margin: 0 0 0.75rem; font-size: 1.0625rem; font-weight: 600; line-height: 1.5; }
+.desk-question__detail { max-width: 66ch; margin: 0 0 1rem; padding-left: 1.25rem; list-style: disc; line-height: 1.65; }
+.desk-question__detail > li + li { margin-top: 0.375rem; }
 .desk-question__law { margin: 1rem 0; }
 .desk-question__law > summary { width: fit-content; margin-bottom: 0.75rem; font-size: 0.8125rem; color: var(--color-muted); cursor: pointer; }
 .desk-question__law > summary:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
@@ -1222,4 +1217,6 @@
 	.desk-fold::details-content { content-visibility: visible; }
 	.desk-fold > summary { display: none; }
 	.desk-copy, .js .desk-copy { display: none; }
+	.desk-question::details-content, .desk-question__law::details-content { content-visibility: visible; }
+	.desk-question__law > summary { display: none; }
 }

@@ -1,135 +1,184 @@
+import { createHash } from "node:crypto";
 import { documentById, getProvisions, getUnits, newestParsedDocument, unitHref } from "./data";
 import { formatDate } from "./dates";
+import { lawLocator } from "./display";
 import type { Unit } from "./types";
 
-// Short answers on the overview, written by hand. Each one shows the clause it rests on, and
-// every date and phrase below is checked against that clause when the site builds: if the law
-// changes under an answer, the build stops instead of publishing a stale answer.
+// Short answers on the overview. They were drafted by a model and checked against the clauses by
+// a second one; the pages say so. Each clause is pinned by a hash of its text: if the law under
+// an answer changes, that answer disappears from the page until someone checks it again.
 
 const LINE = "ai-act";
 const ADOPTED = "32024R1689";
 
-/** A clause of the AI Act by key, in the newest text or the adopted one. Missing = build error. */
-function clause(key: string, adopted = false): Unit {
+/** A clause of the AI Act by key, in the newest text or the adopted one, with its expected text. */
+function clause(key: string, hash: string, adopted = false): Unit {
 	const doc = adopted ? ADOPTED : newestParsedDocument(LINE)?.id;
 	const unit = doc ? getUnits(doc).find((u) => u.key === key) : undefined;
-	if (!unit) throw new Error(`desk guide: no clause ${key} in ${doc}`);
+	if (!unit) throw new Error(`no clause ${key} in ${doc}`);
+	const now = createHash("sha256").update(unit.text).digest("hex").slice(0, 12);
+	if (now !== hash) throw new Error(`${unit.locator} (${unit.document_id}) changed: ${now}`);
 	return unit;
-}
-
-function mustContain(unit: Unit, phrases: string[]): void {
-	for (const p of phrases) {
-		if (!unit.text.includes(p)) throw new Error(`desk guide: "${p}" is not in ${unit.locator} (${unit.document_id})`);
-	}
 }
 
 export interface Quote {
 	label: string;
 	unit: Unit;
+	/** How the law itself names the passage. */
+	name: string;
 	href: string;
 	source: string;
 }
 
-function quote(key: string, phrases: string[], label = "", adopted = false): Quote {
-	const unit = clause(key, adopted);
-	mustContain(unit, phrases);
-	return { label, unit, href: unitHref(unit, LINE), source: documentById(unit.document_id)?.label ?? "" };
+function quote(key: string, label: string, hash: string, opts: { adopted?: boolean; name?: string } = {}): Quote {
+	const unit = clause(key, hash, opts.adopted);
+	return {
+		label,
+		unit,
+		name: opts.name ?? lawLocator(unit.locator),
+		href: unitHref(unit, LINE),
+		source: documentById(unit.document_id)?.label ?? "",
+	};
 }
 
 export interface Answer {
 	id: string;
 	question: string;
+	/** The short answer first, then the fine print, one point per line. */
 	answer: string[];
 	quotes: Quote[];
 	more: { href: string; text: string };
 }
 
-/** How many parts of the AI Act the newest text rewords, adds or removes. */
-function changedParts(): { changed: number; added: number } {
-	const newest = newestParsedDocument(LINE)?.id;
+const DATE = /\b\d{1,2} [A-Z][a-z]+ \d{4}\b/g;
+
+/** Run one entry; on any mismatch leave it out and say so in the build log. */
+function orSkip<T>(what: string, make: () => T): T[] {
+	try {
+		return [make()];
+	} catch (e) {
+		console.warn(`[desk guide] left out "${what}": ${e instanceof Error ? e.message : e}`);
+		return [];
+	}
+}
+
+/** Articles and annexes of the AI Act: how many there were in 2024, and what the newest text did. */
+export function countParts(): { total: number; changed: number; added: number } {
+	const newest = newestParsedDocument(LINE)?.id ?? "";
+	const parts = (doc: string) =>
+		new Set(getUnits(doc).map((u) => u.provision).filter((k) => !k.startsWith("rct-")));
+	const before = parts(ADOPTED);
+	const now = parts(newest);
 	let changed = 0;
-	let added = 0;
 	for (const p of getProvisions(LINE)) {
 		const c = p.comparisons.find((x) => x.to_doc === newest);
-		const moved = c?.pairs.filter((x) => x.status !== "unchanged") ?? [];
-		if (!c || moved.length === 0) continue;
-		if (c.pairs.every((x) => x.status === "added")) added++;
-		else changed++;
+		if (before.has(p.key) && now.has(p.key) && c?.pairs.some((x) => x.status !== "unchanged")) changed++;
 	}
-	return { changed, added };
+	return { total: before.size, changed, added: [...now].filter((k) => !before.has(k)).length };
+}
+
+function answer(a: Answer): Answer {
+	for (const d of a.answer.join(" ").match(DATE) ?? []) {
+		if (!a.quotes.some((q) => q.unit.text.includes(d))) throw new Error(`no quote has the date ${d}`);
+	}
+	return a;
 }
 
 export function getAnswers(): Answer[] {
-	const { changed, added } = changedParts();
+	const n = countParts();
 	return [
-		{
-			id: "high-risk",
-			question: "When do the rules for high-risk AI start?",
-			answer: [
-				"2 December 2027 for the uses listed in Annex III, such as hiring and school admissions.",
-				"2 August 2028 for AI in products covered by Annex I.",
-				"The 2026 changes pushed both dates back.",
-			],
-			quotes: [
-				quote("art-113/s2", ["2 August 2026"], "Before: the general date, which covered Annex III", true),
-				quote("art-113/s3/c", ["Article 6(1)", "2 August 2027"], "Before: products", true),
-				quote("art-113/s3/c", ["Chapter III, Sections 1, 2, and 3"], "Now"),
-				quote("art-113/s3/c/i", ["2 December 2027", "Annex III"], "Now: Annex III uses"),
-				quote("art-113/s3/c/ii", ["2 August 2028", "Annex I"], "Now: products"),
-				quote("anx-iii/s4/a", ["admission"], "Annex III example"),
-				quote("anx-iii/s5/a", ["recruitment or selection"], "Annex III example"),
-			],
-			more: { href: "/desk/ai-act/art-113/", text: "See every change to Article 113" },
-		},
-		{
-			id: "new-bans",
-			question: "Which bans started on 2 December 2026?",
-			answer: [
-				"Using AI to make fake intimate images of a real person without their consent.",
-				"Using AI to make child sexual abuse material.",
-				"Selling an AI system that can do this is banned in two cases: that is its purpose, or it makes this likely and lacks good safeguards. Some legal exceptions apply.",
-			],
-			quotes: [
-				quote("art-113/s3/a", ["points (ba) and (bb)", "2 December 2026"], "Start date"),
-				quote("art-5/1/ba", ["without that person's freely-given"], "First ban"),
-				quote("art-5/1/bb", ["Directive 2011/93/EU", "'without right' defence"], "Second ban"),
-				quote("art-5/1a/a/i", ["intended purpose"], "Selling, case one"),
-				quote("art-5/1a/a/ii", ["reasonably foreseeable", "safeguards"], "Selling, case two"),
-				quote("art-5/1a/b", ["uses the system for the purpose"], "Using"),
-			],
-			more: { href: "/desk/ai-act/art-5/", text: "Read all of Article 5" },
-		},
-		{
-			id: "labels",
-			question: "Does AI-made content have to be marked?",
-			answer: [
-				"Yes, with some exceptions. The company behind the AI must mark it so that software can detect it.",
-				"AI systems on the market before 2 August 2026 had until 2 December 2026.",
-			],
-			quotes: [
-				quote("art-50/2", ["marked in a machine-readable format", "shall not apply to the extent"], "The rule"),
-				quote("art-111/4", ["2 August 2026", "2 December 2026"], "The deadline"),
-			],
-			more: { href: "/desk/ai-act/art-50/", text: "Read all of Article 50" },
-		},
-		{
-			id: "literacy",
-			question: "Must companies teach their staff about AI?",
-			answer: [
-				"Yes, but the wording changed in 2026.",
-				"Before: take measures \u201cto ensure, to their best extent, a sufficient level\u201d.",
-				"Now: take measures \u201cto support the development\u201d of it, with no specific level to guarantee.",
-			],
-			quotes: [
-				quote("art-4/s1", ["to ensure, to their best extent, a sufficient level"], "Before", true),
-				quote("art-4/1", ["to support the development", "guarantee any specific level"], "Now"),
-			],
-			more: { href: "/desk/ai-act/art-4/", text: "See every change to Article 4" },
-		},
+		...orSkip("When do the main rules for high-risk AI start?", () =>
+			answer({
+				id: "high-risk",
+				question: "When do the main rules for high-risk AI start?",
+				answer: [
+					"On 2 December 2027 or 2 August 2028, depending on the type of AI.",
+					"2 December 2027 for the uses listed in Annex III, such as hiring and school admissions, unless the AI poses no significant risk.",
+					"2 August 2028 for AI that is a product under the laws in Annex I, or a safety part of one, if that product needs an outside safety check.",
+					"The 2026 changes pushed both dates back.",
+					"Exceptions: most of the Act does not apply directly to products in Section B of Annex I, such as cars and trains. AI already in use before its date is covered only if its design changes significantly, or if it is meant for public authorities.",
+				],
+				quotes: [
+					quote("art-113/s2", "Before: the general date, which covered Annex III", "d84de11a0849", { adopted: true }),
+					quote("art-113/s3/c", "Before: products", "5a9bdf932ef6", { adopted: true }),
+					quote("art-113/s3/c", "Now", "f4df3a331ff3"),
+					quote("art-113/s3/c/i", "Now: Annex III uses", "2d54280e9ba1"),
+					quote("art-113/s3/c/ii", "Now: products", "dcc3f393617f"),
+					quote("anx-iii/s4/a", "Example: school admissions", "f43790a61f68", { name: "Annex III, point 3(a)" }),
+					quote("anx-iii/s5/a", "Example: hiring", "280f9c98d947", { name: "Annex III, point 4(a)" }),
+					quote("art-6/3", "No significant risk", "2ed704e94fbd"),
+					quote("art-6/1/a", "Products, part one", "25c2f6520bdf"),
+					quote("art-6/1/b", "Products, part two", "a0b233e3cba1"),
+					quote("art-2/2", "Section B of Annex I", "fe22385adfcc"),
+					quote("art-111/2", "Already in use", "61667f08d39c"),
+				],
+				more: { href: "/desk/ai-act/art-113/", text: "See every change to Article 113" },
+			}),
+		),
+		...orSkip("Which bans started on 2 December 2026?", () =>
+			answer({
+				id: "new-bans",
+				question: "Which bans started on 2 December 2026?",
+				answer: [
+					"Two: AI-made intimate images without consent, and AI-made child sexual abuse material.",
+					"Using AI, outside purely private use, to make realistic fake images, video or audio of an identifiable person’s intimate parts or sexual acts without their explicit consent.",
+					"Using AI, outside purely private use, to make child sexual abuse material. Other laws may ban private use.",
+					"Putting an AI system on the EU market or into use, even for free, in two cases: making this material is its purpose, or it can be expected to make it without major technical changes and lacks adequate safeguards.",
+					"Exceptions: edits that do not show more of the intimate parts or change the sexual acts shown; and, for child abuse material, a “without right” defence in national law.",
+				],
+				quotes: [
+					quote("art-113/s3/a", "Start date", "567b7843370e"),
+					quote("art-5/1/ba", "First ban", "7d98ebeb79cb"),
+					quote("art-5/1/bb", "Second ban", "2c34589d7362"),
+					quote("art-5/1a/a", "Offering: only banned where", "9ca76afb7338"),
+					quote("art-5/1a/a/i", "Offering, case one", "68fc4912bc6e"),
+					quote("art-5/1a/a/ii", "Offering, case two", "f5f0d5aac49e"),
+					quote("art-5/1a/b", "Using", "29cfa48c4d7c"),
+					quote("art-5/1b", "Edits", "8ac25bc722f3"),
+					quote("art-2/10", "Private use", "abaa419b5efb"),
+				],
+				more: { href: "/desk/ai-act/art-5/", text: "Read all of Article 5" },
+			}),
+		),
+		...orSkip("Does AI-made content have to be marked?", () =>
+			answer({
+				id: "labels",
+				question: "Does AI-made content have to be marked?",
+				answer: [
+					"Yes, with some exceptions.",
+					"The provider of the AI must mark the output so that machines can detect it as AI-made.",
+					"Those who use AI beyond purely private use must tell people about deepfakes.",
+					"Providers whose systems were on the market before 2 August 2026 had until 2 December 2026 to mark their output.",
+				],
+				quotes: [
+					quote("art-50/2", "Marking", "8696851c0781"),
+					quote("art-50/4", "Deepfakes", "b69cd8cddcc1"),
+					quote("art-111/4", "The deadline", "dff26af8b44e"),
+					quote("art-2/10", "Private use", "abaa419b5efb"),
+				],
+				more: { href: "/desk/ai-act/art-50/", text: "Read all of Article 50" },
+			}),
+		),
+		...orSkip("Must organisations help their staff understand AI?", () =>
+			answer({
+				id: "literacy",
+				question: "Must organisations help their staff understand AI?",
+				answer: [
+					"Yes, if they provide or use AI systems. The wording changed in 2026.",
+					"Before: take measures “to ensure, to their best extent, a sufficient level of AI literacy”.",
+					"Now: take measures “to support the development of AI literacy”, with no specific level to guarantee for any person.",
+				],
+				quotes: [
+					quote("art-4/s1", "Before", "a000da620ed8", { adopted: true }),
+					quote("art-4/1", "Now", "0f46d9de54ad"),
+				],
+				more: { href: "/desk/ai-act/art-4/", text: "See every change to Article 4" },
+			}),
+		),
 		{
 			id: "how-much",
 			question: "How much of the law changed in 2026?",
-			answer: [`${changed} articles and annexes changed, and ${added} are new.`],
+			answer: [`${n.changed} of the ${n.total} articles and annexes changed, and ${n.added} new ones were added.`],
 			quotes: [],
 			more: { href: "/desk/ai-act/", text: "See the full list" },
 		},
@@ -142,24 +191,28 @@ export interface Milestone {
 	items: { text: string; unit: Unit; href: string }[];
 }
 
-/** The dates that start something, in order. Each is checked against its clause. */
+/** The main dates, in order. Each is checked against its clause. */
 export function getMilestones(): Milestone[] {
-	const rows: [string, string, string][] = [
-		["2025-02-02", "The first bans start. So does the duty to support AI literacy.", "art-113/s3/a"],
-		["2025-08-02", "Rules for general-purpose AI models, oversight bodies and most penalties start.", "art-113/s3/b"],
-		["2026-07-27", "Changes to other EU laws start (Articles 102 to 110).", "art-113/s3/d"],
-		["2026-08-02", "Everything without its own date starts.", "art-113/s2"],
-		["2026-12-02", "Two more bans start: fake intimate images and child sexual abuse material.", "art-113/s3/a"],
-		["2026-12-02", "Deadline for older AI systems to mark the content they make.", "art-111/4"],
-		["2027-08-02", "Deadline for every EU country to have a supervised test space for AI.", "art-57/1"],
-		["2027-12-02", "Rules for high-risk uses start (Annex III).", "art-113/s3/c/i"],
-		["2028-08-02", "Rules for high-risk products start (Annex I).", "art-113/s3/c/ii"],
+	const rows: [string, string, string, string][] = [
+		["2025-02-02", "The first bans start. So does the AI literacy duty (reworded in 2026).", "art-113/s3/a", "567b7843370e"],
+		["2025-08-02", "Rules for general-purpose AI models, oversight bodies and most penalties start.", "art-113/s3/b", "ddb09e8f07b0"],
+		["2026-07-27", "Changes to other EU laws start (Articles 102 to 110).", "art-113/s3/d", "62485b22f9b8"],
+		["2026-08-02", "Everything without its own date starts.", "art-113/s2", "d84de11a0849"],
+		["2026-12-02", "Two more bans start: AI-made intimate images without consent, and AI-made child sexual abuse material.", "art-113/s3/a", "567b7843370e"],
+		["2026-12-02", "Deadline for providers of older AI systems to mark their output.", "art-111/4", "dff26af8b44e"],
+		["2027-08-02", "Deadline for every EU country to have, alone or shared, an AI “regulatory sandbox”: a supervised place to test new AI.", "art-57/1", "c2f85b127c34"],
+		["2027-12-02", "Main rules for high-risk uses start (Annex III).", "art-113/s3/c/i", "2d54280e9ba1"],
+		["2028-08-02", "Main rules for high-risk AI in products start (Annex I).", "art-113/s3/c/ii", "dcc3f393617f"],
 	];
 	const out: Milestone[] = [];
-	for (const [iso, text, key] of rows) {
-		const unit = clause(key);
-		mustContain(unit, [formatDate(iso)]);
-		const item = { text, unit, href: unitHref(unit, LINE) };
+	for (const [iso, text, key, hash] of rows) {
+		const found = orSkip(text, () => {
+			const unit = clause(key, hash);
+			if (!unit.text.includes(formatDate(iso))) throw new Error(`no ${formatDate(iso)} in ${unit.locator}`);
+			return { text, unit, href: unitHref(unit, LINE) };
+		});
+		const item = found[0];
+		if (!item) continue;
 		const last = out[out.length - 1];
 		if (last?.iso === iso) last.items.push(item);
 		else out.push({ iso, date: formatDate(iso), items: [item] });

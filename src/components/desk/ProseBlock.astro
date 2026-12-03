@@ -46,7 +46,7 @@ const cites = (units: string[]) =>
 							<li class="desk-prose__text">
 								{s.text}
 								{refs.length > 0 && (
-									<sup class="desk-prose__cites">{refs.map(({ u, href }, i) => (<>{i > 0 && "; "}{href ? <a class="desk-link" href={href}>{u.locator}</a> : u.locator}</>))}</sup>
+									<sup class="desk-prose__cites">{refs.map(({ u, href }, i) => (<>{i > 0 && "; "}{href ? <a class="desk-link" href={href}>{u.locator}</a> : u.locator}{`, ${documentById(u.document_id)?.label ?? "another text"}`}</>))}</sup>
 								)}
 							</li>
 						);

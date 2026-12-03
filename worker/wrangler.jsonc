@@ -30,7 +30,7 @@
 			"zone_name": "luhadiagarvit.me"
 		},
 		{
-			"pattern": "luhadiagarvit.me/api/desk/search",
+			"pattern": "luhadiagarvit.me/api/desk/search*",
 			"zone_name": "luhadiagarvit.me"
 		}
 	],

@@ -1,18 +1,21 @@
 ---
 import { documentById } from "@/utils/desk/data";
+import { lawLocator } from "@/utils/desk/display";
 import type { Unit } from "@/utils/desk/types";
 
 interface Props {
 	unit: Unit;
 	href: string;
+	/** How the law names the passage, when its stored locator does not say it that way. */
+	name?: string | undefined;
 }
-const { unit, href } = Astro.props;
+const { unit, href, name = lawLocator(unit.locator) } = Astro.props;
 // Sits inside an element marked data-passage whose text is in data-passage-text, so the
 // passage is not repeated in the page. The link points at the public site, also offline.
-const source = `${unit.locator}, ${documentById(unit.document_id)?.label ?? "AI Act"}`;
+const source = `${name}, ${documentById(unit.document_id)?.label ?? "AI Act"}`;
 ---
 
-<button type="button" class="desk-copy" data-source={source} data-href={href} aria-label={`Copy ${unit.locator} with its source`} data-pagefind-ignore>Copy with source</button>
+<button type="button" class="desk-copy" data-source={source} data-href={href} aria-label={`Copy with source: ${name}`} data-pagefind-ignore>Copy with source</button>
 
 <script>
 	// The button needs JavaScript, so CSS shows it only under .js.

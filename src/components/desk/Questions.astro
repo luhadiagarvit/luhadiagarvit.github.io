@@ -12,7 +12,12 @@ const answers = getAnswers();
 			<details class="desk-question" id={`q-${a.id}`} open={i === 0}>
 				<summary>{a.question}</summary>
 				<div class="desk-question__body">
-					{a.answer.map((line) => <p class="desk-question__answer">{line}</p>)}
+					<p class="desk-question__answer">{a.answer[0]}</p>
+					{a.answer.length > 1 && (
+						<ul class="desk-question__detail">
+							{a.answer.slice(1).map((line) => <li>{line}</li>)}
+						</ul>
+					)}
 					{a.quotes.length > 0 && (
 						<details class="desk-question__law">
 							<summary>The law's own words</summary>
@@ -20,10 +25,10 @@ const answers = getAnswers();
 								<figure class="desk-question__quote" data-passage>
 									<figcaption>
 										{q.label && <span class="desk-question__label">{q.label}</span>}
-										<a class="desk-link" href={q.href}>{q.unit.locator}</a>, {q.source}
+										<a class="desk-link" href={q.href}>{q.name}</a>, {q.source}
 									</figcaption>
 									<blockquote data-passage-text>{q.unit.text}</blockquote>
-									<CopySource unit={q.unit} href={q.href} />
+									<CopySource unit={q.unit} href={q.href} name={q.name} />
 								</figure>
 							))}
 						</details>
@@ -33,5 +38,21 @@ const answers = getAnswers();
 			</details>
 		))
 	}
-	<p class="desk-note">The answers are written by hand; the quoted words are the law's own. This is not legal advice.</p>
+	<p class="desk-note">
+		An AI model drafted these answers, and a second one checked them against the law. The quoted words are the
+		law's own. This is not legal advice.
+	</p>
 </section>
+
+<script>
+	// Paper has no "open" button: print every answer and quote, then put things back.
+	let opened: HTMLDetailsElement[] = [];
+	addEventListener("beforeprint", () => {
+		opened = [...document.querySelectorAll<HTMLDetailsElement>(".desk-questions details:not([open])")];
+		for (const d of opened) d.open = true;
+	});
+	addEventListener("afterprint", () => {
+		for (const d of opened) d.open = false;
+		opened = [];
+	});
+</script>

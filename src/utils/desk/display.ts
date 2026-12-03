@@ -150,3 +150,13 @@ export function foldRuns(pairs: PairChange[], context = 1, minFold = 4): PairRun
 
 /** Heading class for a heading level, so sizes step down h1 > h2 > h3 > h4. */
 export const headingClass = (level: number): string => `desk-h${Math.min(Math.max(level, 1), 5)}`;
+
+const ORDINALS = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"];
+
+/** "Art. 113, subpara. 3, point (a)" -> "Art. 113, third paragraph, point (a)", as the law says it. */
+export function lawLocator(locator: string): string {
+	return locator.replace(/^(Art\. [^,]+), subpara\. (\d+)/, (all, art: string, n: string) => {
+		const word = ORDINALS[Number(n) - 1];
+		return word ? `${art}, ${word} ${art.includes("(") ? "subparagraph" : "paragraph"}` : all;
+	});
+}

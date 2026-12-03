@@ -34,7 +34,7 @@ const heading = unit.kind === "article" || unit.kind === "annex";
 			</p>
 		)
 	}
-	{unit.text.length >= 25 && !isPlaceholder(unit.text) && !heading && <CopySource unit={unit} href={unitHref(unit, line)} />}
+	{unit.text.length >= 25 && !unit.key.startsWith("anx-") && !isPlaceholder(unit.text) && !heading && <CopySource unit={unit} href={unitHref(unit, line)} />}
 	{
 		reuse.length > 0 && (
 			<details class="desk-reuse">
