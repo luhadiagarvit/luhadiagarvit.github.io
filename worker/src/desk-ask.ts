@@ -43,17 +43,17 @@ export interface Passage extends Item {
 	heading: string;
 	locator: string;
 	url: string;
-	lead: string[];
-	items: Item[];
+	/** What the clause hangs from, outermost first. */
+	lead: Item[];
+	/** Everything under the clause, up to MAX_ITEMS; `more` counts the rest. */
+	items: (Item & { depth: number })[];
 	more: number;
 }
 
 const isHeading = (c: Clause) => !c.key.includes("/");
 const provisionOf = (key: string) => key.split("/")[0]!;
 const PROVISION_SQL = "substr(key, 1, instr(key || '/', '/') - 1)";
-const parentOf = (key: string) => key.slice(0, key.lastIndexOf("/"));
 const isUnder = (key: string, ancestor: string) => key.startsWith(`${ancestor}/`);
-const introduces = (text: string) => /[:—]\s*$/.test(text);
 /** "art-5/1/f" -> "(f)". Unnumbered paragraphs ("s2") have no mark. */
 const markOf = (key: string) => {
 	const last = key.slice(key.lastIndexOf("/") + 1);
@@ -88,28 +88,24 @@ export function readPicks(raw: string, clauses: number): Pick[] {
 	return out.slice(0, MAX_PICKS);
 }
 
-/** The picked clauses as they stand in the law, with what introduces them and what they introduce. */
+/** The picked clauses as they stand in the law, each with what it hangs from and everything under it. */
 export function toPassages(picks: Pick[], clauses: Clause[]): Passage[] {
 	const byKey = new Map(clauses.map((c) => [c.key, c]));
+	const item = (c: Clause): Item => ({ mark: markOf(c.key), text: c.text });
 	const picked = picks.map((p) => ({ shows: p.shows, clause: clauses[p.clause - 1]! }));
 	return picked
 		.filter(({ clause }) => !isHeading(clause) && !picked.some((o) => isUnder(o.clause.key, clause.key)))
 		.map(({ shows, clause }) => {
-			const lead: string[] = [];
-			for (let k = parentOf(clause.key); k.includes("/"); k = parentOf(k)) {
-				const text = byKey.get(k)?.text;
-				if (text && introduces(text)) lead.unshift(text);
-			}
-			const under = introduces(clause.text) ? clauses.filter((c) => isUnder(c.key, clause.key)) : [];
+			const above = clauses.filter((c) => !isHeading(c) && isUnder(clause.key, c.key));
+			const under = clauses.filter((c) => isUnder(c.key, clause.key));
 			return {
 				shows,
 				heading: byKey.get(provisionOf(clause.key))?.text ?? "",
 				locator: placeOf(clause, byKey),
 				url: clause.url,
-				lead,
-				mark: markOf(clause.key),
-				text: clause.text,
-				items: under.slice(0, MAX_ITEMS).map((c) => ({ mark: markOf(c.key), text: c.text })),
+				lead: above.map(item),
+				...item(clause),
+				items: under.slice(0, MAX_ITEMS).map((c) => ({ ...item(c), depth: c.key.split("/").length - clause.key.split("/").length })),
 				more: Math.max(0, under.length - MAX_ITEMS),
 			};
 		})

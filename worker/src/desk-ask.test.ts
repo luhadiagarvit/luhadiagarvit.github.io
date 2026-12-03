@@ -59,7 +59,7 @@ describe("toPassages", () => {
 				heading: "Prohibited AI practices",
 				locator: "Art. 5(1)(f)",
 				url: "/desk/ai-act/art-5/#u-art-5/1/f",
-				lead: ["The following AI practices shall be prohibited:"],
+				lead: [{ mark: "(1)", text: "The following AI practices shall be prohibited:" }],
 				mark: "(f)",
 				text: "inferring emotions at work;",
 				items: [],
@@ -67,12 +67,18 @@ describe("toPassages", () => {
 			},
 		]);
 	});
-	it("shows the list a clause introduces", () => {
-		const [p] = toPassages([pick(n("art-5/1/h"), "rule")] as never, CLAUSES);
-		expect(p.items).toEqual([
-			{ mark: "(i)", text: "finding missing persons;" },
-			{ mark: "(ii)", text: "preventing a threat;" },
+	it("shows everything under a clause, so an exception is never shown without its limits", () => {
+		const [list] = toPassages([pick(n("art-5/1/h"), "rule")] as never, CLAUSES);
+		expect(list.items).toEqual([
+			{ mark: "(i)", text: "finding missing persons;", depth: 1 },
+			{ mark: "(ii)", text: "preventing a threat;", depth: 1 },
 		]);
+		const [paragraph] = toPassages([pick(n("art-5/2"), "exception")] as never, CLAUSES);
+		expect(paragraph.items).toEqual([{ mark: "", text: "Second part.", depth: 1 }]);
+	});
+	it("says how deep a nested point is", () => {
+		const [p] = toPassages([pick(n("art-5/1"), "rule")] as never, CLAUSES);
+		expect(p.items.map((i) => `${i.depth}${i.mark}`)).toEqual(["1(f)", "1(h)", "2(i)", "2(ii)"]);
 	});
 	it("says how much of a long list is left out", () => {
 		const long = [clause("art-3", "Definitions"), clause("art-3/s1", "Definitions apply:"), ...Array.from({ length: 15 }, (_, i) => clause(`art-3/s1/${i + 1}`, `word ${i + 1};`))];
@@ -86,14 +92,14 @@ describe("toPassages", () => {
 		expect(toPassages([pick(n("art-113/s2"), "when")] as never, CLAUSES)[0]!.locator).toBe("Art. 113, second paragraph");
 		expect(toPassages([pick(2, "rule")] as never, one)[0]!.locator).toBe("Art. 85");
 		// The annex's own numbers are in its text: "4. Employment", then "(a)".
-		expect(toPassages([pick(3, "rule")] as never, annex)[0]).toMatchObject({ locator: "Annex III", lead: ["4. Employment:"], mark: "(a)" });
+		expect(toPassages([pick(3, "rule")] as never, annex)[0]).toMatchObject({ locator: "Annex III", lead: [{ mark: "", text: "4. Employment:" }], mark: "(a)" });
 	});
-	it("uses no letter for an unlettered paragraph and no lead-in that does not introduce it", () => {
+	it("shows what a later paragraph builds on, and gives it no letter", () => {
 		const [p] = toPassages([pick(n("art-5/2/s2"), "rule")] as never, CLAUSES);
 		expect(p.mark).toBe("");
-		expect(p.lead).toEqual([]);
+		expect(p.lead).toEqual([{ mark: "(2)", text: "First paragraph." }]);
 	});
-	it("drops a pick that only introduces another pick", () => {
+	it("drops a pick that is already shown above another pick", () => {
 		const out = toPassages([pick(n("art-5/1"), "rule"), pick(n("art-5/1/f"), "rule")] as never, CLAUSES);
 		expect(out.map((p) => p.locator)).toEqual(["Art. 5(1)(f)"]);
 	});

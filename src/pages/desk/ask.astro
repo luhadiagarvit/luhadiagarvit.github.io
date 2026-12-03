@@ -60,7 +60,15 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 
 <script>
 	type Item = { mark: string; text: string };
-	type Passage = Item & { shows: string; heading: string; locator: string; url: string; lead: string[]; items: Item[]; more: number };
+	type Passage = Item & {
+		shows: string;
+		heading: string;
+		locator: string;
+		url: string;
+		lead: Item[];
+		items: (Item & { depth: number })[];
+		more: number;
+	};
 
 	const LABELS: Record<string, string> = {
 		rule: "The rule",
@@ -100,8 +108,12 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 			link.href = new URL(p.url, location.origin).pathname + new URL(p.url, location.origin).hash;
 			const caption = el("figcaption", "", el("span", "desk-question__label", LABELS[p.shows] ?? ""), link);
 			if (p.heading) caption.append(`, ${p.heading}`);
-			const quote = el("blockquote", "", ...p.lead.map((t) => el("p", "desk-ask__lead", t)), el("p", "", withMark(p)));
-			if (p.items.length) quote.append(el("ul", "", ...p.items.map((i) => el("li", "", withMark(i)))));
+			const quote = el("blockquote", "", ...p.lead.map((i) => el("p", "desk-ask__lead", withMark(i))), el("p", "", withMark(p)));
+			for (const i of p.items) {
+				const line = el("p", "", withMark(i));
+				line.style.paddingLeft = `${1.25 * i.depth}rem`;
+				quote.append(line);
+			}
 			const out = el("figure", "desk-question__quote", caption, quote);
 			if (p.more) out.append(el("p", "desk-note", `${p.more} more in the full text.`));
 			return out;

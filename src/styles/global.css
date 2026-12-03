@@ -1175,8 +1175,7 @@ h2.section__title { margin: 0; }
 .desk-ask__example:hover { border-color: var(--color-accent); color: var(--color-accent); }
 .desk-ask__example:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
 .desk-ask .desk-search__status { margin: 1.5rem 0 1rem; }
-.desk-ask blockquote p, .desk-ask blockquote ul { margin: 0.25rem 0 0; }
-.desk-ask blockquote ul { padding-left: 1.25rem; list-style: none; }
+.desk-ask blockquote p { margin: 0.25rem 0 0; }
 .desk-ask__lead { color: var(--color-muted); }
 .desk-ask__note { max-width: 65ch; font-size: 0.8125rem; line-height: 1.65; }
 
