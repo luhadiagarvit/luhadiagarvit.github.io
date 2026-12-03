@@ -31,9 +31,16 @@ const meta = { title: "Desk", description: "Tracking changes to EU AI legislatio
 	</p>
 	<form class="desk-find" role="search" action="/desk/search/" method="get">
 		<label class="sr-only" for="desk-find">Search the texts</label>
-		<input class="desk-search__input" id="desk-find" type="search" name="q" placeholder="search the law, e.g. 2 December 2027" autocomplete="off" />
+		<input class="desk-search__input" id="desk-find" type="search" name="q" placeholder="e.g. 2 December 2027" autocomplete="off" />
 		<button class="desk-find__go" type="submit">search</button>
 	</form>
+	<noscript>
+		<style is:inline>
+			.desk-find {
+				display: none;
+			}
+		</style>
+	</noscript>
 	<Questions />
 	<Timeline />
 	<div class="desk-page-end">
@@ -52,14 +59,6 @@ const meta = { title: "Desk", description: "Tracking changes to EU AI legislatio
 				<li class="desk-contents__item">
 					<a class="desk-link" href="/desk/dates/">Dates</a>
 					<span class="desk-contents__desc">When each part of the AI Act applies, and which dates moved.</span>
-				</li>
-				<li class="desk-contents__item">
-					<a class="desk-link" href="/desk/search/">Search</a>
-					<span class="desk-contents__desc">Find a passage in any of the texts.</span>
-				</li>
-				<li class="desk-contents__item">
-					<a class="desk-link" href="/desk/ask/">Ask the law</a>
-					<span class="desk-contents__desc">Ask in your own words, get the passages that answer.</span>
 				</li>
 				<li class="desk-contents__item">
 					<a class="desk-link" href="/desk/method/">Method</a>

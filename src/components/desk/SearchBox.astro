@@ -113,6 +113,10 @@ const lines = getCorpus().lines;
 		let pf: Pagefind | undefined;
 
 		const run = async (q: string, mySeq: number) => {
+			// Keep the address in step, so a reload or a copied link runs this search.
+			const here = new URL(location.href);
+			here.searchParams.set("q", q);
+			history.replaceState(history.state, "", here);
 			ctrl?.abort();
 			ctrl = new AbortController();
 			status.textContent = BUSY;
