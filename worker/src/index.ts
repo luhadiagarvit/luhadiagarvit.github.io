@@ -1,18 +1,16 @@
 import { EmailMessage } from "cloudflare:email";
 import { createMimeMessage } from "mimetext";
 import { PGP_PUBLIC_KEY } from "./pgp";
-import { handleDeskSearch } from "./desk-search";
+import { type DeskAskEnv, handleDeskAsk } from "./desk-ask";
+import { type DeskSearchEnv, handleDeskSearch } from "./desk-search";
 
-interface Env {
+interface Env extends DeskSearchEnv, DeskAskEnv {
 	TURNSTILE_SECRET_KEY: string;
 	TO_EMAIL: string;
 	FROM_EMAIL: string;
 	MAIL: SendEmail;
 	PORTFOLIO_KV: KVNamespace;
 	TRAILS_TOKEN: string;
-	DESK_DB: D1Database;
-	DESK_VEC: VectorizeIndex;
-	AI: Ai;
 }
 
 interface SendEmail {
@@ -29,6 +27,7 @@ export default {
 	async fetch(request: Request, env: Env): Promise<Response> {
 		const url = new URL(request.url);
 		if (url.pathname === "/api/desk/search") return handleDeskSearch(request, env);
+		if (url.pathname === "/api/desk/ask") return handleDeskAsk(request, env);
 		if (request.method === "OPTIONS") {
 			return new Response(null, { headers: corsHeaders() });
 		}
