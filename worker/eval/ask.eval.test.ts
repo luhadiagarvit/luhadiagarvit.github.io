@@ -9,7 +9,7 @@ import { localD1, siteDocuments } from "./local-env.mjs";
 type Question = { q: string; any?: string[]; none?: true };
 type Unit = { id: string; key: string };
 const QUESTIONS = JSON.parse(readFileSync(new URL("./questions.json", import.meta.url), "utf8")) as Question[];
-const MODEL = process.env.DESK_ASK_MODEL ?? "gemini-2.5-flash-lite";
+const MODEL = process.env.DESK_ASK_MODEL ?? "gemini-3.1-flash-lite";
 
 describe.skipIf(!process.env.GEMINI_API_KEY)("question test set", () => {
 	it("picks the right passages", { timeout: 900_000 }, async () => {

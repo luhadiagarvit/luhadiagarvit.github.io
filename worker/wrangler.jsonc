@@ -76,7 +76,7 @@
 	],
 	// GEMINI_API_KEY is a secret: `wrangler secret put GEMINI_API_KEY`. Without it, /api/desk/ask says it is unavailable.
 	"vars": {
-		"DESK_ASK_MODEL": "gemini-2.5-flash-lite",
+		"DESK_ASK_MODEL": "gemini-3.1-flash-lite",
 		"FROM_EMAIL": "form@luhadiagarvit.me",
 		"TO_EMAIL": "crf7fpzw5p@privaterelay.appleid.com"
 	},
