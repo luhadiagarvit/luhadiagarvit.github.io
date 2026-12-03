@@ -13,7 +13,7 @@ export interface DeskAskEnv {
 const MAX_QUESTION_CHARS = 300;
 const MAX_PER_DAY = 200;
 const MAX_PICKS = 5;
-const MAX_ITEMS = 12;
+const MAX_LINES = 40;
 const MAX_ARTICLES = 5;
 const MODEL_TIMEOUT_MS = 10_000;
 // The dates and the fines: shown to the model with every question.
@@ -28,42 +28,55 @@ export interface Clause {
 	locator: string;
 	url: string;
 	text: string;
-	document_label: string;
 }
 interface Pick {
 	clause: number;
 	shows: Shows;
 }
-interface Item {
+interface Line {
 	mark: string;
 	text: string;
+	depth: number;
+	/** There only for context: what the picked words hang from, or a gap. */
+	dim: boolean;
 }
-export interface Passage extends Item {
-	shows: Shows;
-	heading: string;
+interface Place {
 	locator: string;
 	url: string;
-	/** What the clause hangs from, outermost first. */
-	lead: Item[];
-	/** Everything under the clause, up to MAX_ITEMS; `more` counts the rest. */
-	items: (Item & { depth: number })[];
+}
+/** One paragraph of the law, or an article or annex without numbered paragraphs, with its picked parts. */
+export interface Passage extends Place {
+	shows: Shows[];
+	heading: string;
+	lines: Line[];
 	more: number;
+	readWith: Place[];
 }
 
-const isHeading = (c: Clause) => !c.key.includes("/");
-const provisionOf = (key: string) => key.split("/")[0]!;
+const GAP: Line = { mark: "", text: "[…]", depth: 0, dim: true };
 const PROVISION_SQL = "substr(key, 1, instr(key || '/', '/') - 1)";
-const parentOf = (key: string) => key.slice(0, key.lastIndexOf("/"));
-const isUnder = (key: string, ancestor: string) => key.startsWith(`${ancestor}/`);
-/** "art-5/1/f" -> "(f)". Unnumbered paragraphs ("s2") have no mark. */
-const markOf = (key: string) => {
-	const last = key.slice(key.lastIndexOf("/") + 1);
-	return /^s\d+$/.test(last) ? "" : `(${last})`;
-};
 
-/** The clause's place as the law names it. An annex's own numbers are in its text ("4. Employment"). */
-function placeOf(c: Clause, byKey: Map<string, Clause>): string {
-	return c.key.startsWith("anx-") ? c.locator.split(",")[0]! : lawName(c.locator, c.key, (key) => byKey.has(key));
+const isHeading = (c: Clause) => !c.key.includes("/");
+const isTop = (c: Clause) => c.key.split("/").length === 2;
+const provisionOf = (key: string) => key.split("/")[0]!;
+const isUnder = (key: string, ancestor: string) => key.startsWith(`${ancestor}/`);
+const isWithin = (key: string, ancestor: string) => key === ancestor || isUnder(key, ancestor);
+/** Paragraphs without a number have keys like "art-113/s2". */
+const isUnnumbered = (key: string) => /^s\d+$/.test(key.split("/")[1] ?? "");
+/** The part of the law a clause is shown in: its numbered paragraph, or its whole article or annex. */
+const blockOf = (key: string) => (isUnnumbered(key) ? provisionOf(key) : key.split("/").slice(0, 2).join("/"));
+/** "art-5/1" -> "1.", "art-5/1/f" -> "(f)". Unnumbered parts have no mark: an annex's numbers are in its text. */
+function markOf(key: string): string {
+	const last = key.slice(key.lastIndexOf("/") + 1);
+	if (/^s\d+$/.test(last)) return "";
+	return key.split("/").length === 2 ? `${last}.` : `(${last})`;
+}
+const depthOf = (key: string) => key.split("/").slice(2).filter((part) => !/^s\d+$/.test(part)).length;
+
+/** A clause's place as the law names it. */
+function placeOf(c: Clause, byKey: Map<string, Clause>): Place {
+	const locator = c.key.startsWith("anx-") ? c.locator.split(",")[0]! : lawName(c.locator, c.key, (key) => byKey.has(key));
+	return { locator, url: c.url };
 }
 
 /** The model's reply as article ids. Throws when it is not the agreed shape; drops ids the law does not have. */
@@ -89,44 +102,82 @@ export function readPicks(raw: string, clauses: number): Pick[] {
 	return out.slice(0, MAX_PICKS);
 }
 
-type Picked = { shows: Shows; clause: Clause };
-
-/** Two or more points that together are all of a clause's points become that clause. */
-function joinPoints(picked: Picked[], clauses: Clause[], byKey: Map<string, Clause>): Picked[] {
-	const keys = new Set(picked.map((p) => p.clause.key));
-	const joined = new Map<string, Picked>();
-	for (const p of picked) {
-		const parent = byKey.get(parentOf(p.clause.key));
-		const points = clauses.filter((c) => parentOf(c.key) === parent?.key);
-		const whole = points.length > 1 && points.every((c) => keys.has(c.key));
-		const clause = parent && !isHeading(parent) && whole ? parent : p.clause;
-		if (!joined.has(clause.key)) joined.set(clause.key, { shows: p.shows, clause });
-	}
-	return [...joined.values()];
+/** Paragraphs of the same article that name this one ("by derogation from paragraph 2"). */
+function readWith(block: string, clauses: Clause[], byKey: Map<string, Clause>): Place[] {
+	const [article, number] = block.split("/");
+	if (!number) return [];
+	const names = (text: string) =>
+		[...text.matchAll(/\bparagraphs?\s+(\d+[a-z]?(?:(?:,| and| or| to|, and|, or)\s+\d+[a-z]?)*)/gi)].some((m) => {
+			// "paragraph 1 of Article 9" is a paragraph of something else.
+			if (/^[^.;]{0,40}\bof (that |those )?(Article|Annex|Regulation|Directive|Decision)/i.test(text.slice(m.index + m[0].length))) return false;
+			const spans = [...m[1]!.matchAll(/(\d+) to (\d+)/g)];
+			return m[1]!.split(/[\s,]+/).includes(number) || spans.some((s) => Number(s[1]) < Number(number) && Number(number) < Number(s[2]));
+		});
+	return clauses
+		.filter((c) => isTop(c) && c.key !== block && provisionOf(c.key) === article && !isUnnumbered(c.key))
+		.filter((top) => clauses.some((c) => isWithin(c.key, top.key) && names(c.text)))
+		.map((c) => placeOf(c, byKey));
 }
 
-/** The picked clauses as they stand in the law, each with what it hangs from and everything under it. */
+/** The lines of one block: the picked clauses with everything under them, and what they need to be read right. */
+function blockLines(block: string, picked: Clause[], clauses: Clause[]): Line[] {
+	const lines = clauses.filter((c) => !isHeading(c) && isWithin(c.key, block));
+	const tops = lines.filter(isTop);
+	const shown = new Map<string, "picked" | "context">();
+	const show = (key: string) => lines.forEach((c) => isWithin(c.key, key) && shown.set(c.key, "picked"));
+	const context = (c: Clause) => !shown.has(c.key) && shown.set(c.key, "context");
+
+	for (const p of picked) {
+		show(p.key);
+		for (const c of lines) if (isUnder(p.key, c.key)) context(c);
+		if (!isUnnumbered(p.key)) continue;
+		const at = tops.findIndex((c) => isWithin(p.key, c.key));
+		// A paragraph is never shown without the "However" that follows it.
+		if (isTop(p)) for (let i = at + 1; tops[i] && /^However\b/.test(tops[i]!.text); i++) show(tops[i]!.key);
+		// A line that opens a list is shown with the list, up to the next section.
+		if (/:\s*$/.test(p.text) && !lines.some((c) => isUnder(c.key, p.key)))
+			for (let i = at + 1; tops[i] && !/^Section\b/.test(tops[i]!.text); i++) show(tops[i]!.key);
+		// An annex line is shown under its section and opening words.
+		if (p.key.startsWith("anx-")) {
+			let i = at;
+			while (i > 0 && !/^Section\b/.test(tops[i]!.text)) i--;
+			for (; i < at && !/^(\d+\.|[a-z]\.|-)\s/.test(tops[i]!.text); i++) context(tops[i]!);
+		}
+	}
+	const out: Line[] = [];
+	for (const c of lines) {
+		const how = shown.get(c.key);
+		if (how) out.push({ mark: markOf(c.key), text: c.text, depth: depthOf(c.key), dim: how === "context" });
+		else if (out.at(-1) !== GAP) out.push(GAP);
+	}
+	return out;
+}
+
+/** The picked clauses as they stand in the law: one passage per block, in the order of SHOWS. */
 export function toPassages(picks: Pick[], clauses: Clause[]): Passage[] {
 	const byKey = new Map(clauses.map((c) => [c.key, c]));
-	const item = (c: Clause): Item => ({ mark: markOf(c.key), text: c.text });
-	const picked = joinPoints(picks.map((p) => ({ shows: p.shows, clause: clauses[p.clause - 1]! })), clauses, byKey);
-	return picked
-		.filter(({ clause }) => !isHeading(clause) && !picked.some((o) => isUnder(o.clause.key, clause.key)))
-		.map(({ shows, clause }) => {
-			const above = clauses.filter((c) => !isHeading(c) && isUnder(clause.key, c.key));
-			const under = clauses.filter((c) => isUnder(c.key, clause.key));
-			return {
-				shows,
-				heading: byKey.get(provisionOf(clause.key))?.text ?? "",
-				locator: placeOf(clause, byKey),
-				url: clause.url,
-				lead: above.map(item),
-				...item(clause),
-				items: under.slice(0, MAX_ITEMS).map((c) => ({ ...item(c), depth: c.key.split("/").length - clause.key.split("/").length })),
-				more: Math.max(0, under.length - MAX_ITEMS),
-			};
-		})
-		.sort((a, b) => SHOWS.indexOf(a.shows) - SHOWS.indexOf(b.shows));
+	const blocks = new Map<string, { shows: Set<Shows>; picked: Clause[] }>();
+	for (const p of picks) {
+		const clause = clauses[p.clause - 1]!;
+		if (isHeading(clause)) continue;
+		const block = blocks.get(blockOf(clause.key)) ?? { shows: new Set(), picked: [] };
+		block.shows.add(p.shows);
+		block.picked.push(clause);
+		blocks.set(blockOf(clause.key), block);
+	}
+	const passages = [...blocks].map(([key, { shows, picked }]): Passage => {
+		const lines = blockLines(key, picked, clauses);
+		const [first] = picked;
+		return {
+			...placeOf(picked.length === 1 ? first! : (byKey.get(key) ?? first!), byKey),
+			shows: SHOWS.filter((label) => shows.has(label)),
+			heading: byKey.get(provisionOf(key))?.text ?? "",
+			lines: lines.slice(0, MAX_LINES),
+			more: lines.slice(MAX_LINES).filter((l) => l !== GAP).length,
+			readWith: readWith(key, clauses, byKey).filter((place) => ![...blocks.keys()].some((k) => byKey.get(k)?.url === place.url)),
+		};
+	});
+	return passages.sort((a, b) => SHOWS.indexOf(a.shows[0]!) - SHOWS.indexOf(b.shows[0]!));
 }
 
 const CHOOSE_ARTICLES = `You help people find the parts of the EU AI Act that answer their question.
@@ -140,6 +191,7 @@ Pick the clauses that answer the question, by number. You write nothing else.
 
 - Pick the clause that states the rule, not one that only mentions the topic.
 - Pick the most exact clause: the point, not the whole list, when one point answers. If every point of a clause answers, pick the clause that holds them.
+- If another paragraph of the article limits or changes the clause, pick it too.
 - If that rule has its own exception, start date or fine among the clauses, pick those too.
 - Two or three clauses are usually enough. Never more than ${MAX_PICKS}.
 - Label each pick: rule (what must or must not be done), who (who it covers), meaning (what a word means), exception (a limit or an exception to the rule), when (the date it applies from), penalty (the fine).
@@ -199,7 +251,7 @@ async function headings(env: DeskAskEnv): Promise<{ document: string; list: { ke
 /** Every clause of the given articles and annexes, in the law's order. */
 async function clausesOf(document: string, articles: string[], env: DeskAskEnv): Promise<Clause[]> {
 	const { results } = await env.DESK_DB.prepare(
-		`SELECT key, locator, url, text, document_label FROM units WHERE document_id = ? AND ${PROVISION_SQL} IN (${articles.map(() => "?").join(",")}) ORDER BY rowid`,
+		`SELECT key, locator, url, text FROM units WHERE document_id = ? AND ${PROVISION_SQL} IN (${articles.map(() => "?").join(",")}) ORDER BY rowid`,
 	)
 		.bind(document, ...articles)
 		.all<Clause>();
@@ -208,11 +260,14 @@ async function clausesOf(document: string, articles: string[], env: DeskAskEnv):
 
 async function findPassages(question: string, env: DeskAskEnv, fetcher: typeof fetch): Promise<{ source: string; passages: Passage[] }> {
 	const { document, list } = await headings(env);
+	// While the engine reloads the law its rows are missing, and "not found" would be false.
+	const known = list.map((c) => provisionOf(c.key));
+	if (!ALWAYS.every((key) => known.includes(key)) || !known.some((key) => key.startsWith("anx-"))) throw new Error("law not loaded");
 	const source = list[0]?.document_label ?? "";
 	const contents = list.map((c) => `${provisionOf(c.key)}: ${c.text}`).join("\n");
 	const chosen = readArticles(
 		await askModel(CHOOSE_ARTICLES, `Articles and annexes:\n${contents}\n\nQuestion: ${JSON.stringify(question)}`, ARTICLES_REPLY, env, fetcher),
-		list.map((c) => provisionOf(c.key)),
+		known,
 	);
 	if (chosen.length === 0) return { source, passages: [] };
 	const clauses = await clausesOf(document, [...new Set([...chosen, ...ALWAYS])], env);
@@ -260,6 +315,7 @@ export async function handleDeskAsk(request: Request, env: DeskAskEnv, fetcher: 
 	const respond = (body: unknown, status: number) => new Response(JSON.stringify(body), { status, headers });
 
 	if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
+	if (request.headers.has("Origin") && !headers["Access-Control-Allow-Origin"]) return respond({ error: "not allowed" }, 403);
 	if (request.method !== "POST") return respond({ error: "method not allowed" }, 405);
 	const question = await readQuestion(request);
 	if (!question) return respond({ error: "bad question" }, 400);

@@ -49,8 +49,9 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 				<p class="desk-search__status" role="status"></p>
 				<div class="desk-ask__answer"></div>
 				<p class="desk-note desk-ask__note">
-					The AI picks and sorts the passages. It can pick the wrong one or miss one, so read the linked clause.
-					This is not legal advice. Your question is sent to Google's Gemini and is not saved by this site.
+					The AI picks and labels the passages. It can pick the wrong one or miss one, so read the whole linked
+					article. This is not legal advice. Your question is sent to Google's Gemini. This site does not save it,
+					but Google may keep it for a while, so leave out anything private.
 					<a class="desk-link" href="/desk/method/#ask">How it works</a>
 				</p>
 			</div>
@@ -59,16 +60,9 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 </PageLayout>
 
 <script>
-	type Item = { mark: string; text: string };
-	type Passage = Item & {
-		shows: string;
-		heading: string;
-		locator: string;
-		url: string;
-		lead: Item[];
-		items: (Item & { depth: number })[];
-		more: number;
-	};
+	type Place = { locator: string; url: string };
+	type Line = { mark: string; text: string; depth: number; dim: boolean };
+	type Passage = Place & { shows: string[]; heading: string; lines: Line[]; more: number; readWith: Place[] };
 
 	const LABELS: Record<string, string> = {
 		rule: "The rule",
@@ -81,9 +75,9 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 	const ERRORS: Record<string, string> = {
 		"bad question": "Please ask in 300 characters or fewer.",
 		"too fast": "That was several questions in a minute. Please wait a little and ask again.",
-		"daily limit": "Today's limit of questions is reached. Search still works, or try again tomorrow.",
+		"daily limit": "Today's limit of questions is reached. Please try again tomorrow.",
 	};
-	const UNAVAILABLE = "Asking is unavailable right now. Search still works.";
+	const UNAVAILABLE = "Asking is unavailable right now. Please try again later.";
 	const NOTHING = "The AI found no passage that answers this. The answer may not be in the AI Act.";
 
 	const root = document.querySelector<HTMLElement>(".desk-ask");
@@ -101,21 +95,28 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 			node.append(...children);
 			return node;
 		};
-		const withMark = ({ mark, text }: Item) => (mark ? `${mark} ${text}` : text);
+		const linkTo = ({ locator, url }: Place) => {
+			const a = el("a", "desk-link", locator) as HTMLAnchorElement;
+			const { pathname, hash } = new URL(url, location.origin);
+			a.href = pathname + hash;
+			return a;
+		};
+		const lineOf = ({ mark, text, depth, dim }: Line) => {
+			const line = el("p", dim ? "desk-ask__context" : "", mark ? `${mark} ${text}` : text);
+			line.style.paddingLeft = `${1.25 * depth}rem`;
+			return line;
+		};
 
 		const figure = (p: Passage) => {
-			const link = el("a", "desk-link", p.locator) as HTMLAnchorElement;
-			link.href = new URL(p.url, location.origin).pathname + new URL(p.url, location.origin).hash;
-			const caption = el("figcaption", "", el("span", "desk-question__label", LABELS[p.shows] ?? ""), link);
+			const label = el("span", "desk-question__label", p.shows.map((s) => LABELS[s] ?? "").join(" · "));
+			const caption = el("figcaption", "", label, " ", linkTo(p));
 			if (p.heading) caption.append(`, ${p.heading}`);
-			const quote = el("blockquote", "", ...p.lead.map((i) => el("p", "desk-ask__lead", withMark(i))), el("p", "", withMark(p)));
-			for (const i of p.items) {
-				const line = el("p", "", withMark(i));
-				line.style.paddingLeft = `${1.25 * i.depth}rem`;
-				quote.append(line);
+			const out = el("figure", "desk-question__quote", caption, el("blockquote", "", ...p.lines.map(lineOf)));
+			if (p.more) out.append(el("p", "desk-note", `${p.more} more lines in the full text.`));
+			if (p.readWith.length) {
+				const links = p.readWith.flatMap((place, i) => (i ? [", ", linkTo(place)] : [linkTo(place)]));
+				out.append(el("p", "desk-note desk-ask__with", "Read with ", ...links));
 			}
-			const out = el("figure", "desk-question__quote", caption, quote);
-			if (p.more) out.append(el("p", "desk-note", `${p.more} more in the full text.`));
 			return out;
 		};
 

@@ -1172,12 +1172,13 @@ h2.section__title { margin: 0; }
 
 /* Ask the law. */
 .desk-ask__examples { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; max-width: 65ch; margin: 0.75rem 0 0; padding: 0; list-style: none; }
-.desk-ask__example { padding: 0; border: 0; border-bottom: 1px dashed var(--color-rule); background: none; color: var(--color-muted); font: inherit; font-size: 0.8125rem; line-height: 1.6; text-align: left; cursor: pointer; }
+.desk-ask__example { padding: 0; border: 0; border-bottom: 1px dashed var(--color-muted); background: none; color: var(--color-muted); font: inherit; font-size: 0.8125rem; line-height: 1.6; text-align: left; cursor: pointer; }
 .desk-ask__example:hover { border-color: var(--color-accent); color: var(--color-accent); }
 .desk-ask__example:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
 .desk-ask .desk-search__status { margin: 1.5rem 0 1rem; }
 .desk-ask blockquote p { margin: 0.25rem 0 0; }
-.desk-ask__lead { color: var(--color-muted); }
+.desk-ask__context { color: var(--color-muted); }
+.desk-ask__with { font-size: 0.8125rem; }
 .desk-ask__note { max-width: 65ch; font-size: 0.8125rem; line-height: 1.65; }
 
 /* Overview: questions first, then the timeline. */
