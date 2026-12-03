@@ -119,9 +119,18 @@ describe("toPassages", () => {
 		];
 		expect(toPassages([pick(2, "rule")] as never, law)[0]!.readWith.map((p) => p.locator)).toEqual(["art-86/2", "art-86/4"]);
 	});
+	it("names the pick that holds every line shown, and else the whole block", () => {
+		const locators = (...keys: string[]) => passages(...keys.map((k) => [k, "rule"] as [string, string])).map((p) => p.locator);
+		expect(locators("art-113/s3")).toEqual(["Art. 113, third paragraph"]);
+		expect(locators("art-113/s3/a", "art-113/s3")).toEqual(["Art. 113, third paragraph"]);
+		expect(locators("art-113/s2", "art-113/s3/a")).toEqual(["Art. 113"]);
+		expect(locators("art-5/1/h/i", "art-5/1/h")).toEqual(["Art. 5(1)(h)"]);
+		expect(locators("art-5/1/b", "art-5/1/f")).toEqual(["Art. 5(1)"]);
+	});
 	it("never shows a date without the \"However\" that changes it", () => {
 		const [p] = passages(["art-113/s2", "when"]);
-		expect(p!.locator).toBe("Art. 113, second paragraph");
+		// The caption names the article: the lines below it are from two paragraphs.
+		expect(p!.locator).toBe("Art. 113");
 		expect(seen(p!)).toEqual(["<[…]>", "It shall apply from 2 August 2026.", "However:", "  (a) Chapter II from 2 February 2025;"]);
 	});
 	it("keeps an annex's opening line and section", () => {

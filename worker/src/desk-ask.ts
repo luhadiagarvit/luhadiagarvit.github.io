@@ -167,9 +167,11 @@ export function toPassages(picks: Pick[], clauses: Clause[]): Passage[] {
 	}
 	const passages = [...blocks].map(([key, { shows, picked }]): Passage => {
 		const lines = blockLines(key, picked, clauses);
-		const [first] = picked;
+		// Named after the pick that holds every line shown, and else after the whole block.
+		const inFull = lines.filter((l) => !l.dim).length;
+		const holder = picked.find((p) => clauses.filter((c) => isWithin(c.key, p.key)).length === inFull);
 		return {
-			...placeOf(picked.length === 1 ? first! : (byKey.get(key) ?? first!), byKey),
+			...placeOf(holder ?? byKey.get(key) ?? picked[0]!, byKey),
 			shows: SHOWS.filter((label) => shows.has(label)),
 			heading: byKey.get(provisionOf(key))?.text ?? "",
 			lines: lines.slice(0, MAX_LINES),
