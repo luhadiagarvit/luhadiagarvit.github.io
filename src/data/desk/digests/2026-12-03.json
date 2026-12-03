@@ -15991,320 +15991,139 @@
   "model": "gemini-4-hydrogen",
   "sentences": [
    {
-    "text": "In the AI Act, Art. 113, subpara. 3, point (c) and points (c)(i) and (c)(ii) replace the \"2 August 2027\" application date for Article 6(1) so that \"Chapter III, Sections 1, 2, and 3, with the exception of Article 6(5),\" apply from \"2 December 2027\" for Annex III high-risk systems and \"2 August 2028\" for Annex I high-risk systems, while Art. 113, subpara. 3, point (d) sets \"27 July 2026\" for Articles 102 to 110, Art. 111(4) sets a \"2 December 2026\" compliance deadline for synthetic-content systems placed on the market before \"2 August 2026\", and Art. 57(1) moves the deadline for national AI regulatory sandboxes from \"2 August 2026\" to \"2 August 2027\".",
+    "text": "Article 113 of the AI Act changes when high-risk rules apply, from \"2 August 2026\" to \"2 December 2027\" or \"2 August 2028\".",
     "citations": [
      {
-      "unit": "4a411e22575cef37",
-      "quote": "Article 6(1) and the corresponding obligations in this Regulation shall apply from 2 August 2027."
+      "unit": "52d74569c9c4e10c",
+      "quote": "2 August 2026"
      },
      {
-      "unit": "11383c3969f4f642",
-      "quote": "Chapter III, Sections 1, 2, and 3, with the exception of Article 6(5), shall apply from:"
+      "unit": "0c4f04474f3a885a",
+      "quote": "2 December 2027"
      },
      {
-      "unit": "3039ef26a03fdad4",
-      "quote": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III; and"
-     },
+      "unit": "0c4f04474f3a885a",
+      "quote": "2 August 2028"
+     }
+    ]
+   },
+   {
+    "text": "In Article 57, national AI regulatory sandboxes must be \"operational by 2 August 2027\" instead of \"2 August 2026\".",
+    "citations": [
      {
-      "unit": "ab2428c7af78fbe9",
-      "quote": "2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I;"
-     },
-     {
-      "unit": "a51ab5a0f703412a",
-      "quote": "Articles 102 to 110 shall apply from 27 July 2026."
-     },
-     {
-      "unit": "31c6e818e7ba9d08",
-      "quote": "that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026."
+      "unit": "403d872e2ac6c9a1",
+      "quote": "operational by 2 August 2027"
      },
      {
       "unit": "1f513b8880630300",
-      "quote": "which shall be operational by 2 August 2026."
-     },
-     {
-      "unit": "403d872e2ac6c9a1",
-      "quote": "which shall be operational by 2 August 2027."
+      "quote": "2 August 2026"
      }
     ]
    },
    {
-    "text": "Art. 5(1)(ba) and Art. 5(1)(bb), which apply from \"2 December 2026\" under Art. 113, subpara. 3, point (a), prohibit AI systems that generate or manipulate realistic intimate material of an identifiable natural person without \"freely-given, specific, informed, unambiguous and explicit consent\" or child sexual abuse material \"except where a 'without right' defence applies under national law\", with Art. 5(1a) and Art. 5(1b) setting the conditions for placing on the market, putting into service, use, and manipulation.",
+    "text": "Article 72 replaces a \"2 February 2026\" implementing act with post-market monitoring \"guidance, including a template,\" due \"by 2 September 2027\".",
     "citations": [
-     {
-      "unit": "ed8508065379515f",
-      "quote": "with the exception of Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b) which shall apply from 2 December 2026;"
-     },
-     {
-      "unit": "d9a4aeefc82b02ce",
-      "quote": "the placing on the market, the putting into service or the use of an AI system that generates or manipulates realistic images, videos, audio or similar material of an identifiable natural person's intimate parts, or of an identifiable natural person engaged in sexually explicit activities, without that person's freely-given, specific, informed, unambiguous and explicit consent for that generation or manipulation;"
-     },
-     {
-      "unit": "6fabc5ef77c81137",
-      "quote": "the placing on the market, the putting into service or the use of an AI system that generates or manipulates material or performance within the meaning of Article 2, points (c) and (e), of Directive 2011/93/EU, except where a 'without right' defence applies under national law;"
-     },
-     {
-      "unit": "a5fbae5699bdf072",
-      "quote": "the placing on the market or putting into service of an AI system that generates or manipulates the material or performance referred to in paragraph 1, first subparagraph, point (ba) or (bb) is only prohibited where:"
-     },
-     {
-      "unit": "78e15c5ad1e7aaf9",
-      "quote": "the use of an AI system that generates or manipulates the material or performance referred to in paragraph 1, first subparagraph, points (ba) and (bb) is only prohibited where the deployer uses the system for the purpose of generating or manipulating such material or performance."
-     },
-     {
-      "unit": "2d9dd4b9415e279a",
-      "quote": "an AI system that manipulates material in a way that does not increase the exposure of any depicted intimate parts or alter the nature of any depicted sexually explicit activities shall not constitute manipulation."
-     }
-    ]
-   },
-   {
-    "text": "Art. 4(1) replaces the obligation in Art. 4, subpara. 1 to \"ensure, to their best extent, a sufficient level of AI literacy\" with an obligation to \"take measures to support the development of AI literacy\" that \"does not require providers or deployers to guarantee any specific level of AI literacy of any individual\", while Art. 4(2) and Art. 4(3) add support duties for the Commission, Member States, and the Board, and Art. 4a(1) and Art. 4a(2) relocate the special-category personal data rules from Art. 10(5) and extend them to \"Providers and deployers of other AI systems and models and deployers of high-risk AI systems\" where \"strictly necessary to ensure bias detection and correction\".",
-    "citations": [
-     {
-      "unit": "f8eac44347154345",
-      "quote": "Providers and deployers of AI systems shall take measures to ensure, to their best extent, a sufficient level of AI literacy"
-     },
-     {
-      "unit": "a40c7f11725ef927",
-      "quote": "Providers and deployers of AI systems shall take measures to support the development of AI literacy"
-     },
-     {
-      "unit": "a40c7f11725ef927",
-      "quote": "This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual."
-     },
-     {
-      "unit": "2d494df50a68e95a",
-      "quote": "The Commission and the Member States shall support and facilitate the efforts of providers and deployers of AI systems, in particular SMEs, in fulfilling their obligation under paragraph 1 of this Article."
-     },
-     {
-      "unit": "6a11932f9961437d",
-      "quote": "The Board shall adopt recommendations, taking into account European competence frameworks, to support the Commission and Member States in the promotion of AI literacy required under paragraph 1, including by setting out common objectives."
-     },
-     {
-      "unit": "acb2110079ff4169",
-      "quote": "To the extent that it is strictly necessary for the purpose of ensuring bias detection and correction in relation to the high-risk AI systems in accordance with paragraph (2), points (f) and (g) of this Article, the providers of such systems may exceptionally process special categories of personal data"
-     },
-     {
-      "unit": "8156a1e83f075bb0",
-      "quote": "To the extent strictly necessary to ensure bias detection and correction in relation to high-risk AI systems in accordance with Article 10(2), points (f) and (g), of this Regulation, providers of such systems may exceptionally process special categories of personal data"
-     },
-     {
-      "unit": "e4b5d54a7bfa4f91",
-      "quote": "Providers and deployers of other AI systems and models and deployers of high-risk AI systems may exceptionally process special categories of personal data to the extent that:"
-     },
-     {
-      "unit": "dc606a8a77767bcd",
-      "quote": "such processing is strictly necessary to ensure bias detection and correction"
-     }
-    ]
-   },
-   {
-    "text": "Art. 3, subpara. 1, point (14) and Art. 6(1a), Art. 6(1b), and Art. 6(1c) set out rules on when AI systems qualify as \"safety components\" and exclude products undergoing third-party conformity assessment \"solely due to risks other than risks to health and safety\", Art. 2(13), Art. 2(13)(a), and Art. 2(13), subpara. 2 provide for delegated acts by \"2 August 2027\" limiting requirements in Articles 9 to 15 and 17 to 25 where Section A of Annex I offers an \"equivalent or higher level of protection\", Art. 43(3), subpara. 2 requires Section A notified bodies to apply for designation \"by 28 January 2028\", and Art. 1, point (41)(a) and point (41)(b) of the Digital Omnibus remove machinery from Section A of Annex I and add it to Section B.",
-    "citations": [
-     {
-      "unit": "0fad6dbfb7838101",
-      "quote": "a component fulfils a safety function where its intended purpose is to prevent or mitigate risks to health and safety of persons or property;"
-     },
-     {
-      "unit": "660e0e91c2fe1301",
-      "quote": "AI systems that are solely used for non-safety related aspects of user assistance, performance optimisation, service efficiency, automation or convenience or quality control shall not qualify as safety components."
-     },
-     {
-      "unit": "3a50354a01cca380",
-      "quote": "AI systems the failure or malfunctioning of which would endanger health and safety shall qualify as safety components."
-     },
-     {
-      "unit": "e465a9d54072f56b",
-      "quote": "A product that is required to undergo a third-party conformity assessment solely due to risks other than risks to health and safety, in particular risks relating to the distribution of radio spectrum or electromagnetic interference that do not affect health and safety, shall not be considered as fulfilling the condition in paragraph 1, point (b)."
-     },
-     {
-      "unit": "9938892bb7159581",
-      "quote": "For high-risk AI systems referred to in Article 6(1), the application of specific requirements or obligations laid down in Articles 9 to 15 and 17 to 25 may be limited"
-     },
-     {
-      "unit": "b1a49bdaf921186b",
-      "quote": "providing an equivalent or higher level of protection of health, safety or fundamental rights"
-     },
-     {
-      "unit": "ee02b314dc8cda05",
-      "quote": "By 2 August 2027, the Commission shall adopt delegated acts in accordance with Article 97"
-     },
-     {
-      "unit": "277234b8909b46c6",
-      "quote": "shall apply for designation in accordance with Section 4 of this Chapter by 28 January 2028."
-     },
-     {
-      "unit": "cd85634d44a82a2f",
-      "quote": "in Section A, point 1 is deleted;"
-     },
-     {
-      "unit": "6a91659081ca9d74",
-      "quote": "in Section B, the following point is added: '21. Regulation (EU) 2023/1230 of the European Parliament and of the Council of 14 June 2023 on machinery"
-     }
-    ]
-   },
-   {
-    "text": "Art. 57(3a) allows the AI Office to establish \"an AI regulatory sandbox at Union level for AI systems covered by Article 75(1)\" with \"priority access to SMEs, including start-ups, and SMCs\", Art. 58(1) and Art. 58(1)(d) add \"governance\" to sandbox implementing acts, Art. 60(1) and Art. 60(2) extend real-world testing outside sandboxes to systems \"covered by Union harmonisation legislation listed in Section A of Annex I\", Art. 60a(1) and Art. 60a(2) enable Member States to adopt \"frameworks for real-world testing\" for Section B Annex I products, and Art. 28(8), Art. 30(2), and Annex XIV introduce a \"unified assessment procedure\" and a list of codes for notified body notifications.",
-    "citations": [
-     {
-      "unit": "518c07e66df3ac3e",
-      "quote": "The AI Office may establish an AI regulatory sandbox at Union level for AI systems covered by Article 75(1)."
-     },
-     {
-      "unit": "518c07e66df3ac3e",
-      "quote": "shall provide priority access to SMEs, including start-ups, and SMCs."
-     },
-     {
-      "unit": "7aa4ade3ba358bd3",
-      "quote": "specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes."
-     },
-     {
-      "unit": "5a72f779e19a37e4",
-      "quote": "the detailed rules applicable to the governance of AI regulatory sandboxes covered pursuant to Article 57"
-     },
-     {
-      "unit": "6e40b7b650fa47d6",
-      "quote": "high-risk AI systems listed in Annex III or covered by Union harmonisation legislation listed in Section A of Annex I"
-     },
-     {
-      "unit": "4d2079b16f9d63d9",
-      "quote": "high-risk AI systems referred to in Annex III or covered by Union harmonisation legislation listed in Section A of Annex I"
-     },
-     {
-      "unit": "e9220a613d635d16",
-      "quote": "Member States may allow, in accordance with this Article, the testing of high-risk AI systems in real world conditions outside AI regulatory sandboxes by providers or prospective providers of AI enabled products covered by the Union harmonisation legislation listed in Section B of Annex I"
-     },
-     {
-      "unit": "1da5a29f65872694",
-      "quote": "Member States that choose to allow testing as referred to in paragraph 1 shall, individually or jointly, adopt frameworks for real-world testing."
-     },
-     {
-      "unit": "c48fd3ee1642f3d3",
-      "quote": "submit a single application and undergoes a unified assessment procedure"
-     },
-     {
-      "unit": "2adcee6580153dfb",
-      "quote": "based on the list of codes, categories, and corresponding types of AI systems referred to in Annex XIV"
-     },
-     {
-      "unit": "d409037630d7275e",
-      "quote": "The list of codes, categories and corresponding types of AI systems for the purpose of the notification procedure referred to in Article 30 specifying the scope of the designation as notified bodies"
-     }
-    ]
-   },
-   {
-    "text": "Art. 75(1), Art. 75(1)(a), and Art. 75(1)(b) make the AI Office \"exclusively competent for the supervision and enforcement\" of AI systems based on general-purpose AI models developed by the same provider or undertaking (subject to listed exceptions) and systems constituting or integrated into very large online platforms or search engines, Art. 75(1a), Art. 75(1e), Art. 75a, Art. 75b, Art. 75c, and Art. 75d specify its serious-incident, third-party conformity assessment, investigatory, inspection, commitment, fine, periodic penalty payment (\"5 % of the average daily income or worldwide annual turnover\"), and defence-right procedures, and Art. 77(1), Art. 77(1a), and Art. 77(1b) provide for fundamental rights authorities to request documentation \"from the relevant market surveillance authority\" in \"accessible language and machine-readable format by electronic means\".",
-    "citations": [
-     {
-      "unit": "8eed1e404e5faca4",
-      "quote": "The AI Office shall be exclusively competent for the supervision and enforcement of the obligations under this Regulation in relation to the following AI systems:"
-     },
-     {
-      "unit": "b851848e1579a921",
-      "quote": "AI systems based on general-purpose AI models where the model and the system are developed by the same provider, or by providers forming part of the same undertaking as that provider, with the exception of:"
-     },
-     {
-      "unit": "00dd6ce509b9074a",
-      "quote": "AI systems that constitute or that are integrated into a very large online platform or very large online search engine"
-     },
-     {
-      "unit": "d38804fd4e39dd66",
-      "quote": "shall report any serious incidents to the AI Office."
-     },
-     {
-      "unit": "2615422da3aa8917",
-      "quote": "The AI Office shall be responsible for conformity assessments and tests of AI systems referred to in paragraph 1 of this Article that are classified as high-risk and subject to a third-party conformity assessment"
-     },
-     {
-      "unit": "486e1efa89e6fe99",
-      "quote": "Supervisory and enforcement powers of the AI Office"
-     },
-     {
-      "unit": "9d31e6582d4187ce",
-      "quote": "Commitments"
-     },
-     {
-      "unit": "fa61c25fb805321a",
-      "quote": "Non-compliance, fines and periodic penalty payments"
-     },
-     {
-      "unit": "8913947f547fe442",
-      "quote": "shall not exceed 5 % of the average daily income or worldwide annual turnover in the preceding financial year per day"
-     },
-     {
-      "unit": "34238e43b859d7c1",
-      "quote": "Safeguards and further specification"
-     },
-     {
-      "unit": "fec5e632a27fc9fe",
-      "quote": "The rights of defence and of access to the file of operators falling within the scope of Article 75(1) shall be fully respected in proceedings."
-     },
-     {
-      "unit": "8229eaa2f6608b40",
-      "quote": "request and access any information or documentation created or maintained from the relevant market surveillance authority pursuant to this Regulation in accessible language and machine-readable format by electronic means"
-     },
-     {
-      "unit": "6ccf92de65a2f55c",
-      "quote": "the market surveillance authority shall grant the relevant public authority or body referred to in paragraph 1 access to such information or documentation"
-     },
-     {
-      "unit": "8d6aa5b51d6ac965",
-      "quote": "shall cooperate closely and provide each other with the mutual assistance necessary"
-     }
-    ]
-   },
-   {
-    "text": "Art. 50(7) and Art. 56(6) remove the Commission's power to approve codes of practice by implementing act, Art. 72(3) replaces the implementing act due by \"2 February 2026\" with \"guidance, including a template, on the post-market monitoring plan by 2 September 2027\", Art. 27(4) allows deployers to \"include cross-references to the relevant sections\" of a data protection impact assessment, Art. 96(1)(g) requires guidelines on complementarity and proportionality by \"1 August 2027\", and Art. 2, subpara. 1, point (1) and Art. 3, subpara. 1, point (1) of the Digital Omnibus require high-risk AI requirements to be \"taken into account\" in civil aviation acts and added as \"health and safety requirements\" to machinery Annex III by \"2 August 2028\".",
-    "citations": [
-     {
-      "unit": "a8e33905d9234b26",
-      "quote": "The Commission may adopt implementing acts to approve those codes of practice"
-     },
-     {
-      "unit": "c6edc2d2a81ad066",
-      "quote": "assess whether adherence to those codes of practice is adequate to ensure compliance with the obligations laid down in paragraphs 2 and 4 of this Article"
-     },
-     {
-      "unit": "2146e5a22c9208bf",
-      "quote": "The Commission may, by way of an implementing act, approve a code of practice and give it a general validity within the Union."
-     },
-     {
-      "unit": "e13876a3a312ad1f",
-      "quote": "The Commission shall publish its assessment of the adequacy of the codes of practice."
-     },
      {
       "unit": "02b8950ccbf7f43f",
-      "quote": "The Commission shall adopt an implementing act laying down detailed provisions establishing a template for the post-market monitoring plan and the list of elements to be included in the plan by 2 February 2026."
+      "quote": "2 February 2026"
      },
      {
       "unit": "d8642b5a945f29f6",
-      "quote": "The Commission, taking utmost account of the opinion of the Board, shall adopt guidance, including a template, on the post-market monitoring plan by 2 September 2027."
+      "quote": "guidance, including a template,"
      },
      {
-      "unit": "59d49664f40d2c6e",
-      "quote": "include cross-references to the relevant sections of that data protection impact assessment or include relevant parts thereof in the fundamental rights impact assessment."
+      "unit": "d8642b5a945f29f6",
+      "quote": "by 2 September 2027"
+     }
+    ]
+   },
+   {
+    "text": "Article 111 gives providers of \"generative AI systems\" marketed \"before 2 August 2026\" until \"2 December 2026\" to meet \"marking obligations\".",
+    "citations": [
+     {
+      "unit": "fd91ee39a7236854",
+      "quote": "generative AI systems"
      },
      {
-      "unit": "f417407cc48d3617",
-      "quote": "such guidelines shall be published by 1 August 2027."
+      "unit": "31c6e818e7ba9d08",
+      "quote": "before 2 August 2026"
      },
      {
-      "unit": "39b348644972b8ea",
-      "quote": "the requirements set out in Chapter III, Section 2, of that Regulation shall be taken into account."
+      "unit": "31c6e818e7ba9d08",
+      "quote": "2 December 2026"
      },
      {
-      "unit": "59a636adcf349210",
-      "quote": "The Commission shall adopt delegated acts in accordance with Article 47 of this Regulation to amend Annex III to this Regulation by adding health and safety requirements"
+      "unit": "fd91ee39a7236854",
+      "quote": "marking obligations"
+     }
+    ]
+   },
+   {
+    "text": "Article 5 now prohibits AI systems that generate or manipulate \"non-consensual intimate material\" or \"child sexual abuse material\".",
+    "citations": [
+     {
+      "unit": "eb05f7a1e60063ba",
+      "quote": "non-consensual intimate material"
      },
      {
-      "unit": "59a636adcf349210",
-      "quote": "Those delegated acts shall apply by 2 August 2028."
+      "unit": "eb05f7a1e60063ba",
+      "quote": "child sexual abuse material"
+     },
+     {
+      "unit": "d9a4aeefc82b02ce",
+      "quote": "an AI system that generates or manipulates realistic images, videos, audio"
+     }
+    ]
+   },
+   {
+    "text": "Under Article 4, providers and deployers must \"support the development of AI literacy\" among staff, rather than ensure \"a sufficient level\".",
+    "citations": [
+     {
+      "unit": "a40c7f11725ef927",
+      "quote": "support the development of AI literacy"
+     },
+     {
+      "unit": "f8eac44347154345",
+      "quote": "a sufficient level"
+     }
+    ]
+   },
+   {
+    "text": "New Article 4a extends permission to process \"special categories of personal data\" for \"bias detection and correction\" to other AI providers and deployers.",
+    "citations": [
+     {
+      "unit": "e4b5d54a7bfa4f91",
+      "quote": "special categories of personal data"
+     },
+     {
+      "unit": "dc606a8a77767bcd",
+      "quote": "bias detection and correction"
+     },
+     {
+      "unit": "99d62eca058cdd0a",
+      "quote": "providers and deployers of other AI systems and models and deployers of high-risk AI systems"
+     }
+    ]
+   },
+   {
+    "text": "Article 75 adds AI systems in a \"very large online platform or very large online search engine\" to the AI Office's \"exclusive competence\".",
+    "citations": [
+     {
+      "unit": "00dd6ce509b9074a",
+      "quote": "very large online platform or very large online search engine"
+     },
+     {
+      "unit": "fdb398d26af2d304",
+      "quote": "exclusive competence"
+     },
+     {
+      "unit": "8eed1e404e5faca4",
+      "quote": "The AI Office shall be exclusively competent"
      }
     ]
    }
   ],
-  "withheld": {
-   "quote-mismatch": 1
-  }
+  "withheld": {}
  },
  "coverage_gaps": [
   {
@@ -16313,8 +16132,8 @@
   }
  ],
  "manifest": {
-  "generated": "2026-12-03T20:19:35.716307Z",
-  "code_rev": "296ba5ad00457147b06dfdd7f9b0756f248a9cc0",
+  "generated": "2026-12-03T20:46:40.664728Z",
+  "code_rev": "d188d2ece508b22354bcd0c6ee4982d3cf729682",
   "documents": {
    "52021PC0206": "e0e76ebf23c9d5fe28e2445e4269fbe0d9a2d0dfe905633699036d5dfd9a5f8b",
    "ST-15698-2022-INIT": "338ab4d8a3c1e1288469787e87d8d3662ffb0054d1a6e756b4f90d37dd2eaa68",
