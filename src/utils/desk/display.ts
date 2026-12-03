@@ -2,6 +2,7 @@
 // Presentation only; they never change the data or the quoted text.
 import { getUnit, getUnits } from "./data";
 import { formatDate } from "./dates";
+import { lawName } from "./law-name";
 import type { DiffOp, PairChange, Provision, Unit } from "./types";
 
 const KIND_WORD: Record<string, string> = { art: "Article", anx: "Annex", rct: "Recital" };
@@ -151,19 +152,7 @@ export function foldRuns(pairs: PairChange[], context = 1, minFold = 4): PairRun
 /** Heading class for a heading level, so sizes step down h1 > h2 > h3 > h4. */
 export const headingClass = (level: number): string => `desk-h${Math.min(Math.max(level, 1), 5)}`;
 
-const ORDINALS = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"];
-
-/**
- * "Art. 113, subpara. 3, point (a)" -> "Art. 113, third paragraph, point (a)", as the law says it.
- * An article with one paragraph is just "Art. 3, point (4)".
- */
+/** A unit's place as the law names it. */
 export function lawLocator(unit: Pick<Unit, "locator" | "key" | "document_id">): string {
-	return unit.locator.replace(/^(Art\. [^,]+), subpara\. (\d+)/, (all, art: string, n: string) => {
-		const base = unit.key.slice(0, unit.key.lastIndexOf(`/s${n}`));
-		const only = !getUnits(unit.document_id).some((u) => u.key === `${base}/s2`);
-		const inNumbered = art.includes("(");
-		if (n === "1" && only) return art;
-		const word = ORDINALS[Number(n) - 1];
-		return word ? `${art}, ${word} ${inNumbered ? "subparagraph" : "paragraph"}` : all;
-	});
+	return lawName(unit.locator, unit.key, (key) => getUnits(unit.document_id).some((u) => u.key === key));
 }

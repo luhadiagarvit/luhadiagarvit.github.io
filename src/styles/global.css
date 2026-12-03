@@ -1169,6 +1169,17 @@ h2.section__title { margin: 0; }
 .desk-find .desk-search__input { min-width: 0; }
 .desk-crumbs__search { margin-left: auto; }
 
+/* Ask the law. */
+.desk-ask__examples { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; max-width: 65ch; margin: 0.75rem 0 0; padding: 0; list-style: none; }
+.desk-ask__example { padding: 0; border: 0; border-bottom: 1px dashed var(--color-rule); background: none; color: var(--color-muted); font: inherit; font-size: 0.8125rem; line-height: 1.6; text-align: left; cursor: pointer; }
+.desk-ask__example:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.desk-ask__example:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
+.desk-ask .desk-search__status { margin: 1.5rem 0 1rem; }
+.desk-ask blockquote p, .desk-ask blockquote ul { margin: 0.25rem 0 0; }
+.desk-ask blockquote ul { padding-left: 1.25rem; list-style: none; }
+.desk-ask__lead { color: var(--color-muted); }
+.desk-ask__note { max-width: 65ch; font-size: 0.8125rem; line-height: 1.65; }
+
 /* Overview: questions first, then the timeline. */
 .desk-section { margin-top: 56px; }
 .desk-section:first-of-type { margin-top: 40px; }
@@ -1192,6 +1203,7 @@ h2.section__title { margin: 0; }
 .desk-question__label { margin-right: 0.5rem; font-weight: 600; color: var(--color-global-text); }
 .desk-question__quote blockquote { max-width: 75ch; margin: 0; font-size: 0.875rem; line-height: 1.7; overflow-wrap: break-word; }
 .desk-question__more { margin: 0; }
+.desk-questions__ask { margin: 1rem 0 0; }
 .desk-questions > .desk-note { margin-top: 0.75rem; font-size: 0.8125rem; }
 .desk-timeline__list { margin: 0; padding: 0; list-style: none; }
 .desk-timeline__item { display: grid; grid-template-columns: 9.5rem 14px 1fr auto; gap: 0 1rem; align-items: baseline; padding: 11px 0; border-bottom: 1px dashed var(--color-rule); }

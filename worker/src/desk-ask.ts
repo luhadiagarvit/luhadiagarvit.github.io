@@ -1,5 +1,6 @@
 // Ask a question, get passages of the AI Act. A model picks articles from the law's headings, then
 // clauses by number. It writes nothing that reaches the page: every word shown comes from D1.
+import { lawName } from "../../src/utils/desk/law-name";
 import { deskCorsHeaders } from "./desk-search";
 
 export interface DeskAskEnv {
@@ -59,6 +60,11 @@ const markOf = (key: string) => {
 	return /^s\d+$/.test(last) ? "" : `(${last})`;
 };
 
+/** The clause's place as the law names it. An annex's own numbers are in its text ("4. Employment"). */
+function placeOf(c: Clause, byKey: Map<string, Clause>): string {
+	return c.key.startsWith("anx-") ? c.locator.split(",")[0]! : lawName(c.locator, c.key, (key) => byKey.has(key));
+}
+
 /** The model's reply as article ids. Throws when it is not the agreed shape; drops ids the law does not have. */
 export function readArticles(raw: string, known: string[]): string[] {
 	const { articles } = JSON.parse(raw) as { articles?: unknown };
@@ -98,7 +104,7 @@ export function toPassages(picks: Pick[], clauses: Clause[]): Passage[] {
 			return {
 				shows,
 				heading: byKey.get(provisionOf(clause.key))?.text ?? "",
-				locator: clause.locator,
+				locator: placeOf(clause, byKey),
 				url: clause.url,
 				lead,
 				mark: markOf(clause.key),

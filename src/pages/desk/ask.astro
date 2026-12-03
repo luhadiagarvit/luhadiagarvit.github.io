@@ -1,0 +1,149 @@
+---
+import PageLayout from "@/layouts/Base.astro";
+
+// The offline copy has no server to ask.
+const offline = process.env.DESK_FROZEN === "1";
+const examples = [
+	"When do the rules for high-risk AI start?",
+	"Can my boss use AI to read my emotions?",
+	"Do deepfakes need a label?",
+];
+const meta = { title: "Ask the law", description: "Ask about the EU AI Act and get the passages that answer, word for word." };
+---
+
+<PageLayout meta={meta}>
+	<nav class="desk-crumbs" aria-label="Breadcrumb">
+		<ol>
+			<li><a class="desk-link" href="/desk/">Desk</a></li>
+			<li class="desk-crumbs__search"><a class="desk-link" href="/desk/search/">Search</a></li>
+		</ol>
+	</nav>
+	<h1 class="desk-h1">Ask the law</h1>
+	<p class="desk-lede">
+		Ask about the EU AI Act in your own words. An AI finds the passages that answer. Every word you get back is
+		the law's own.
+	</p>
+	{
+		offline ? (
+			<p class="desk-note">
+				Asking needs the live site: <a class="desk-link" href="https://luhadiagarvit.me/desk/ask/">luhadiagarvit.me/desk/ask</a>.
+			</p>
+		) : (
+			<div class="desk-ask desk-page-end">
+				<form class="desk-find">
+					<label class="sr-only" for="desk-ask">Your question</label>
+					<input class="desk-search__input" id="desk-ask" type="text" maxlength="300" placeholder="ask about the EU AI Act" autocomplete="off" required />
+					<button class="desk-find__go" type="submit">ask</button>
+				</form>
+				<ul class="desk-ask__examples" aria-label="Questions to try">
+					{examples.map((q) => <li><button type="button" class="desk-ask__example">{q}</button></li>)}
+				</ul>
+				<noscript>
+					<style is:inline>
+						.desk-ask > :not(noscript) {
+							display: none;
+						}
+					</style>
+					<p class="desk-note">Asking needs JavaScript. You can still <a class="desk-link" href="/desk/">read the answers on the Desk page</a>.</p>
+				</noscript>
+				<p class="desk-search__status" role="status"></p>
+				<div class="desk-ask__answer"></div>
+				<p class="desk-note desk-ask__note">
+					The AI picks and sorts the passages. It can pick the wrong one or miss one, so read the linked clause.
+					This is not legal advice. Your question is sent to Google's Gemini and is not saved by this site.
+					<a class="desk-link" href="/desk/method/#ask">How it works</a>
+				</p>
+			</div>
+		)
+	}
+</PageLayout>
+
+<script>
+	type Item = { mark: string; text: string };
+	type Passage = Item & { shows: string; heading: string; locator: string; url: string; lead: string[]; items: Item[]; more: number };
+
+	const LABELS: Record<string, string> = {
+		rule: "The rule",
+		who: "Who it covers",
+		meaning: "What the word means",
+		exception: "Exception",
+		when: "When it applies",
+		penalty: "Fines",
+	};
+	const ERRORS: Record<string, string> = {
+		"bad question": "Please ask in 300 characters or fewer.",
+		"too fast": "That was several questions in a minute. Please wait a little and ask again.",
+		"daily limit": "Today's limit of questions is reached. Search still works, or try again tomorrow.",
+	};
+	const UNAVAILABLE = "Asking is unavailable right now. Search still works.";
+	const NOTHING = "The AI found no passage that answers this. The answer may not be in the AI Act.";
+
+	const root = document.querySelector<HTMLElement>(".desk-ask");
+	if (root) {
+		const form = root.querySelector("form")!;
+		const input = root.querySelector("input")!;
+		const status = root.querySelector<HTMLElement>(".desk-search__status")!;
+		const answer = root.querySelector<HTMLElement>(".desk-ask__answer")!;
+		const endpoint = import.meta.env.DEV ? "https://luhadiagarvit.me/api/desk/ask" : "/api/desk/ask";
+		let current: AbortController | undefined;
+
+		const el = (tag: string, className: string, ...children: (Node | string)[]) => {
+			const node = document.createElement(tag);
+			if (className) node.className = className;
+			node.append(...children);
+			return node;
+		};
+		const withMark = ({ mark, text }: Item) => (mark ? `${mark} ${text}` : text);
+
+		const figure = (p: Passage) => {
+			const link = el("a", "desk-link", p.locator) as HTMLAnchorElement;
+			link.href = new URL(p.url, location.origin).pathname + new URL(p.url, location.origin).hash;
+			const caption = el("figcaption", "", el("span", "desk-question__label", LABELS[p.shows] ?? ""), link);
+			if (p.heading) caption.append(`, ${p.heading}`);
+			const quote = el("blockquote", "", ...p.lead.map((t) => el("p", "desk-ask__lead", t)), el("p", "", withMark(p)));
+			if (p.items.length) quote.append(el("ul", "", ...p.items.map((i) => el("li", "", withMark(i)))));
+			const out = el("figure", "desk-question__quote", caption, quote);
+			if (p.more) out.append(el("p", "desk-note", `${p.more} more in the full text.`));
+			return out;
+		};
+
+		const ask = async (question: string) => {
+			current?.abort();
+			const mine = new AbortController();
+			current = mine;
+			answer.replaceChildren();
+			status.textContent = "Reading the law…";
+			try {
+				const res = await fetch(endpoint, {
+					method: "POST",
+					headers: { "Content-Type": "application/json" },
+					body: JSON.stringify({ question }),
+					signal: mine.signal,
+				});
+				const body = (await res.json()) as { source?: string; passages?: Passage[]; error?: string };
+				const passages = body.passages;
+				if (!passages) {
+					status.textContent = ERRORS[body.error ?? ""] ?? UNAVAILABLE;
+					return;
+				}
+				status.textContent =
+					passages.length === 0 ? NOTHING : `${passages.length === 1 ? "1 passage" : `${passages.length} passages`} from the ${body.source}.`;
+				answer.replaceChildren(...passages.map(figure));
+			} catch (e) {
+				if ((e as Error).name !== "AbortError") status.textContent = UNAVAILABLE;
+			}
+		};
+
+		form.addEventListener("submit", (e) => {
+			e.preventDefault();
+			const question = input.value.trim();
+			if (question) ask(question);
+		});
+		root.querySelectorAll<HTMLButtonElement>(".desk-ask__example").forEach((b) =>
+			b.addEventListener("click", () => {
+				input.value = b.textContent ?? "";
+				form.requestSubmit();
+			}),
+		);
+	}
+</script>

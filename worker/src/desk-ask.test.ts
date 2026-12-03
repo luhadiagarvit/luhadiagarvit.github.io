@@ -46,6 +46,7 @@ const CLAUSES = [
 	clause("art-5/2", "First paragraph.", "Art. 5(2)"),
 	clause("art-5/2/s2", "Second part.", "Art. 5(2), subpara. 2"),
 	clause("art-113", "Entry into force and application", "Art. 113"),
+	clause("art-113/s1", "It shall enter into force.", "Art. 113, subpara. 1"),
 	clause("art-113/s2", "It shall apply from 2 August 2026.", "Art. 113, subpara. 2"),
 ];
 const n = (key: string) => CLAUSES.findIndex((c) => c.key === key) + 1;
@@ -78,6 +79,14 @@ describe("toPassages", () => {
 		const [p] = toPassages([pick(2, "meaning")] as never, long);
 		expect(p.items).toHaveLength(12);
 		expect(p.more).toBe(3);
+	});
+	it("names the place as the law does", () => {
+		const one = [clause("art-85", "Complaints", "Art. 85"), clause("art-85/s1", "Anyone may complain.", "Art. 85, subpara. 1")];
+		const annex = [clause("anx-iii", "High-risk", "Annex III"), clause("anx-iii/s5", "4. Employment:", "Annex III, subpara. 5"), clause("anx-iii/s5/a", "hiring;", "Annex III, subpara. 5, point (a)")];
+		expect(toPassages([pick(n("art-113/s2"), "when")] as never, CLAUSES)[0]!.locator).toBe("Art. 113, second paragraph");
+		expect(toPassages([pick(2, "rule")] as never, one)[0]!.locator).toBe("Art. 85");
+		// The annex's own numbers are in its text: "4. Employment", then "(a)".
+		expect(toPassages([pick(3, "rule")] as never, annex)[0]).toMatchObject({ locator: "Annex III", lead: ["4. Employment:"], mark: "(a)" });
 	});
 	it("uses no letter for an unlettered paragraph and no lead-in that does not introduce it", () => {
 		const [p] = toPassages([pick(n("art-5/2/s2"), "rule")] as never, CLAUSES);

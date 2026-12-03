@@ -54,6 +54,17 @@ const meta = { title: "Desk method", description: "How Desk compares texts and c
 			separate AI review found six of them wrong or misleading, so no summary is published yet.
 		</p>
 
+		<h2 class="desk-h2" id="ask">Ask the law</h2>
+		<p>
+			A question goes to a Google Gemini model twice. First it picks articles from the law's own headings. Then it
+			picks clauses inside those articles, and may add the article on dates and the article on fines. It answers
+			only with article names, clause numbers and a label such as "exception".
+		</p>
+		<p>
+			The words on the page come from the stored text of the law, so the model cannot change or invent one. It can
+			still pick the wrong clause, miss one, or label it badly. Questions are not saved here.
+		</p>
+
 		<h2 class="desk-h2">The questions on the front page</h2>
 		<p>
 			An AI model drafted the short answers, and a separate AI review checked them against the law. No lawyer has
