@@ -1166,6 +1166,7 @@ h2.section__title { margin: 0; }
 .desk-find__go { padding: 0 0.875rem; border: 1px solid var(--color-accent-2); border-radius: 2px; background: var(--color-accent-2); color: var(--color-global-bg); font: inherit; font-size: 0.8125rem; cursor: pointer; }
 .desk-find__go:hover { border-color: var(--color-accent); background: var(--color-accent); }
 .desk-find__go:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
+.desk-find .desk-search__input { min-width: 0; }
 .desk-crumbs__search { margin-left: auto; }
 
 /* Overview: questions first, then the timeline. */
@@ -1272,6 +1273,7 @@ h2.section__title { margin: 0; }
 	.desk-timeline__box { grid-column: 1; grid-row: 1; }
 	.desk-timeline__state { grid-column: 3; grid-row: 1; }
 	.desk-timeline__body { grid-column: 2 / -1; }
+	.desk-timeline__src { white-space: normal; }
 	.desk-h1 { font-size: 1.375rem; }
 	.desk-pair, .desk-unit { margin-left: calc(var(--desk-depth, 0) * 0.75rem); padding-left: 0.75rem; }
 	.desk-fold > summary { margin-left: calc(0.75rem + 2px); }
