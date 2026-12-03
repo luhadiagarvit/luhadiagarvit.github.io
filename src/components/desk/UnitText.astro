@@ -3,6 +3,7 @@ import { documentById, edgesOfUnit, getUnit, unitHref } from "@/utils/desk/data"
 import { DELETED_LABEL, isPlaceholder, pointDepth } from "@/utils/desk/display";
 import type { Unit } from "@/utils/desk/types";
 import Cite from "./Cite.astro";
+import CopySource from "./CopySource.astro";
 
 interface Props {
 	unit: Unit;
@@ -22,16 +23,18 @@ const heading = unit.kind === "article" || unit.kind === "annex";
 <div
 	class:list={["desk-unit", { "desk-unit--heading": heading }]}
 	id={`u-${unit.id}`}
+	data-passage
 	style={depth > 0 ? `--desk-depth: ${depth}` : undefined}
 >
 	<Cite unit={unit} source={false} />
 	{
 		unit.text.trim() !== "" && (
-			<p class="desk-unit__text">
+			<p class="desk-unit__text" data-passage-text>
 				{isPlaceholder(unit.text) ? <span class="desk-deleted">{DELETED_LABEL}</span> : unit.text}
 			</p>
 		)
 	}
+	{unit.text.length >= 25 && !isPlaceholder(unit.text) && !heading && <CopySource unit={unit} href={unitHref(unit, line)} />}
 	{
 		reuse.length > 0 && (
 			<details class="desk-reuse">

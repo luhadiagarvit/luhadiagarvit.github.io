@@ -1,0 +1,53 @@
+---
+import { getMilestones } from "@/utils/desk/guide";
+
+const milestones = getMilestones();
+---
+
+<section class="desk-timeline" aria-labelledby="desk-timeline">
+	<h2 class="desk-h2" id="desk-timeline">What applies when</h2>
+	<ol class="desk-timeline__list">
+		{
+			milestones.map((m) => (
+				<li class="desk-timeline__item" data-date={m.iso}>
+					<p class="desk-timeline__date"><time datetime={m.iso}>{m.date}</time><span class="desk-timeline__state" hidden /></p>
+					{m.items.map((x) => (
+						<p class="desk-timeline__text">{x.text} <a class="desk-link desk-timeline__src" href={x.href}>{x.unit.locator}</a></p>
+					))}
+				</li>
+			))
+		}
+	</ol>
+</section>
+
+<script>
+	// The site is built ahead of time, so "today" is worked out in the reader's browser.
+	const now = new Date();
+	const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+	const items = [...document.querySelectorAll<HTMLElement>(".desk-timeline__item")];
+	const next = items.find((el) => (el.dataset.date ?? "") > today);
+	const inWords = (iso: string): string => {
+		const days = Math.round((Date.parse(iso) - Date.parse(today)) / 86_400_000);
+		if (days === 0) return "today";
+		if (days === -1) return "yesterday";
+		if (days === 1) return "tomorrow";
+		return "";
+	};
+	for (const el of items) {
+		const iso = el.dataset.date ?? "";
+		const past = iso <= today;
+		el.classList.toggle("desk-timeline__item--past", past);
+		const state = el.querySelector<HTMLElement>(".desk-timeline__state");
+		if (!state) continue;
+		const words = inWords(iso);
+		state.textContent = words || (past ? "past" : el === next ? "next" : "");
+		state.hidden = state.textContent === "";
+	}
+	if (items.length > 0) {
+		const line = document.createElement("li");
+		line.className = "desk-timeline__today";
+		line.textContent = `Today, ${now.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}`;
+		if (next) next.before(line);
+		else items[items.length - 1]?.after(line);
+	}
+</script>

@@ -1115,6 +1115,40 @@
 .desk-summary__sub { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.625rem; margin: 0.75rem 0 0; }
 .desk-summary__more { display: flex; flex-wrap: wrap; gap: 0 0.5rem; margin: 1.25rem 0 0; }
 
+/* Overview: questions first, then the timeline. */
+.desk-questions > .desk-h2, .desk-timeline > .desk-h2 { margin-top: 2.5rem; }
+.desk-question { border-bottom: 1px solid var(--color-rule); }
+.desk-question:first-of-type { border-top: 1px solid var(--color-rule); }
+.desk-question > summary { padding: 0.75rem 0; font-size: 1rem; font-weight: 600; color: var(--color-accent-2); cursor: pointer; }
+.desk-question > summary:focus-visible, .desk-copy:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
+.desk-question__body { padding: 0 0 1.25rem; }
+.desk-question__answer { max-width: 62ch; margin: 0 0 0.5rem; font-size: 1.0625rem; line-height: 1.6; }
+.desk-question__law { margin: 1rem 0; }
+.desk-question__law > summary { width: fit-content; margin-bottom: 0.75rem; font-size: 0.8125rem; color: var(--color-muted); cursor: pointer; }
+.desk-question__law > summary:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
+.desk-question__quote { margin: 0 0 1.25rem; padding-left: 0.875rem; border-left: 2px solid var(--color-rule); }
+.desk-question__quote figcaption { margin: 0 0 0.25rem; font-size: 0.75rem; line-height: 1.5; color: var(--color-muted); }
+.desk-question__label { margin-right: 0.5rem; font-weight: 600; color: var(--color-global-text); }
+.desk-question__quote blockquote { max-width: 75ch; margin: 0; font-size: 0.875rem; line-height: 1.7; overflow-wrap: break-word; }
+.desk-question__more { margin: 0; }
+.desk-questions > .desk-note { margin-top: 0.75rem; font-size: 0.8125rem; }
+.desk-timeline__list { margin: 0; padding: 0; list-style: none; }
+.desk-timeline__item { position: relative; margin: 0; padding: 0 0 1.25rem 1.5rem; border-left: 2px solid var(--color-rule); }
+.desk-timeline__item::before { content: ""; position: absolute; top: 0.4rem; left: -0.4375rem; width: 0.75rem; height: 0.75rem; border: 2px solid var(--color-muted); border-radius: 50%; background: var(--color-global-bg); }
+.desk-timeline__item--past::before { background: var(--color-muted); }
+.desk-timeline__item--past { border-left-color: var(--color-muted); }
+.desk-timeline__date { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.125rem 0.625rem; margin: 0; font-size: 1rem; font-weight: 600; color: var(--color-accent-2); }
+.desk-timeline__state { padding: 0 0.375rem; border: 1px solid var(--color-rule); border-radius: 2px; font-size: 0.75rem; font-weight: 400; color: var(--color-global-text); }
+.desk-timeline__state[hidden] { display: none; }
+.desk-timeline__text { max-width: 62ch; margin: 0.25rem 0 0; line-height: 1.6; }
+.desk-timeline__src { font-size: 0.75rem; color: var(--color-muted); }
+.desk-timeline__today { margin: 0 0 1.25rem; padding: 0.25rem 0.75rem; border: 1px solid var(--color-muted); background: var(--color-card); font-weight: 600; width: fit-content; }
+.desk-copy { display: none; margin: 0.125rem 0 0; padding: 0; border: 0; background: none; color: var(--color-muted); font: inherit; font-size: 0.75rem; text-decoration: underline dotted 1px; text-underline-offset: 0.3em; cursor: pointer; }
+.js .desk-copy { display: inline-block; }
+.desk-copy:hover { color: var(--color-global-text); text-decoration-style: solid; }
+.desk-prose__list { margin: 0 0 0.75rem; padding-left: 1.25rem; list-style: disc; }
+.desk-prose__list > li + li { margin-top: 0.5rem; }
+
 /* Digests and the model's prose. */
 .desk-prose { margin: 1.25rem 0 0; }
 .desk-prose__label { margin: 0 0 0.5rem; font-size: 0.8125rem; color: var(--color-muted); }
@@ -1187,4 +1221,5 @@
 	   for browsers without ::details-content. */
 	.desk-fold::details-content { content-visibility: visible; }
 	.desk-fold > summary { display: none; }
+	.desk-copy, .js .desk-copy { display: none; }
 }

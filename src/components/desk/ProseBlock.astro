@@ -39,18 +39,22 @@ const cites = (units: string[]) =>
 				<p class="desk-prose__label">
 					Drafted by a model. Every sentence was checked against the text it cites; {n} withheld.
 				</p>
-				<p class="desk-prose__text">
+				<ul class="desk-prose__list">
 					{prose.sentences.map((s) => {
-						const refs = cites(s.citations.map((c) => c.unit));
+						const refs = cites([...new Set(s.citations.map((c) => c.unit))]);
 						return (
-							<>
+							<li class="desk-prose__text">
 								{s.text}
 								{refs.length > 0 && (
 									<sup class="desk-prose__cites">{refs.map(({ u, href }, i) => (<>{i > 0 && "; "}{href ? <a class="desk-link" href={href}>{u.locator}</a> : u.locator}</>))}</sup>
-								)}{" "}
-							</>
+								)}
+							</li>
 						);
 					})}
+				</ul>
+				<p class="desk-note">
+					The check compares quotes, dates and article numbers. It cannot tell whether a sentence explains the law
+					correctly, so read the linked clause.
 				</p>
 			</>
 		) : (

@@ -1,31 +1,19 @@
 ---
-import { documentById, getUnit, provisionByKey, provisionHref, provisionOfUnit, unitHref } from "@/utils/desk/data";
-import { formatDate, groupDates, STATUS_LABEL, type DateBlock } from "@/utils/desk/dates";
-import { provisionLabel, provisionTitle } from "@/utils/desk/display";
-import type { DateRecord, Digest, DigestItem, Unit } from "@/utils/desk/types";
-import DateShift from "./DateShift.astro";
+import { formatDate, groupDates } from "@/utils/desk/dates";
+import type { Digest } from "@/utils/desk/types";
 import ProseBlock from "./ProseBlock.astro";
 
 interface Props {
 	digest: Digest;
 }
 const { digest } = Astro.props;
-const SHOWN = 5;
-const MAX_CHANGED = 8;
 
 // Date changes are grouped and ranked exactly as on the Dates page (groupDates), so the overview
 // and the Dates page name the same blocks and count them the same way.
 const records = digest.items.filter((i) => i.kind === "date_change" && i.date_record).map((i) => i.date_record!);
 const groups = groupDates(records);
-const blocks: DateBlock[] = [...groups.changed, ...groups.added, ...groups.removed];
 const provisions = digest.items.filter((i) => i.kind === "changed_provision" && i.provision);
 const documents = digest.items.filter((i) => i.kind === "new_document");
-// Every changed (moved) date block is shown, up to MAX_CHANGED; otherwise the first SHOWN items,
-// date blocks before provisions and documents.
-const dateSlots = Math.min(blocks.length, Math.max(SHOWN, Math.min(groups.changed.length, MAX_CHANGED)));
-const shownBlocks = blocks.slice(0, dateSlots);
-const shownOthers = [...provisions, ...documents].slice(0, Math.max(0, SHOWN - shownBlocks.length));
-
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 const counts = [
 	groups.changed.length > 0 ? plural(groups.changed.length, "changed date", "changed dates") : "",
@@ -44,83 +32,15 @@ const KIND_NOTE = {
 	update: "What changed since the previous run.",
 } as const;
 
-const unitOf = (r: DateRecord | undefined): Unit | undefined =>
-	r ? (getUnit(r.after?.unit ?? "") ?? getUnit(r.before?.unit ?? "")) : undefined;
-const titleOfUnit = (u: Unit | undefined) => {
-	const hit = u ? provisionOfUnit(u.id) : undefined;
-	const p = hit ? provisionByKey(hit.line, hit.provision) : undefined;
-	return p ? provisionTitle(p) : "";
-};
-const titleOfItem = (i: DigestItem) => {
-	const p = i.provision ? provisionByKey(i.line, i.provision) : undefined;
-	return p ? provisionTitle(p) : "";
-};
 ---
 
 <section class="desk-summary" aria-labelledby="desk-h-latest">
-	<h2 id="desk-h-latest" class="desk-h2">Latest digest</h2>
+	<h2 id="desk-h-latest" class="desk-h2">What changed, in short</h2>
 	<p class="desk-summary__kind">
 		<strong>{KIND[digest.kind]}</strong>, {formatDate(digest.id)}. {countLine}
 	</p>
 	<p class="desk-note">{KIND_NOTE[digest.kind]}</p>
 	<ProseBlock prose={digest.prose} />
-	{
-		shownBlocks.length + shownOthers.length > 0 && (
-			<ul class="desk-summary__items">
-				{shownBlocks.map((b) => {
-					const parent = b.records[0];
-					const pu = unitOf(parent);
-					const t = titleOfUnit(pu);
-					const mixed = new Set(b.records.map((r) => r.status)).size > 1;
-					return (
-						<li class="desk-summary__item">
-							<p class="desk-summary__head">
-								{pu && parent ? <a class="desk-link" href={unitHref(pu, parent.line)}>{b.heading}</a> : b.heading}
-								{t && <span class="desk-summary__title">{t}</span>}
-							</p>
-							{b.records.map((r, i) => {
-								const u = unitOf(r);
-								const loc = (r.after ?? r.before)?.locator ?? "";
-								return (
-									<>
-										{(i > 0 || mixed) && (
-											<p class="desk-summary__sub">
-												{i > 0 && (u ? <a class="desk-link" href={unitHref(u, r.line)}>{loc}</a> : <span>{loc}</span>)}
-												{mixed && <span class="desk-badge">{STATUS_LABEL[r.status]}</span>}
-											</p>
-										)}
-										<DateShift record={r} />
-									</>
-								);
-							})}
-						</li>
-					);
-				})}
-				{shownOthers.map((i) => {
-					if (i.kind === "changed_provision" && i.provision) {
-						const n = i.pairs.filter((p) => p.status !== "unchanged").length;
-						const t = titleOfItem(i);
-						return (
-							<li class="desk-summary__item">
-								<p class="desk-summary__head">
-									<a class="desk-link" href={provisionHref(i.line, i.provision)}>{provisionLabel(i.provision)}</a>
-									{t && <span class="desk-summary__title">{t}</span>}
-									<span class="desk-badge">{n === 1 ? "1 change" : `${n} changes`}</span>
-								</p>
-							</li>
-						);
-					}
-					return (
-						<li class="desk-summary__item">
-							<p class="desk-summary__head">
-								New document: <a class="desk-link" href={`/desk/${i.line}/`}>{(i.document && documentById(i.document)?.label) || "a new text"}</a>
-							</p>
-						</li>
-					);
-				})}
-			</ul>
-		)
-	}
 	<p class="desk-summary__more">
 		<a class="desk-link" href={`/desk/digests/${digest.id}/`}>Read the full digest</a>
 	</p>

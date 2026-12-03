@@ -1,0 +1,43 @@
+---
+import { documentById } from "@/utils/desk/data";
+import type { Unit } from "@/utils/desk/types";
+
+interface Props {
+	unit: Unit;
+	href: string;
+}
+const { unit, href } = Astro.props;
+// Sits inside an element marked data-passage whose text is in data-passage-text, so the
+// passage is not repeated in the page. The link points at the public site, also offline.
+const source = `${unit.locator}, ${documentById(unit.document_id)?.label ?? "AI Act"}`;
+---
+
+<button type="button" class="desk-copy" data-source={source} data-href={href} aria-label={`Copy ${unit.locator} with its source`} data-pagefind-ignore>Copy with source</button>
+
+<script>
+	// The button needs JavaScript, so CSS shows it only under .js.
+	document.documentElement.classList.add("js");
+	const LABEL = "Copy with source";
+	const live = document.createElement("p");
+	live.className = "sr-only";
+	live.setAttribute("role", "status");
+	document.body.append(live);
+	document.addEventListener("click", async (e) => {
+		const btn = (e.target as Element | null)?.closest<HTMLButtonElement>(".desk-copy");
+		const text = btn?.closest("[data-passage]")?.querySelector("[data-passage-text]")?.textContent?.trim();
+		if (!btn || !text) return;
+		const url = new URL(btn.dataset.href ?? "", "https://luhadiagarvit.me").href;
+		let ok = true;
+		try {
+			await navigator.clipboard.writeText(`"${text}" (${btn.dataset.source})\n${url}`);
+		} catch {
+			ok = false;
+		}
+		btn.textContent = ok ? "Copied" : "Could not copy";
+		live.textContent = ok ? "Copied with its source." : "Could not copy.";
+		setTimeout(() => {
+			btn.textContent = LABEL;
+			live.textContent = "";
+		}, 2000);
+	});
+</script>
