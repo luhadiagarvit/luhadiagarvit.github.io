@@ -13,7 +13,7 @@
 	{ "q": "Who is a deployer?", "any": ["art-3/s1/4"] },
 	{ "q": "Does the law apply to companies outside the EU?", "any": ["art-2/1/a", "art-2/1/c"] },
 	{ "q": "Is AI made only for research covered?", "any": ["art-2/6"] },
-	{ "q": "Does it cover military AI?", "any": ["art-2/3/s2"] },
+	{ "q": "Does it cover military AI?", "any": ["art-2/3", "art-2/3/s2"] },
 	{ "q": "Is open-source AI exempt?", "any": ["art-2/12"] },
 	{ "q": "Do companies have to teach their staff about AI?", "any": ["art-4/1"] },
 	{ "q": "When did the first bans start to apply?", "any": ["art-113/s3/a"] },
