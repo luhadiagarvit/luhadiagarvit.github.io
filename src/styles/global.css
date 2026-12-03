@@ -566,6 +566,44 @@
 .commits-week__head { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 8px; font-variant-numeric: tabular-nums; }
 .commits-week__head .score { color: var(--color-accent); }
 
+/* now — working on, hikes, habits */
+.work { margin: 0; padding: 0; list-style: none; }
+.work__earlier { margin-top: 14px; }
+@media (max-width: 640px) { .work .ledger__row { grid-template-columns: 18px 1fr auto; } .work .ledger__week { display: none; } }
+.work__earlier > summary { width: fit-content; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); cursor: pointer; }
+.work__earlier > summary:hover { color: var(--color-accent); }
+.ledger__row.is-open .ledger__text { color: var(--color-muted); }
+.ledger__box.is-open { border: 1px solid var(--color-rule); }
+h2.section__title { margin: 0; }
+.hikes__list { margin: 0; padding: 0; list-style: none; }
+.hike { display: grid; grid-template-columns: 1fr 64px; gap: 0 1.5rem; align-items: start; padding: 18px 0 0; border-bottom: 1px dashed var(--color-rule); }
+.hike__name { margin: 0; font-size: 14px; font-weight: 500; line-height: 1.5; color: var(--color-accent-2); }
+.hike__meta, .hike__nums { margin: 2px 0 0; font-size: 12px; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.hike__route { width: 64px; height: 64px; }
+.hike__route path { fill: none; stroke: var(--color-muted); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.hike:hover .hike__route path { stroke: var(--color-accent); }
+.hike__plot { position: relative; grid-column: 1 / -1; margin-top: 10px; touch-action: pan-y; }
+.hike__plot svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.hike__area { fill: var(--color-card); }
+.hike__line { fill: none; stroke: var(--color-accent-2); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.hike:hover .hike__line { stroke: var(--color-accent); }
+.hike__peak { position: absolute; transform: translate(-50%, -135%); font-size: 11px; color: var(--color-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hike__cursor { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--color-muted); pointer-events: none; }
+.hike__tip { position: absolute; bottom: 6px; margin-left: 8px; padding: 1px 6px; border: 1px solid var(--color-rule); background: var(--color-global-bg); font-size: 11px; color: var(--color-global-text); white-space: nowrap; pointer-events: none; }
+.hike__cursor[hidden], .hike__tip[hidden] { display: none; }
+.hikes__axis { display: flex; justify-content: space-between; margin: 6px 0 0; font-size: 11px; color: var(--color-muted); }
+.habits__row { display: grid; grid-template-columns: 5.5rem 1fr 5.5rem; gap: 0 1rem; align-items: center; padding: 9px 0; border-bottom: 1px dashed var(--color-rule); }
+.habits__row:last-child { border-bottom: 0; }
+.habits__label { font-size: 13px; color: var(--color-accent-2); }
+.habits__cells { display: grid; grid-template-columns: repeat(30, 1fr); gap: 2px; }
+.habits__cell { display: block; height: 12px; border: 1px solid var(--color-rule); border-radius: 1px; }
+.habits__cell--none { border-style: dashed; }
+.habits__cell--some { background: var(--color-card); }
+.habits__cell--yes, .habits__cell--mood-up { border-color: var(--color-accent-2); background: var(--color-accent-2); }
+.habits__cell--mood-flat { border-color: var(--color-muted); }
+.habits__cell--mood-down { border-color: var(--color-muted); background: linear-gradient(to top, var(--color-muted) 40%, transparent 40%); }
+.habits__count { font-size: 11px; text-align: right; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+
 /* now — mood (v3.1 step 6: 5-tone valence palette + outline empty state) */
 .mood-grid { display: grid; grid-template-columns: repeat(15, 1fr); gap: 4px; max-width: 480px; }
 .mood-cell { aspect-ratio: 1; border-radius: 2px; background: var(--color-card); border: 1px solid var(--color-rule); display: block; cursor: default; transition: transform 120ms; }
@@ -1122,6 +1160,13 @@
 .desk-contents__item > .desk-link { justify-self: start; font-size: 0.875rem; color: var(--color-accent-2); }
 .desk-contents__desc { color: var(--color-muted); }
 .desk-summary__more { display: flex; flex-wrap: wrap; gap: 0 0.5rem; margin: 1.25rem 0 0; }
+
+/* Search, from the front page and from every other page. */
+.desk-find { display: grid; grid-template-columns: 1fr auto; gap: 8px; max-width: 65ch; margin: 1.5rem 0 0; }
+.desk-find__go { padding: 0 0.875rem; border: 1px solid var(--color-accent-2); border-radius: 2px; background: var(--color-accent-2); color: var(--color-global-bg); font: inherit; font-size: 0.8125rem; cursor: pointer; }
+.desk-find__go:hover { border-color: var(--color-accent); background: var(--color-accent); }
+.desk-find__go:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
+.desk-crumbs__search { margin-left: auto; }
 
 /* Overview: questions first, then the timeline. */
 .desk-section { margin-top: 56px; }

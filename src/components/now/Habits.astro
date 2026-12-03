@@ -1,0 +1,72 @@
+---
+import habits from "@/content/now/habits-30d.json";
+import config from "@/content/now/habits-config.json";
+import mood from "@/content/now/mood-30d.json";
+
+// Thirty days, one row per habit. Nothing is drawn until there is something real to draw.
+type Day = { date: string } & Record<string, number | string | null>;
+const days = (habits.days ?? []) as Day[];
+const moods = (mood.days ?? []) as { date: string; entries?: { valence?: number }[] }[];
+const t = config.thresholds;
+const ROWS = [
+	{ key: "move", label: "move", min: t.move.min_steps },
+	{ key: "read", label: "read", min: t.read.min_minutes },
+	{ key: "meditate", label: "meditate", min: t.meditate.min_minutes },
+	{ key: "reflect", label: "reflect", min: t.reflect.min_count },
+];
+const end = new Date();
+const dates = Array.from({ length: 30 }, (_, i) => {
+	const d = new Date(Date.UTC(end.getUTCFullYear(), end.getUTCMonth(), end.getUTCDate() - 29 + i));
+	return d.toISOString().slice(0, 10);
+});
+const byDate = new Map(days.map((d) => [d.date, d]));
+const moodByDate = new Map(
+	moods.map((d) => {
+		const v = (d.entries ?? []).map((e) => e.valence).filter((x): x is number => typeof x === "number");
+		return [d.date, v.length ? v.reduce((a, b) => a + b, 0) / v.length : null] as const;
+	}),
+);
+const rows = ROWS.map((r) => {
+	const cells = dates.map((date) => {
+		const v = byDate.get(date)?.[r.key];
+		return typeof v === "number" ? (v >= r.min ? "yes" : "some") : "none";
+	});
+	return { label: r.label, cells, done: cells.filter((c) => c === "yes").length };
+}).filter((r) => r.cells.some((c) => c !== "none"));
+const moodCells = dates.map((d) => {
+	const v = moodByDate.get(d);
+	return v == null ? "none" : v >= 0.2 ? "up" : v <= -0.2 ? "down" : "flat";
+});
+const hasMood = moodCells.some((c) => c !== "none");
+---
+
+{
+	(rows.length > 0 || hasMood) && (
+		<section class="section habits" aria-labelledby="habits-h">
+			<div class="section__head">
+				<h2 class="section__title" id="habits-h">last 30 days</h2>
+				<span class="section__meta">filled = done</span>
+			</div>
+			<div class="habits__rows">
+				{rows.map((r) => (
+					<div class="habits__row">
+						<span class="habits__label">{r.label}</span>
+						<span class="habits__cells" aria-hidden="true">
+							{r.cells.map((c) => <i class={`habits__cell habits__cell--${c}`} />)}
+						</span>
+						<span class="habits__count">{r.done} of 30</span>
+					</div>
+				))}
+				{hasMood && (
+					<div class="habits__row">
+						<span class="habits__label">mood</span>
+						<span class="habits__cells" aria-hidden="true">
+							{moodCells.map((c) => <i class={`habits__cell habits__cell--mood-${c}`} />)}
+						</span>
+						<span class="habits__count">{moodCells.filter((c) => c === "up").length} good days</span>
+					</div>
+				)}
+			</div>
+		</section>
+	)
+}

@@ -1,11 +1,8 @@
 ---
 import { execSync } from "node:child_process";
-import AllTrails from "@/components/now/AllTrails.astro";
 import Commitments from "@/components/now/Commitments.astro";
-import Listening from "@/components/now/Listening.astro";
-import MoodGrid from "@/components/now/MoodGrid.astro";
-import PowerUps from "@/components/now/PowerUps.astro";
-import Strava from "@/components/now/Strava.astro";
+import Habits from "@/components/now/Habits.astro";
+import Hikes from "@/components/now/Hikes.astro";
 import PageLayout from "@/layouts/Base.astro";
 
 const meta = { title: "Now", description: "What Garvit Luhadia is up to right now." };
@@ -13,7 +10,7 @@ const meta = { title: "Now", description: "What Garvit Luhadia is up to right no
 let stamp: { hash: string; date: string; daysAgo: number } | null = null;
 try {
 	const raw = execSync(
-		'git log -1 --format="%H %ai" -- src/pages/now.astro src/content/commitments',
+		'git log -1 --format="%H %ai" -- src/content/commitments src/content/trails src/content/now',
 		{ encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] },
 	).trim();
 	if (raw) {
@@ -50,14 +47,11 @@ const repoUrl = "https://github.com/luhadiagarvit/luhadiagarvit.github.io";
 		)
 	}
 	<p class="text-muted max-w-prose mb-10 text-sm leading-relaxed">
-		A <a class="cactus-link" href="https://nownownow.com/about" rel="noreferrer" target="_blank">/now page</a>
-		— what I'm focused on this quarter, plus signals from the rest of my life.
+		A <a class="cactus-link" href="https://nownownow.com/about" rel="noreferrer" target="_blank">/now page</a>:
+		what I'm working on, and where I've been walking.
 	</p>
 
 	<Commitments />
-	<MoodGrid />
-	<PowerUps />
-	<Strava />
-	<AllTrails />
-	<Listening />
+	<Hikes />
+	<Habits />
 </PageLayout>

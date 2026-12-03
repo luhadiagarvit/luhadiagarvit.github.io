@@ -157,5 +157,11 @@ const lines = getCorpus().lines;
 			const mySeq = seq;
 			timer = setTimeout(() => run(q, mySeq), 250);
 		});
+
+		const asked = new URLSearchParams(location.search).get("q")?.trim();
+		if (asked) {
+			input.value = asked;
+			input.dispatchEvent(new Event("input"));
+		}
 	}
 </script>
