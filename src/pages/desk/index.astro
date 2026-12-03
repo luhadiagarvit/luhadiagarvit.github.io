@@ -31,8 +31,9 @@ const meta = { title: "Desk", description: "Tracking changes to EU AI legislatio
 	</p>
 	<Questions />
 	<Timeline />
-	<h2 class="desk-h2" id="desk-browse">Read the texts</h2>
 	<div class="desk-page-end">
+		<section class="desk-section" aria-labelledby="desk-browse">
+		<div class="section__head"><h2 class="desk-h2" id="desk-browse">Read the texts</h2></div>
 		<nav aria-label="Desk sections">
 			<ul class="desk-contents">
 				{
@@ -57,6 +58,7 @@ const meta = { title: "Desk", description: "Tracking changes to EU AI legislatio
 				</li>
 			</ul>
 		</nav>
+		</section>
 		{latest && <DigestSummary digest={latest} />}
 	</div>
 </PageLayout>

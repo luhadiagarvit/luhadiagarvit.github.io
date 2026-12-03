@@ -5,8 +5,11 @@ import CopySource from "./CopySource.astro";
 const answers = getAnswers();
 ---
 
-<section class="desk-questions" aria-labelledby="desk-questions">
-	<h2 class="desk-h2" id="desk-questions">Start with a question</h2>
+<section class="desk-section desk-questions" aria-labelledby="desk-questions">
+	<div class="section__head">
+		<h2 class="desk-h2" id="desk-questions">Start with a question</h2>
+		<span class="section__meta">{answers.length} answers</span>
+	</div>
 	{
 		answers.map((a, i) => (
 			<details class="desk-question" id={`q-${a.id}`} open={i === 0}>
@@ -39,8 +42,8 @@ const answers = getAnswers();
 		))
 	}
 	<p class="desk-note">
-		An AI model drafted these answers, and a second one checked them against the law. The quoted words are the
-		law's own. This is not legal advice.
+		An AI model drafted these answers, and a separate AI review checked them against the law. No lawyer has
+		checked them. The quoted words are the law's own. This is not legal advice.
 	</p>
 </section>
 

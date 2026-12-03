@@ -9,7 +9,7 @@ interface Props {
 	/** How the law names the passage, when its stored locator does not say it that way. */
 	name?: string | undefined;
 }
-const { unit, href, name = lawLocator(unit.locator) } = Astro.props;
+const { unit, href, name = lawLocator(unit) } = Astro.props;
 // Sits inside an element marked data-passage whose text is in data-passage-text, so the
 // passage is not repeated in the page. The link points at the public site, also offline.
 const source = `${name}, ${documentById(unit.document_id)?.label ?? "AI Act"}`;

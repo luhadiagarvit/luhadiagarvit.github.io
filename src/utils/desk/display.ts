@@ -1,6 +1,6 @@
 // Display helpers for the desk pages: human labels, redline layout, placeholders.
 // Presentation only; they never change the data or the quoted text.
-import { getUnit } from "./data";
+import { getUnit, getUnits } from "./data";
 import { formatDate } from "./dates";
 import type { DiffOp, PairChange, Provision, Unit } from "./types";
 
@@ -153,10 +153,17 @@ export const headingClass = (level: number): string => `desk-h${Math.min(Math.ma
 
 const ORDINALS = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"];
 
-/** "Art. 113, subpara. 3, point (a)" -> "Art. 113, third paragraph, point (a)", as the law says it. */
-export function lawLocator(locator: string): string {
-	return locator.replace(/^(Art\. [^,]+), subpara\. (\d+)/, (all, art: string, n: string) => {
+/**
+ * "Art. 113, subpara. 3, point (a)" -> "Art. 113, third paragraph, point (a)", as the law says it.
+ * An article with one paragraph is just "Art. 3, point (4)".
+ */
+export function lawLocator(unit: Pick<Unit, "locator" | "key" | "document_id">): string {
+	return unit.locator.replace(/^(Art\. [^,]+), subpara\. (\d+)/, (all, art: string, n: string) => {
+		const base = unit.key.slice(0, unit.key.lastIndexOf(`/s${n}`));
+		const only = !getUnits(unit.document_id).some((u) => u.key === `${base}/s2`);
+		const inNumbered = art.includes("(");
+		if (n === "1" && only) return art;
 		const word = ORDINALS[Number(n) - 1];
-		return word ? `${art}, ${word} ${art.includes("(") ? "subparagraph" : "paragraph"}` : all;
+		return word ? `${art}, ${word} ${inNumbered ? "subparagraph" : "paragraph"}` : all;
 	});
 }

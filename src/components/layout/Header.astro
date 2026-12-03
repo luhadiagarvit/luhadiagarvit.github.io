@@ -4,7 +4,7 @@ import { menuLinks } from "@/site.config";
 ---
 
 <header
-	class="mb-16 grid grid-cols-[auto_1fr_auto] items-center gap-x-6 sm:mb-20"
+	class="site-header mb-16 grid items-center gap-x-6 sm:mb-20"
 	id="main-header"
 >
 	<a
@@ -14,8 +14,8 @@ import { menuLinks } from "@/site.config";
 	>
 		<span class="slash text-muted">/</span>luhadiagarvit
 	</a>
-	<nav aria-label="Main menu" class="justify-self-end">
-		<ul class="flex flex-wrap gap-x-4 text-xs sm:text-sm" role="list">
+	<nav aria-label="Main menu" class="site-nav">
+		<ul class="site-nav__list" role="list">
 			{
 				menuLinks
 					.filter((link) => link.path !== "/")
@@ -33,7 +33,7 @@ import { menuLinks } from "@/site.config";
 			}
 		</ul>
 	</nav>
-	<div class="flex items-center gap-x-3 justify-self-end">
+	<div class="site-header__tools flex items-center gap-x-3 justify-self-end">
 		<button
 			type="button"
 			id="open-command-palette"

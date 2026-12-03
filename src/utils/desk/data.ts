@@ -68,9 +68,20 @@ export const getEdges = (): Edge[] => load<{ edges: Edge[] }>("edges.json").edge
 export const getDates = (): DateRecord[] =>
 	load<{ records: DateRecord[] }>("dates.json").records;
 
+/**
+ * Digests whose AI summary has been reviewed against the law, by id. The engine marks a summary
+ * "ok" when it passes the automatic checks; that is not enough to publish it.
+ */
+const REVIEWED_SUMMARIES: string[] = [];
+
 export const getDigests = (): Digest[] =>
 	jsonIn("digests")
 		.map((rel) => load<Digest>(rel))
+		.map((d) =>
+			d.prose.status === "ok" && !REVIEWED_SUMMARIES.includes(d.id)
+				? { ...d, prose: { ...d.prose, status: "skipped" as const, sentences: [], withheld: {} } }
+				: d,
+		)
 		.sort((a, b) => (a.id < b.id ? 1 : a.id > b.id ? -1 : 0));
 
 export const getManifest = (): Manifest => load<Manifest>("manifest.json");

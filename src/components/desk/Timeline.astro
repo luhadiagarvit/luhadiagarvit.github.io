@@ -5,21 +5,27 @@ import { getMilestones } from "@/utils/desk/guide";
 const milestones = getMilestones();
 ---
 
-<section class="desk-timeline" aria-labelledby="desk-timeline">
-	<h2 class="desk-h2" id="desk-timeline">Main dates</h2>
+<section class="desk-section desk-timeline" aria-labelledby="desk-timeline">
+	<div class="section__head">
+		<h2 class="desk-h2" id="desk-timeline">Main dates</h2>
+		<a class="section__more" href="/desk/dates/">all dates, before and after →</a>
+	</div>
 	<ol class="desk-timeline__list">
 		{
 			milestones.map((m) => (
 				<li class="desk-timeline__item" data-date={m.iso}>
-					<p class="desk-timeline__date"><time datetime={m.iso}>{m.date}</time><span class="desk-timeline__state" hidden /></p>
-					{m.items.map((x) => (
-						<p class="desk-timeline__text">{x.text} <a class="desk-link desk-timeline__src" href={x.href}>{lawLocator(x.unit.locator)}</a></p>
-					))}
+					<p class="desk-timeline__date"><time datetime={m.iso}>{m.date}</time></p>
+					<span class="desk-timeline__box" aria-hidden="true" />
+					<div class="desk-timeline__body">
+						{m.items.map((x) => (
+							<p class="desk-timeline__text">{x.text} <a class="desk-link desk-timeline__src" href={x.href}>{lawLocator(x.unit)}</a></p>
+						))}
+					</div>
+					<span class="desk-timeline__state" hidden />
 				</li>
 			))
 		}
 	</ol>
-	<p class="desk-note"><a class="desk-link" href="/desk/dates/">See every date, before and after</a></p>
 </section>
 
 <script>
@@ -44,6 +50,8 @@ const milestones = getMilestones();
 		const words = inWords(iso);
 		state.textContent = words || (past ? "past" : el === next ? "next" : "");
 		state.hidden = state.textContent === "";
+		state.classList.toggle("desk-timeline__state--now", state.textContent !== "past");
+		el.classList.toggle("desk-timeline__item--next", el === next);
 	}
 	if (items.length > 0) {
 		const line = document.createElement("li");

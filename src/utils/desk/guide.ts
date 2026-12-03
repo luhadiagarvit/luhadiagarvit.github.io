@@ -4,8 +4,8 @@ import { formatDate } from "./dates";
 import { lawLocator } from "./display";
 import type { Unit } from "./types";
 
-// Short answers on the overview. They were drafted by a model and checked against the clauses by
-// a second one; the pages say so. Each clause is pinned by a hash of its text: if the law under
+// Short answers on the overview. They were drafted by a model and checked against the clauses in a
+// separate AI review; the pages say so. Each clause is pinned by a hash of its text: if the law under
 // an answer changes, that answer disappears from the page until someone checks it again.
 
 const LINE = "ai-act";
@@ -35,7 +35,7 @@ function quote(key: string, label: string, hash: string, opts: { adopted?: boole
 	return {
 		label,
 		unit,
-		name: opts.name ?? lawLocator(unit.locator),
+		name: opts.name ?? lawLocator(unit),
 		href: unitHref(unit, LINE),
 		source: documentById(unit.document_id)?.label ?? "",
 	};
@@ -93,10 +93,11 @@ export function getAnswers(): Answer[] {
 				question: "When do the main rules for high-risk AI start?",
 				answer: [
 					"On 2 December 2027 or 2 August 2028, depending on the type of AI.",
-					"2 December 2027 for the uses listed in Annex III, such as hiring and school admissions, unless the AI poses no significant risk.",
+					"2 December 2027 for the uses listed in Annex III, such as hiring and school admissions, unless the AI poses no significant risk and does not profile people.",
 					"2 August 2028 for AI that is a product under the laws in Annex I, or a safety part of one, if that product needs an outside safety check.",
 					"The 2026 changes pushed both dates back.",
-					"Exceptions: most of the Act does not apply directly to products in Section B of Annex I, such as cars and trains. AI already in use before its date is covered only if its design changes significantly, or if it is meant for public authorities.",
+					"Exception: most of the Act does not apply directly to high-risk AI in Section B products, such as cars and trains.",
+					"High-risk AI already on the market or in use before its date is covered only if its design changes significantly. If it is meant for public authorities, it must comply by 2 August 2030 in any case.",
 				],
 				quotes: [
 					quote("art-113/s2", "Before: the general date, which covered Annex III", "d84de11a0849", { adopted: true }),
@@ -107,10 +108,11 @@ export function getAnswers(): Answer[] {
 					quote("anx-iii/s4/a", "Example: school admissions", "f43790a61f68", { name: "Annex III, point 3(a)" }),
 					quote("anx-iii/s5/a", "Example: hiring", "280f9c98d947", { name: "Annex III, point 4(a)" }),
 					quote("art-6/3", "No significant risk", "2ed704e94fbd"),
+					quote("art-6/3/s3", "Profiling people", "83978dfb9d62"),
 					quote("art-6/1/a", "Products, part one", "25c2f6520bdf"),
 					quote("art-6/1/b", "Products, part two", "a0b233e3cba1"),
 					quote("art-2/2", "Section B of Annex I", "fe22385adfcc"),
-					quote("art-111/2", "Already in use", "61667f08d39c"),
+					quote("art-111/2", "Already on the market or in use", "61667f08d39c"),
 				],
 				more: { href: "/desk/ai-act/art-113/", text: "See every change to Article 113" },
 			}),
@@ -122,9 +124,10 @@ export function getAnswers(): Answer[] {
 				answer: [
 					"Two: AI-made intimate images without consent, and AI-made child sexual abuse material.",
 					"Using AI, outside purely private use, to make realistic fake images, video or audio of an identifiable person’s intimate parts or sexual acts without their explicit consent.",
-					"Using AI, outside purely private use, to make child sexual abuse material. Other laws may ban private use.",
+					"Using AI, outside purely private use, to make child sexual abuse material.",
 					"Putting an AI system on the EU market or into use, even for free, in two cases: making this material is its purpose, or it can be expected to make it without major technical changes and lacks adequate safeguards.",
-					"Exceptions: edits that do not show more of the intimate parts or change the sexual acts shown; and, for child abuse material, a “without right” defence in national law.",
+					"Exceptions: for intimate images, edits that do not show more of the intimate parts or change the sexual acts shown; for child abuse material, a “without right” defence in national law.",
+					"Purely private use is left to other laws, such as criminal law.",
 				],
 				quotes: [
 					quote("art-113/s3/a", "Start date", "567b7843370e"),
@@ -134,7 +137,7 @@ export function getAnswers(): Answer[] {
 					quote("art-5/1a/a/i", "Offering, case one", "68fc4912bc6e"),
 					quote("art-5/1a/a/ii", "Offering, case two", "f5f0d5aac49e"),
 					quote("art-5/1a/b", "Using", "29cfa48c4d7c"),
-					quote("art-5/1b", "Edits", "8ac25bc722f3"),
+					quote("art-5/1b", "Edits (intimate images only)", "8ac25bc722f3"),
 					quote("art-2/10", "Private use", "abaa419b5efb"),
 				],
 				more: { href: "/desk/ai-act/art-5/", text: "Read all of Article 5" },
@@ -147,12 +150,14 @@ export function getAnswers(): Answer[] {
 				answer: [
 					"Yes, with some exceptions.",
 					"The provider of the AI must mark the output so that machines can detect it as AI-made.",
-					"Those who use AI beyond purely private use must tell people about deepfakes.",
+					"Those who use AI, beyond purely private use, to make a deepfake must say it is AI-made.",
+					"So must those who publish AI-written text to inform the public on matters of public interest, unless a person reviewed it and someone takes editorial responsibility.",
 					"Providers whose systems were on the market before 2 August 2026 had until 2 December 2026 to mark their output.",
 				],
 				quotes: [
 					quote("art-50/2", "Marking", "8696851c0781"),
 					quote("art-50/4", "Deepfakes", "b69cd8cddcc1"),
+					quote("art-50/4/s2", "AI-written text", "514cab264b5f"),
 					quote("art-111/4", "The deadline", "dff26af8b44e"),
 					quote("art-2/10", "Private use", "abaa419b5efb"),
 				],

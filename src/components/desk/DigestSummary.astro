@@ -8,20 +8,20 @@ interface Props {
 const { digest } = Astro.props;
 ---
 
-<section class="desk-summary" aria-labelledby="desk-h-latest">
-	<h2 id="desk-h-latest" class="desk-h2">AI summary</h2>
+<section class="desk-section desk-summary" aria-labelledby="desk-h-latest">
+	<div class="section__head">
+		<h2 id="desk-h-latest" class="desk-h2">AI summary</h2>
+		<a class="section__more" href={`/desk/digests/${digest.id}/`}>full list of changes →</a>
+	</div>
 	{
 		digest.prose.status === "ok" ? (
 			<ProseBlock prose={digest.prose} />
 		) : (
 			<p class="desk-lede">
 				None is published yet. In a test on 3 December 2026, all eight AI-written sentences passed the automatic
-				checks. A second review found six of them wrong or misleading, so they were held back.{" "}
+				checks. A separate AI review found six of them wrong or misleading, so they were held back.{" "}
 				<a class="desk-link" href="/desk/method/">How the checks work</a>
 			</p>
 		)
 	}
-	<p class="desk-summary__more">
-		<a class="desk-link" href={`/desk/digests/${digest.id}/`}>See the full list of changes</a>
-	</p>
 </section>
