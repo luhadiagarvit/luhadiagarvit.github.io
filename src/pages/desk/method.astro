@@ -26,8 +26,21 @@ const meta = { title: "Desk method", description: "How Desk compares texts and c
 		<h2 class="desk-h2">What Desk does</h2>
 		<p>
 			Desk compares the published texts of EU AI legislation clause by clause and records what changed between
-			them. The comparison is computed from the texts themselves. Short summaries of the changes are drafted by a
-			model and then checked.
+			them. A program computes the comparison from the texts themselves. The next section says how its matches
+			were checked. Short summaries of the changes are drafted by a model and then checked.
+		</p>
+
+		<h2 class="desk-h2">How clauses are matched</h2>
+		<p>
+			A program matches each clause with the clause in the next text whose words and position are most like it.
+			AI models then read every match from the 2021 draft to the 2022 draft, and from that draft to the 2024 law.
+			Where the program was wrong or had found nothing, they read both texts and set the match themselves, about
+			100 times. The 2026 text keeps the numbering of the 2024 law, so the program also uses the numbers there.
+			Those matches were not read one by one. No person has checked the matches.
+		</p>
+		<p>
+			A match can still be wrong or missing. When one clause was split in two, or two were joined, only one part is
+			matched. So read both texts before you rely on "Added" or "Removed".
 		</p>
 
 		<h2 class="desk-h2">How each sentence is checked</h2>

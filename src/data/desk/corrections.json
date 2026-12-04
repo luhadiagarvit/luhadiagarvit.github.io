@@ -1,4 +1,10 @@
 {
  "schema": 1,
- "entries": []
+ "entries": [
+  {
+   "date": "2026-12-04",
+   "what": "26 clauses were matched with the wrong clause of the next text, so their pages showed changes that did not happen. For example, the page on fines showed the fine of up to EUR 30 million in 2021 becoming EUR 20 million in 2022; it stayed at 30 million. 141 clauses shown as removed now have a match in the next text: they had been moved, reworded, split or joined. 12 list points had been read as part of the point before them; they now stand on their own.",
+   "fixed_in": "code revision 7a1b6a2"
+  }
+ ]
 }
