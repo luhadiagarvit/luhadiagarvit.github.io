@@ -3398,7 +3398,53 @@
          "paragraph 2 is replaced by the following: '2. For AI systems classified as high-risk AI systems in accordance with Article 6(1) related to products covered by the Union harmonisation legislation listed in Section B of Annex I, only Article 6(1), Article 60a and Articles 102 to 112 shall apply. Articles 57, 58 and 59 shall apply only in so far as the requirements for high-risk AI systems under this Regulation have been integrated in that Union harmonisation legislation.';"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "894d42aaae44e7a8",
+        "share": 0.94,
+        "ops": [
+         [
+          "del",
+          "in Article 2, "
+         ],
+         [
+          "eq",
+          "paragraph 2 is replaced by the following: '2. For AI systems classified as high-risk AI systems in accordance with Article 6(1) related to products covered by the Union harmonisation legislation listed in Section B of Annex I, only Article 6(1), Article "
+         ],
+         [
+          "del",
+          "60a,"
+         ],
+         [
+          "ins",
+          "60a and"
+         ],
+         [
+          "eq",
+          " Articles 102 to "
+         ],
+         [
+          "del",
+          "109 and Articles 111 and 112 shall apply. Article 57"
+         ],
+         [
+          "ins",
+          "112 shall apply. Articles 57, 58 and 59"
+         ],
+         [
+          "eq",
+          " shall apply only in so far as the requirements for high-risk AI systems under this Regulation have been integrated in that Union harmonisation "
+         ],
+         [
+          "del",
+          "legislation.;"
+         ],
+         [
+          "ins",
+          "legislation.';"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -3434,7 +3480,69 @@
          "the following points are inserted: '(14a) \"micro, small and medium-sized enterprise\" or \"SME\" means a micro, small or medium-sized enterprise as defined in Article 2 of the Annex to Recommendation 2003/361/EC;;"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "dfdee2f08ff06a78",
+        "share": 0.97,
+        "ops": [
+         [
+          "del",
+          "in Article 3, "
+         ],
+         [
+          "eq",
+          "the following points"
+         ],
+         [
+          "del",
+          " (14a) and (14b)"
+         ],
+         [
+          "eq",
+          " are inserted: '(14a) "
+         ],
+         [
+          "del",
+          "micro,"
+         ],
+         [
+          "ins",
+          "\"micro,"
+         ],
+         [
+          "eq",
+          " small and medium-sized "
+         ],
+         [
+          "del",
+          "enterprise ('SME')"
+         ],
+         [
+          "ins",
+          "enterprise\" or \"SME\""
+         ],
+         [
+          "eq",
+          " means a micro, small or medium-sized enterprise as defined in Article 2 of the Annex to "
+         ],
+         [
+          "del",
+          "Commission "
+         ],
+         [
+          "eq",
+          "Recommendation "
+         ],
+         [
+          "del",
+          "2003/361/EC; (14b) small mid-cap enterprise ('SMC') means a small mid-cap enterprise as defined in point (2) of the Annex to Commission Recommendation (EU) 2025/1099';"
+         ],
+         [
+          "ins",
+          "2003/361/EC;;"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -3446,7 +3554,41 @@
          "\"small mid-cap enterprise\" or \"SMC\" means a small mid-cap enterprise as defined in point (2) of the Annex to Recommendation (EU) 2025/1099;'"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "dfdee2f08ff06a78",
+        "share": 0.96,
+        "ops": [
+         [
+          "del",
+          "in Article 3, the following points (14a) and (14b) are inserted: '(14a) micro, small and medium-sized enterprise ('SME') means a micro, small or medium-sized enterprise as defined in Article 2 of the Annex to Commission Recommendation 2003/361/EC; (14b) small mid-cap enterprise ('SMC')"
+         ],
+         [
+          "ins",
+          "\"small mid-cap enterprise\" or \"SMC\""
+         ],
+         [
+          "eq",
+          " means a small mid-cap enterprise as defined in point (2) of the Annex to "
+         ],
+         [
+          "del",
+          "Commission "
+         ],
+         [
+          "eq",
+          "Recommendation (EU) "
+         ],
+         [
+          "del",
+          "2025/1099';"
+         ],
+         [
+          "ins",
+          "2025/1099;'"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -3830,7 +3972,45 @@
          "the introductory part is replaced by the following: '1. In order to avoid fragmentation across the Union, the Commission shall adopt implementing acts specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes. Those implementing acts shall include common principles on the following issues:';"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "590e9124aaa5102d",
+        "share": 0.92,
+        "ops": [
+         [
+          "del",
+          "Article 58, paragraph 1,"
+         ],
+         [
+          "ins",
+          "the introductory part"
+         ],
+         [
+          "eq",
+          " is replaced by the following: '1. In order to avoid fragmentation across the Union, the Commission shall adopt implementing acts specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes. "
+         ],
+         [
+          "del",
+          "The"
+         ],
+         [
+          "ins",
+          "Those"
+         ],
+         [
+          "eq",
+          " implementing acts shall include common principles on the following "
+         ],
+         [
+          "del",
+          "issues: (a) eligibility and selection criteria for participation in the AI regulatory sandbox; (b) procedures for the application, participation, monitoring, exiting from and termination of the AI regulatory sandbox, including the sandbox plan and the exit report; (c) the terms and conditions applicable to the participants; (d) the detailed rules applicable to the governance of AI regulatory sandboxes covered under Article 57, including as regards the exercise of the tasks of the competent authorities and the coordination and cooperation at national and EU level.';"
+         ],
+         [
+          "ins",
+          "issues:';"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -4145,7 +4325,49 @@
          "the second subparagraph is replaced by the following: 'When issuing such guidelines, the Commission shall involve the Board and pay particular attention to the needs of SMEs, including start-ups, and SMCs, of local public authorities and of the sectors most likely to be affected by this Regulation.';"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "37e38d15fd4b2184",
+        "share": 0.88,
+        "ops": [
+         [
+          "del",
+          "in Article 96(1), "
+         ],
+         [
+          "eq",
+          "the second subparagraph is replaced by the following: 'When issuing such guidelines, the Commission shall "
+         ],
+         [
+          "ins",
+          "involve the Board and "
+         ],
+         [
+          "eq",
+          "pay particular attention to the needs of "
+         ],
+         [
+          "del",
+          "SMCs and SMEs"
+         ],
+         [
+          "ins",
+          "SMEs,"
+         ],
+         [
+          "eq",
+          " including start-ups,"
+         ],
+         [
+          "ins",
+          " and SMCs,"
+         ],
+         [
+          "eq",
+          " of local public authorities and of the sectors most likely to be affected by this Regulation.';"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -4516,7 +4738,11 @@
          "paragraph 2 is replaced by the following: '2. The Member States may be required to pay fees for the advice and support provided by the experts at a rate equivalent to the remuneration fees applicable to the Commission pursuant to the implementing act referred to in Article 68(1).';"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "183e449fb480d98b",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "a1b97fe85f924f88",
