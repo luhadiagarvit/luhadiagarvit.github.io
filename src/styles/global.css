@@ -979,6 +979,8 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 /* Quoted legal text. */
 .desk-redline, .desk-unit__text, .desk-prose__text { max-width: 75ch; margin: 0; font-size: 0.9375rem; line-height: 1.75; overflow-wrap: break-word; }
 .desk-redline--stacked { display: grid; gap: 0.625rem; }
+/* A grid item will not shrink below its longest word; a long web address would push past a phone screen. */
+.desk-redline__side { min-width: 0; }
 .desk-redline__side dt { margin: 0 0 0.125rem; font-size: 0.75rem; line-height: 1.4; color: var(--color-muted); }
 .desk-redline__side dd { margin: 0; }
 .desk-redline__side:first-child dd { color: var(--color-muted); }
