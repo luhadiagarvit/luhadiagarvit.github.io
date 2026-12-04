@@ -11,3 +11,6 @@ export function digestDescription(prose: ProseResult): string {
 		})
 		.join(" ");
 }
+
+/** The whole-law feed, announced in the head of the Desk front page and of each digest. */
+export const DIGEST_FEED = { href: "/desk/rss.xml", title: "Desk digests" };

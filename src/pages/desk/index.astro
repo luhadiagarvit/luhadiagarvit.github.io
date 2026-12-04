@@ -5,6 +5,7 @@ import Timeline from "@/components/desk/Timeline.astro";
 import PageLayout from "@/layouts/Base.astro";
 import { documentById, getCorpus, getDigests } from "@/utils/desk/data";
 import { formatDate } from "@/utils/desk/dates";
+import { DIGEST_FEED } from "@/utils/desk/feed";
 
 const corpus = getCorpus();
 const latest = getDigests()[0];
@@ -20,7 +21,7 @@ const describe = (documents: string[]) => {
 	const n = documents.length === 1 ? "1 text" : `${documents.length} texts`;
 	return first === last ? `${n}, ${formatDate(first)}.` : `${n}, from ${formatDate(first)} to ${formatDate(last)}.`;
 };
-const meta = { title: "Desk", description: "Tracking changes to EU AI legislation, clause by clause." };
+const meta = { title: "Desk", description: "Tracking changes to EU AI legislation, clause by clause.", feed: DIGEST_FEED };
 ---
 
 <PageLayout meta={meta}>

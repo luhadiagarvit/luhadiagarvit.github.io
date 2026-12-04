@@ -1075,6 +1075,8 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 .desk-page-end { padding-bottom: 3rem; }
 .desk-lede { max-width: 65ch; margin: 0 0 1.25rem; font-size: 0.875rem; line-height: 1.65; color: var(--color-muted); }
 .desk-note { margin: 0.25rem 0 0; color: var(--color-muted); }
+.desk-follow { margin: 0.5rem 0 1rem; font-size: 0.8125rem; }
+.desk-follow a { display: inline-block; padding: 0.25rem 0; margin: -0.25rem 0; }
 
 /* Links: a dashed underline, so they never read as inserted text (solid, thicker, shaded). */
 .desk-link { color: inherit; text-decoration-line: underline; text-decoration-style: dashed; text-decoration-color: var(--color-link); text-decoration-thickness: 1px; text-underline-offset: 0.3em; }
@@ -1325,7 +1327,7 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 	   for browsers without ::details-content. */
 	.desk-fold::details-content { content-visibility: visible; }
 	.desk-fold > summary { display: none; }
-	.desk-copy, .js .desk-copy, .desk-find, .desk-ask__examples { display: none; }
+	.desk-follow, .desk-copy, .js .desk-copy, .desk-find, .desk-ask__examples { display: none; }
 	.desk-question::details-content, .desk-question__law::details-content { content-visibility: visible; }
 	.desk-question__law > summary { display: none; }
 }

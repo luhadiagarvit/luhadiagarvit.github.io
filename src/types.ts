@@ -14,6 +14,8 @@ export interface SiteConfig {
 export interface SiteMeta {
 	articleDate?: string | undefined;
 	description?: string;
+	/** Feed announced in the page head, ahead of the site's own. */
+	feed?: { href: string; title: string } | undefined;
 	ogImage?: string | undefined;
 	title: string;
 }

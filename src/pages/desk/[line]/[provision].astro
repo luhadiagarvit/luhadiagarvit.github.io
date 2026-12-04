@@ -26,6 +26,8 @@ export function getStaticPaths() {
 }
 
 const { line, provision } = Astro.props;
+// The offline copy never changes, so there is nothing to follow.
+const offline = process.env.DESK_FROZEN === "1";
 const label = (id: string) => documentById(id)?.label ?? "Unknown text";
 const dateNote = (id: string) => {
 	const d = documentById(id);
@@ -62,6 +64,7 @@ const title = provisionTitle(provision);
 const meta = {
 	title: `${provisionHeading(provision)}, ${line.title}`,
 	description: `${line.title}, ${provisionHeading(provision)}: every version of the text and what changed between them.`,
+	feed: { href: `/desk/${line.id}/${provision.key}/rss.xml`, title: `${provisionHeading(provision)}, ${line.title}: changes` },
 };
 ---
 
@@ -77,6 +80,11 @@ const meta = {
 		<h1 class="desk-h1 desk-title">
 			<span class="desk-title__name">{name}</span>{title && <span class="sr-only"> — </span>}{title && <span class="desk-title__heading">{title}</span>}
 		</h1>
+		{!offline && (
+			<p class="desk-note desk-follow" data-pagefind-ignore>
+				Follow this page: <a class="desk-link" href={`/desk/${line.id}/${provision.key}/rss.xml`}>RSS</a>
+			</p>
+		)}
 		{options.length > 1 && <VersionSwitcher options={options} selected={selected} />}
 
 		{
@@ -88,7 +96,7 @@ const meta = {
 						<span class="desk-legend__ins">underlined and shaded</span>. A bar in the margin marks each passage that changed.
 					</p>
 					{comparisons.map((c, ci) => (
-						<section class="desk-comparison" aria-labelledby={`desk-h-c${ci}`}>
+						<section class="desk-comparison" id={`c-${c.to_doc}`} aria-labelledby={`desk-h-c${ci}`}>
 							<h3 id={`desk-h-c${ci}`} class="desk-h3 desk-comparison__head">
 								<span class="desk-comparison__side">From {label(c.from_doc)}{dateNote(c.from_doc) && <span class="desk-comparison__date">, {dateNote(c.from_doc)}</span>}</span>{" "}
 								<span class="desk-comparison__side">to {label(c.to_doc)}{dateNote(c.to_doc) && <span class="desk-comparison__date">, {dateNote(c.to_doc)}</span>}</span>

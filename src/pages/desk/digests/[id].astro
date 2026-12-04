@@ -3,6 +3,7 @@ import DigestView from "@/components/desk/DigestView.astro";
 import PageLayout from "@/layouts/Base.astro";
 import { getDigests } from "@/utils/desk/data";
 import { formatDate } from "@/utils/desk/dates";
+import { DIGEST_FEED } from "@/utils/desk/feed";
 
 export function getStaticPaths() {
 	return getDigests().map((digest) => ({ params: { id: digest.id }, props: { digest } }));
@@ -13,7 +14,7 @@ const KIND_NOTE = {
 	baseline: "Baseline: lists every difference between the two most recent texts that are compared.",
 	update: "Update: what changed since the previous run.",
 } as const;
-const meta = { title: `Desk digest, ${when}`, description: `Desk digest of ${when}.` };
+const meta = { title: `Desk digest, ${when}`, description: `Desk digest of ${when}.`, feed: DIGEST_FEED };
 ---
 
 <PageLayout meta={meta}>
