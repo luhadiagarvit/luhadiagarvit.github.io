@@ -1,0 +1,12 @@
+[
+  { "q": "How many years must a maker keep the technical papers for a risky AI?", "any": ["art-18/1", "art-18/1/a"] },
+  { "q": "Can a regulator let a risky AI skip the normal safety check in an emergency?", "any": ["art-46/2", "art-46/1"] },
+  { "q": "Does the break for small providers also cover the risk and accuracy rules?", "any": ["art-63/2"] },
+  { "q": "Can makers use sensitive personal data to look for bias in their AI?", "any": ["art-4a/1"] },
+  { "q": "Does a firm that sold a risky AI before the law began have to comply?", "any": ["art-111/2"] },
+  { "q": "How long can a real-world test of a risky AI run?", "any": ["art-60/4/f"] },
+  { "q": "Do public bodies have to assess the effect on rights before using a risky AI?", "any": ["art-27/1"] },
+  { "q": "How does a maker keep watching its AI after it is sold?", "any": ["art-72/1", "art-72/2"] },
+  { "q": "Should the EU have banned more kinds of AI?", "none": true },
+  { "q": "Does the GDPR let me train a language model on public web pages?", "none": true }
+]
