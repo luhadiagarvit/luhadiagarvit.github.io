@@ -6,6 +6,8 @@ import { formatDate } from "@/utils/desk/dates";
 const gaps = getManifest().coverage_gaps;
 const corrections = getCorrections();
 const corpus = getCorpus();
+// The offline copy has no feeds (the provision pages leave them out too).
+const offline = process.env.DESK_FROZEN === "1";
 const docLabel = (id: string) => documentById(id)?.label ?? id;
 // The source list is the one place that names documents by number (CELEX, or the Council's own).
 const docNumber = (d: { id: string; kind: string }) =>
@@ -108,11 +110,15 @@ const meta = { title: "Desk method", description: "How Desk compares texts and c
 			)
 		}
 
-		<h2 class="desk-h2">Following a page</h2>
-		<p>
-			Every article, recital and annex has its own feed. It gets a new item when a newer text changes it. No email
-			address is asked for or stored.
-		</p>
+		{!offline && (
+			<>
+				<h2 class="desk-h2">Following a page</h2>
+				<p>
+					Every article, recital and annex has its own feed. It gets a new item when a newer text changes it. No email
+					address is asked for or stored.
+				</p>
+			</>
+		)}
 
 		<h2 class="desk-h2">Corrections</h2>
 		{
