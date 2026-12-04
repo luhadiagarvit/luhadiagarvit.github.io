@@ -470,7 +470,7 @@
 .section { margin-top: 56px; }
 .section__head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 18px; gap: 12px; }
 .section__title { font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-accent); font-weight: 600; }
-.section__title::before { content: "// "; color: var(--color-muted); }
+.section__title::before { content: "// "; content: "// " / ""; color: var(--color-muted); }
 .section__more { font-size: 12px; color: var(--color-muted); text-decoration: none; }
 .section__more:hover { color: var(--color-accent); }
 .section__meta { font-size: 11px; color: var(--color-muted); }
@@ -544,12 +544,11 @@
 
 /* now — stamp */
 .now-stamp { font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 6px; }
-.now-stamp b { color: var(--color-accent); font-weight: 400; }
 
 /* now — ledger */
-.ledger__row { display: grid; grid-template-columns: 92px 24px 1fr auto; gap: 14px; padding: 9px 0; border-bottom: 1px dashed var(--color-rule); align-items: baseline; font-size: 13px; }
+.ledger__row { display: grid; grid-template-columns: 24px 1fr auto; gap: 14px; padding: 9px 0; border-bottom: 1px dashed var(--color-rule); align-items: baseline; font-size: 13px; }
 .ledger__row:last-child { border-bottom: none; }
-.ledger__week { color: var(--color-muted); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
+.ledger__week { margin: 14px 0 0; color: var(--color-muted); font-size: 11px; font-weight: 400; letter-spacing: 0.06em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
 .ledger__box { width: 13px; height: 13px; border: 1px solid var(--color-rule); border-radius: 2px; display: inline-flex; align-items: center; justify-content: center; font-size: 9px; color: var(--color-global-bg); transform: translateY(2px); }
 .ledger__box.is-done { background: var(--color-accent-2); border-color: var(--color-accent-2); }
 .ledger__box.is-doing { border-color: var(--color-accent); border-style: dashed; }
@@ -557,52 +556,74 @@
 .ledger__row.is-missed .ledger__text { color: var(--color-muted); text-decoration: line-through; text-decoration-style: dashed; }
 .ledger__state { font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); font-variant-numeric: tabular-nums; }
 .ledger__row.is-done .ledger__state { color: var(--color-accent-2); }
-.ledger__row.is-missed .ledger__state { color: oklch(55% 0.16 28); }
+.ledger__row.is-missed .ledger__state { color: light-dark(oklch(55% 0.16 28), oklch(72% 0.14 28)); }
 .ledger__row.is-doing .ledger__state { color: var(--color-accent); }
 
-/* now — commits-week */
-.commits-week { padding: 16px 0; border-bottom: 1px dashed var(--color-rule); }
-.commits-week:last-child { border-bottom: none; }
-.commits-week__head { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 8px; font-variant-numeric: tabular-nums; }
-.commits-week__head .score { color: var(--color-accent); }
-
-/* now — working on, hikes, habits */
+/* now — working on, hikes */
 .work { margin: 0; padding: 0; list-style: none; }
-.work__earlier { margin-top: 14px; }
-@media (max-width: 640px) { .work .ledger__row { grid-template-columns: 18px 1fr auto; } .work .ledger__week { display: none; } }
-.work__earlier > summary { width: fit-content; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); cursor: pointer; }
-.work__earlier > summary:hover { color: var(--color-accent); }
+.work__earlier { margin-top: 9px; }
+.work__earlier > summary, .hikes__earlier > summary { width: fit-content; padding: 5px 0; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); cursor: pointer; }
+.work__earlier > summary:hover, .hikes__earlier > summary:hover { color: var(--color-accent); }
 .ledger__row.is-open .ledger__text { color: var(--color-muted); }
-.ledger__box.is-open { border: 1px solid var(--color-rule); }
 h2.section__title { margin: 0; }
 .hikes__list { margin: 0; padding: 0; list-style: none; }
-.hike { display: grid; grid-template-columns: 1fr 64px; gap: 0 1.5rem; align-items: start; padding: 18px 0 0; border-bottom: 1px dashed var(--color-rule); }
+.hike { display: grid; grid-template-columns: 1fr 112px; grid-template-rows: auto 1fr; gap: 0 1.5rem; padding: 18px 0 0; border-bottom: 1px dashed var(--color-rule); }
+.hike__text { grid-area: 1 / 1; }
 .hike__name { margin: 0; font-size: 14px; font-weight: 500; line-height: 1.5; color: var(--color-accent-2); }
 .hike__meta, .hike__nums { margin: 2px 0 0; font-size: 12px; color: var(--color-muted); font-variant-numeric: tabular-nums; }
-.hike__route { width: 64px; height: 64px; }
-.hike__route path { fill: none; stroke: var(--color-muted); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
-.hike:hover .hike__route path { stroke: var(--color-accent); }
-.hike__plot { position: relative; grid-column: 1 / -1; margin-top: 10px; touch-action: pan-y; }
+.hike__replay { margin: -4px 0 -4px 0.75em; padding: 4px 0; border: 0; background: none; font: inherit; color: inherit; text-decoration: underline; text-decoration-color: var(--color-rule); text-underline-offset: 3px; cursor: pointer; }
+.hike__replay:hover { color: var(--color-accent); text-decoration-color: currentColor; }
+.hike__route { grid-area: 1 / 2 / 3 / 3; width: 112px; height: 112px; overflow: visible; }
+.hike__way { fill: none; stroke: var(--color-muted); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.hike__plot { position: relative; grid-area: 2 / 1; align-self: end; margin-top: 10px; touch-action: pan-y pinch-zoom; }
 .hike__plot svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .hike__area { fill: var(--color-card); }
 .hike__line { fill: none; stroke: var(--color-accent-2); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.hike:hover .hike__line { stroke: var(--color-accent); }
-.hike__peak { position: absolute; transform: translate(-50%, -135%); font-size: 11px; color: var(--color-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.hike__cursor { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--color-muted); pointer-events: none; }
-.hike__tip { position: absolute; bottom: 6px; margin-left: 8px; padding: 1px 6px; border: 1px solid var(--color-rule); background: var(--color-global-bg); font-size: 11px; color: var(--color-global-text); white-space: nowrap; pointer-events: none; }
-.hike__cursor[hidden], .hike__tip[hidden] { display: none; }
-.hikes__axis { display: flex; justify-content: space-between; margin: 6px 0 0; font-size: 11px; color: var(--color-muted); }
-.habits__row { display: grid; grid-template-columns: 5.5rem 1fr 5.5rem; gap: 0 1rem; align-items: center; padding: 9px 0; border-bottom: 1px dashed var(--color-rule); }
-.habits__row:last-child { border-bottom: 0; }
-.habits__label { font-size: 13px; color: var(--color-accent-2); }
-.habits__cells { display: grid; grid-template-columns: repeat(30, 1fr); gap: 2px; }
-.habits__cell { display: block; height: 12px; border: 1px solid var(--color-rule); border-radius: 1px; }
-.habits__cell--none { border-style: dashed; }
-.habits__cell--some { background: var(--color-card); }
-.habits__cell--yes, .habits__cell--mood-up { border-color: var(--color-accent-2); background: var(--color-accent-2); }
-.habits__cell--mood-flat { border-color: var(--color-muted); }
-.habits__cell--mood-down { border-color: var(--color-muted); background: linear-gradient(to top, var(--color-muted) 40%, transparent 40%); }
-.habits__count { font-size: 11px; text-align: right; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.hike__peak { position: absolute; top: 0; transform: translateX(-50%); font-size: 11px; line-height: 14px; color: var(--color-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hike__trace { fill: none; stroke: var(--color-accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+span.hike__walker { position: absolute; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: var(--color-accent); box-shadow: 0 0 0 2px var(--color-global-bg); pointer-events: none; }
+circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg); stroke-width: 1.5; }
+.hike__tip { position: absolute; top: 0; font-size: 11px; line-height: 14px; color: var(--color-global-text); white-space: nowrap; font-variant-numeric: tabular-nums; pointer-events: none; }
+.hike__trace, .hike__walker, .hike__tip { opacity: 0; }
+.hike__range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+.hike__plot:has(.hike__range:focus-visible) { outline: 2px solid var(--color-link); outline-offset: 4px; }
+@media screen {
+	.hike__trace, .hike__walker { transition: opacity 500ms; }
+	.hike__peak { transition: opacity 300ms; }
+	.hike.is-on .hike__trace, .hike.is-on .hike__walker, .hike.is-on .hike__tip { opacity: 1; transition-duration: 0s; }
+	/* The readout takes the peak's place while it shows. */
+	.hike.is-on .hike__peak { opacity: 0; transition-duration: 0s; }
+	/* The trail still ahead is faint: before a hike is walked, and while it is being walked. */
+	.hike.is-ahead .hike__line, .hike.is-ahead .hike__way { stroke: var(--color-rule); }
+}
+.hikes__motion { display: none; }
+/* A script sets data-theme, so these hold only where scripts run. */
+@media screen and (prefers-reduced-motion: no-preference) {
+	[data-theme] .hikes__motion { display: inline; }
+	[data-theme] .hike:not(.is-seen) .hike__line, [data-theme] .hike:not(.is-seen) .hike__way { stroke: var(--color-rule); }
+	[data-theme] .hike:not(.is-seen) .hike__peak { opacity: 0; }
+}
+@media (forced-colors: active) {
+	span.hike__walker { background: CanvasText; }
+}
+.hikes__axis { display: flex; justify-content: space-between; margin: 6px calc(112px + 1.5rem) 0 0; font-size: 11px; color: var(--color-muted); }
+.hikes__axis > span { display: flex; justify-content: center; width: 0; white-space: nowrap; }
+.hikes__axis > span:first-child { justify-content: start; }
+.hikes__axis > span:last-child { justify-content: end; }
+.hikes__earlier { margin-top: 13px; }
+.hikes__note { max-width: 65ch; margin: 18px 0 2.5rem; font-size: 11px; color: var(--color-muted); }
+@media (max-width: 640px) {
+	.hike { grid-template-columns: 1fr 72px; }
+	.hike__route { grid-area: 1 / 2; width: 72px; height: 72px; }
+	.hike__plot { grid-area: 2 / 1 / 3 / 3; }
+	.hike__replay { display: block; margin: 0; }
+	.hikes__axis { margin-right: 0; }
+}
+@media print {
+	.ledger__row.is-missed .ledger__state { color: oklch(55% 0.16 28); }
+	.hike__replay { display: none; }
+	.hikes__earlier::details-content, .work__earlier::details-content { content-visibility: visible; }
+}
 
 /* now — mood (v3.1 step 6: 5-tone valence palette + outline empty state) */
 .mood-grid { display: grid; grid-template-columns: repeat(15, 1fr); gap: 4px; max-width: 480px; }
@@ -1007,9 +1028,6 @@ h2.section__title { margin: 0; }
 @media (max-width: 640px) {
 	.stubs-row { grid-template-columns: 1fr; gap: 4px; }
 }
-
-/* now-page last-updated stamp — real rules live at line 534 above (`.now-stamp`,
- * `.now-stamp b`). Placeholder retired in v3 step 10. */
 
 /* legacy BootStream classes preserved as fallback per design v3 spec lines 158–180.
  * BootStream.astro stays on disk and may be re-mounted under the .boot-legacy

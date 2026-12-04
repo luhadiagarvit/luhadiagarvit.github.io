@@ -1,117 +1,189 @@
 ---
 import { getCollection } from "astro:content";
-import shapes from "@/content/now/route-shapes.json";
+import Hike from "@/components/now/Hike.astro";
 
-// Every hike on one shared scale, so the drawings can be compared. The route shape is only a
-// shape: it carries no coordinates.
 const hikes = (await getCollection("trails")).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-const routes: Record<string, string> = shapes;
-const W = 600;
-const H = 120;
-const maxKm = Math.max(12, ...hikes.map((h) => Math.ceil(h.data.km)));
-const top = Math.ceil(Math.max(...hikes.flatMap((h) => h.data.elevation_profile)) / 100) * 100;
-const y = (m: number) => H - (m / top) * (H - 14);
-const month = (d: Date) => d.toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
-
-const rows = hikes.map((h) => {
-	const p = h.data.elevation_profile;
-	const x = (i: number) => (i / (p.length - 1)) * (h.data.km / maxKm) * W;
-	const line = p.map((m, i) => `${i === 0 ? "M" : "L"}${x(i).toFixed(1)} ${y(m).toFixed(1)}`).join("");
-	const high = Math.max(...p);
-	const at = p.indexOf(high);
-	const sky = Math.max(0, y(high) - 20);
-	return {
-		id: h.id,
-		...h.data,
-		line,
-		area: `${line}L${x(p.length - 1).toFixed(1)} ${H}L0 ${H}Z`,
-		high,
-		left: (x(at) / W) * 100,
-		sky,
-		height: Math.round(((H - sky) / H) * 120),
-		topPct: ((y(high) - sky) / (H - sky)) * 100,
-		route: routes[h.id] ?? "",
-	};
-});
-const km = Math.round(hikes.reduce((s, h) => s + h.data.km, 0));
-const climb = hikes.reduce((s, h) => s + h.data.ascent_m, 0);
+const sum = (of: (d: (typeof hikes)[number]["data"]) => number) => hikes.reduce((s, h) => s + of(h.data), 0);
+const km = Math.round(sum((d) => d.km));
+const climb = sum((d) => d.ascent_m);
+// Charts are as wide as the longest hike; the axis is read in thirds.
+const maxKm = Math.ceil(Math.max(...hikes.map((h) => h.data.km)) / 3) * 3;
+const hours = sum((d) => (d.minutes ? d.duration_min / 60 : 0));
+const evenPace = hours > 0 ? sum((d) => (d.minutes ? d.km : 0)) / hours : 3;
+const year = hikes[0]?.data.date.getUTCFullYear();
+const recent = hikes.filter((h) => h.data.date.getUTCFullYear() === year);
+const earlier = hikes.slice(recent.length);
+const axis = [0, 1, 2, 3].map((third) => `${(maxKm / 3) * third} km`);
 ---
 
 {
-	rows.length > 0 && (
+	hikes.length > 0 && (
 		<section class="section hikes" aria-labelledby="hikes-h">
 			<div class="section__head">
 				<h2 class="section__title" id="hikes-h">on the trail</h2>
 				<a class="section__more" href="https://www.alltrails.com/members/garvit-luhadia-1" rel="noreferrer" target="_blank">alltrails →</a>
 			</div>
 			<p class="section__lede">
-				{rows.length} hikes, {km} km, {climb.toLocaleString("en-US")} m climbed. All drawn to the same scale.
+				{hikes.length} hikes: {km} km, {climb.toLocaleString("en-US")} m climbed.
+				<span class="hikes__motion">Each is walked again as you reach it. One second here was one hour there, rests included.</span>
 			</p>
 			<ol class="hikes__list">
-				{rows.map((r) => (
-					<li class="hike">
-						<div class="hike__text">
-							<h3 class="hike__name">{r.name}</h3>
-							<p class="hike__meta">
-								{r.park} · {month(r.date)}
-							</p>
-							<p class="hike__nums">
-								{r.km} km · {r.ascent_m} m up
-							</p>
-						</div>
-						{r.route && (
-							<svg class="hike__route" viewBox="0 0 100 100" role="img" aria-label={`Shape of the route: ${r.name}`}>
-								<path d={r.route} />
-							</svg>
-						)}
-						<div class="hike__plot" style={`height:${r.height}px`} data-profile={JSON.stringify(r.elevation_profile)} data-km={r.km} data-span={r.km / maxKm} data-top={top}>
-							<svg viewBox={`0 ${r.sky} ${W} ${H - r.sky}`} preserveAspectRatio="none" role="img" aria-label={`Height along the hike, highest point ${r.high} metres`}>
-								<path class="hike__area" d={r.area} />
-								<path class="hike__line" d={r.line} />
-							</svg>
-							<span class="hike__peak" style={`left:${r.left}%;top:${r.topPct}%`}>
-								{r.high} m
-							</span>
-							<span class="hike__cursor" hidden />
-							<span class="hike__tip" role="status" hidden />
-						</div>
-					</li>
-				))}
+				{recent.map((hike) => <Hike hike={hike} maxKm={maxKm} evenPace={evenPace} />)}
 			</ol>
 			<p class="hikes__axis" aria-hidden="true">
-				<span>0 km</span>
-				<span>{maxKm / 2} km</span>
-				<span>{maxKm} km</span>
+				{axis.map((label) => <span>{label}</span>)}
+			</p>
+			{earlier.length > 0 && (
+				<details class="hikes__earlier">
+					<summary>Earlier hikes ({earlier.length})</summary>
+					<ol class="hikes__list">
+						{earlier.map((hike) => <Hike hike={hike} maxKm={maxKm} evenPace={evenPace} />)}
+					</ol>
+					<p class="hikes__axis" aria-hidden="true">
+						{axis.map((label) => <span>{label}</span>)}
+					</p>
+				</details>
+			)}
+			<p class="hikes__note">
+				The height charts share one scale. The bottom of each chart is that hike's lowest point. For the climb, heights are averaged over 100 m of trail and rises
+				of 10 m or more count. Where the GPS jumped, a straight line joins the two sides.
+				<span class="hikes__motion">Hikes without recorded times move at the average pace of the others.</span>
 			</p>
 		</section>
 	)
 }
 
 <script>
-	// Point at a hike to read its distance and height there.
-	for (const plot of document.querySelectorAll<HTMLElement>(".hike__plot")) {
-		const profile: number[] = JSON.parse(plot.dataset.profile ?? "[]");
-		const km = Number(plot.dataset.km);
-		const span = Number(plot.dataset.span);
-		const cursor = plot.querySelector<HTMLElement>(".hike__cursor");
-		const tip = plot.querySelector<HTMLElement>(".hike__tip");
-		if (!cursor || !tip || profile.length < 2) continue;
-		const hide = () => {
-			cursor.hidden = true;
-			tip.hidden = true;
+	import { clock, fractionAt, linePath, type Point, points, valueAt, walked } from "@/utils/hikes";
+
+	// One second on the page is one hour on the trail.
+	const MINUTES_PER_SECOND = 60;
+	const REST_AT_THE_END = 700;
+	const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+	const walks = new Map<Element, () => void>();
+
+	for (const hike of document.querySelectorAll<HTMLElement>(".hike")) {
+		const plot = hike.querySelector<HTMLElement>(".hike__plot")!;
+		const tip = plot.querySelector<HTMLElement>(".hike__tip")!;
+		const range = plot.querySelector<HTMLInputElement>(".hike__range")!;
+		const replay = hike.querySelector<HTMLButtonElement>(".hike__replay")!;
+		const heights: number[] = JSON.parse(hike.dataset.heights!);
+		const minutes: number[] = JSON.parse(hike.dataset.minutes!);
+		const km = Number(hike.dataset.km);
+		const span = Number(hike.dataset.span);
+		const line = points(plot.querySelector(".hike__line")!.getAttribute("d")!);
+		const way = points(hike.querySelector(".hike__way")?.getAttribute("d") ?? "");
+
+		const draw = (track: Point[], box: Element | null, place: (walker: HTMLElement | SVGElement, at: Point) => void, f: number) => {
+			if (!box || track.length < 2) return;
+			const { at, done } = walked(track, f);
+			box.querySelector(".hike__trace")!.setAttribute("d", linePath(done));
+			place(box.querySelector(".hike__walker")!, at);
 		};
-		plot.addEventListener("pointermove", (e) => {
+		const words = (f: number) =>
+			[
+				`${(f * km).toFixed(1)} km`,
+				`${Math.round(valueAt(heights, f)).toLocaleString("en-US")} m`,
+				...(hike.dataset.timed === undefined ? [] : [clock(valueAt(minutes, f))]),
+			].join(" · ");
+		const show = (f: number) => {
+			draw(line, plot, (walker, [x, y]) => (walker.style.cssText = `left:${x / 10}%;top:${y}px`), f);
+			draw(way, hike.querySelector(".hike__route"), (walker, [x, y]) => walker.setAttribute("transform", `translate(${x} ${y})`), f);
+			// The readout slides along with the walker and stays inside the chart.
+			const along = `${f * span * 100}%`;
+			tip.style.left = along;
+			tip.style.transform = `translateX(-${along})`;
+			tip.textContent = words(f);
+		};
+
+		// is-ahead: the trail is still ahead, drawn faint. is-on: the walker shows. is-seen: the hike has been walked.
+		let frame = 0;
+		const rest = () => {
+			cancelAnimationFrame(frame);
+			frame = 0;
+			hike.classList.remove("is-ahead", "is-on");
+			hike.classList.add("is-seen");
+		};
+		const walk = () => {
+			rest();
+			hike.classList.add("is-ahead", "is-on");
+			const end = ((minutes.at(-1) ?? 0) / MINUTES_PER_SECOND) * 1000 + REST_AT_THE_END;
+			let passed = 0;
+			let last: number | undefined;
+			const step = (now: number) => {
+				// Frames are added up, so time away from the page does not count.
+				passed += Math.min(now - (last ?? now), 100);
+				last = now;
+				show(fractionAt(minutes, (passed / 1000) * MINUTES_PER_SECOND));
+				if (passed < end) frame = requestAnimationFrame(step);
+				else rest();
+			};
+			frame = requestAnimationFrame(step);
+		};
+		const point = (f: number) => {
+			rest();
+			hike.classList.add("is-on");
+			show(f);
+		};
+		const readOut = () => {
+			const f = range.valueAsNumber / 100;
+			walks.delete(plot);
+			point(f);
+			range.setAttribute("aria-valuetext", words(f));
+		};
+		const leave = () => {
+			if (frame !== 0) return;
+			// The slider keeps its place while it has the focus.
+			if (document.activeElement === range) readOut();
+			else hike.classList.remove("is-on");
+		};
+		const follow = (e: MouseEvent) => {
 			const box = plot.getBoundingClientRect();
-			const at = (e.clientX - box.left) / box.width / span;
-			if (at < 0 || at > 1) return hide();
-			const m = profile[Math.round(at * (profile.length - 1))] ?? 0;
-			const left = at * span * 100;
-			cursor.style.left = `${left}%`;
-			tip.style.left = `${Math.min(left, 78)}%`;
-			tip.textContent = `${(at * km).toFixed(1)} km · ${m} m`;
-			cursor.hidden = false;
-			tip.hidden = false;
+			const f = (e.clientX - box.left) / box.width / span;
+			if (f >= 0 && f <= 1) point(f);
+			else leave();
+		};
+
+		// A finger moves the walker if its readout shows when the finger comes down; otherwise it scrolls the page.
+		let drags = false;
+		plot.addEventListener("pointerdown", () => (drags = frame === 0 && hike.classList.contains("is-on")));
+		plot.addEventListener("pointermove", (e) => {
+			// Passing over a hike does not stop its walk.
+			if (frame === 0 && (drags || e.pointerType !== "touch")) follow(e);
 		});
-		plot.addEventListener("pointerleave", hide);
+		plot.addEventListener("click", (e) => {
+			follow(e);
+			if (hike.classList.contains("is-on")) walks.delete(plot);
+		});
+		plot.addEventListener("pointercancel", leave);
+		// A finger leaves the screen after a tap; the readout stays until the next tap elsewhere.
+		plot.addEventListener("pointerleave", (e) => e.pointerType !== "touch" && leave());
+		document.addEventListener("pointerdown", (e) => !plot.contains(e.target as Node) && leave());
+
+		range.hidden = false;
+		range.setAttribute("aria-valuetext", words(0));
+		range.addEventListener("focus", readOut);
+		range.addEventListener("input", readOut);
+		range.addEventListener("blur", leave);
+
+		if (still) {
+			hike.classList.add("is-seen");
+			continue;
+		}
+		replay.hidden = false;
+		replay.addEventListener("click", walk);
+		walks.set(plot, walk);
 	}
+
+	const arrivals = new IntersectionObserver(
+		(entries) => {
+			for (const { isIntersecting, target } of entries) {
+				if (!isIntersecting) continue;
+				arrivals.unobserve(target);
+				walks.get(target)?.();
+			}
+		},
+		{ threshold: 0.6 },
+	);
+	for (const plot of walks.keys()) arrivals.observe(plot);
 </script>

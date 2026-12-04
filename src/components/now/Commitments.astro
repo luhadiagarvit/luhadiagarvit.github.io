@@ -1,22 +1,18 @@
 ---
-import { getCollection } from "astro:content";
+import { type CollectionEntry, getCollection } from "astro:content";
+import Week from "@/components/now/Week.astro";
+import { isoWeek } from "@/utils/week";
 
-type Entry = Awaited<ReturnType<typeof getCollection<"commitments">>>[number];
-
-// The newest logged week is open; earlier weeks fold away. An old week's unfinished items are
-// "left open", never still "in progress".
-const all = await getCollection("commitments");
-const weeks = new Map<string, Entry[]>();
-for (const e of [...all].sort((a, b) => b.data.week.localeCompare(a.data.week) || a.data.order - b.data.order)) {
-	weeks.set(e.data.week, [...(weeks.get(e.data.week) ?? []), e]);
+// The newest logged week is open; earlier weeks fold away.
+const weeks = new Map<string, CollectionEntry<"commitments">[]>();
+for (const entry of (await getCollection("commitments")).sort(
+	(a, b) => b.data.week.localeCompare(a.data.week) || a.data.order - b.data.order,
+)) {
+	weeks.set(entry.data.week, [...(weeks.get(entry.data.week) ?? []), entry]);
 }
-const [newest, ...earlier] = [...weeks.entries()];
-const label = (week: string) => {
-	const m = /^(\d{4})-W(\d{2})$/.exec(week);
-	return m ? `week ${Number(m[2])} of ${m[1]}` : week;
-};
-const state = (e: Entry, current: boolean) =>
-	e.data.state === "done" ? "done" : e.data.state === "missed" ? "missed" : current ? "in progress" : "left open";
+const [newest, ...earlier] = weeks;
+const label = (week: string) => `week ${Number(week.slice(6))} of ${week.slice(0, 4)}`;
+const thisWeek = isoWeek(new Date());
 ---
 
 {
@@ -26,30 +22,15 @@ const state = (e: Entry, current: boolean) =>
 				<h2 class="section__title" id="work-h">working on</h2>
 				<span class="section__meta">{label(newest[0])}</span>
 			</div>
-			<ul class="work">
-				{newest[1].map((e) => (
-					<li class={`ledger__row is-${e.data.state}`}>
-						<span class="ledger__week">{label(newest[0]).replace(/ of \d+$/, "")}</span>
-						<span class={`ledger__box is-${e.data.state}`} aria-hidden="true">{e.data.state === "done" ? "✓" : ""}</span>
-						<span class="ledger__text">{e.data.text}</span>
-						<span class="ledger__state">{state(e, true)}</span>
-					</li>
-				))}
-			</ul>
+			<Week entries={newest[1]} over={newest[0] < thisWeek} />
 			{earlier.length > 0 && (
 				<details class="work__earlier">
 					<summary>Earlier weeks</summary>
 					{earlier.map(([week, entries]) => (
-						<ul class="work">
-							{entries.map((e) => (
-								<li class={`ledger__row is-${e.data.state === "doing" ? "open" : e.data.state}`}>
-									<span class="ledger__week">{week}</span>
-									<span class={`ledger__box is-${e.data.state === "doing" ? "open" : e.data.state}`} aria-hidden="true">{e.data.state === "done" ? "✓" : ""}</span>
-									<span class="ledger__text">{e.data.text}</span>
-									<span class="ledger__state">{state(e, false)}</span>
-								</li>
-							))}
-						</ul>
+						<>
+							<h3 class="ledger__week">{label(week)}</h3>
+							<Week entries={entries} over />
+						</>
 					))}
 				</details>
 			)}

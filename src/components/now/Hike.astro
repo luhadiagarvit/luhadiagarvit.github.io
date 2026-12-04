@@ -1,0 +1,64 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { clock, linePath, type Point } from "@/utils/hikes";
+
+interface Props {
+	hike: CollectionEntry<"trails">;
+	/** The width of every height chart, in km. */
+	maxKm: number;
+	/** The pace for a hike without times, in km an hour. */
+	evenPace: number;
+}
+const { hike, maxKm, evenPace } = Astro.props;
+const { name, park, date, km, ascent_m, duration_min, minutes, route = [], elevation_profile: heights } = hike.data;
+
+// One scale for every chart: 1000 units are maxKm, one unit down is one pixel.
+const PX_PER_M = 0.18;
+const SKY = 20;
+const high = Math.max(...heights);
+const low = Math.min(...heights);
+const tall = Math.round(SKY + (high - low) * PX_PER_M) + 2;
+const round = (n: number) => Math.round(n * 10) / 10;
+const x = (i: number) => round((i / (heights.length - 1)) * (km / maxKm) * 1000);
+const line = heights.map((m, i): Point => [x(i), round(SKY + (high - m) * PX_PER_M)]);
+const way = route.flatMap((v, i): Point[] => (i % 2 === 0 ? [[v, route[i + 1] ?? 0]] : []));
+const month = date.toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+---
+
+<li
+	class="hike"
+	data-km={km}
+	data-span={km / maxKm}
+	data-heights={JSON.stringify(heights)}
+	data-minutes={JSON.stringify(minutes ?? [0, (km / evenPace) * 60])}
+	data-timed={minutes ? "" : undefined}
+>
+	<div class="hike__text">
+		<h3 class="hike__name">{name}</h3>
+		<p class="hike__meta">{park} · {month}</p>
+		<p class="hike__nums">
+			{km.toFixed(1)} km · {ascent_m.toLocaleString("en-US")} m up{duration_min > 0 && ` · ${clock(duration_min)}`}
+			<button class="hike__replay" type="button" aria-label={`Replay ${name}`} hidden>replay</button>
+		</p>
+	</div>
+	{
+		way.length > 0 && (
+			<svg class="hike__route" viewBox="0 0 100 100" aria-hidden="true">
+				<path class="hike__way" d={linePath(way)} />
+				<path class="hike__trace" />
+				<circle class="hike__walker" r="3.5" />
+			</svg>
+		)
+	}
+	<div class="hike__plot" style={`height:${tall}px`}>
+		<svg viewBox={`0 0 1000 ${tall}`} preserveAspectRatio="none" role="img" aria-label={`Height along the hike, from ${low} to ${high} metres`}>
+			<path class="hike__area" d={`${linePath(line)}L${x(heights.length - 1)} ${tall}L0 ${tall}Z`} />
+			<path class="hike__line" d={linePath(line)} />
+			<path class="hike__trace" />
+		</svg>
+		<span class="hike__peak" aria-hidden="true" style={`left:clamp(1.5rem, ${x(heights.indexOf(high)) / 10}%, calc(100% - 1.5rem))`}>{high.toLocaleString("en-US")} m</span>
+		<span class="hike__walker" aria-hidden="true"></span>
+		<span class="hike__tip" aria-hidden="true"></span>
+		<input class="hike__range" type="range" min="0" max="100" value="0" aria-label={`Position along ${name}`} hidden />
+	</div>
+</li>

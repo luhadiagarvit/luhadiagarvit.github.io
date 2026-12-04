@@ -1,0 +1,28 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+	entries: CollectionEntry<"commitments">[];
+	/** A finished week's unfinished items are left open, no longer in progress. */
+	over: boolean;
+}
+const { entries, over } = Astro.props;
+const WORDS = { done: "done", missed: "missed", doing: "in progress", open: "left open" };
+---
+
+<ul class="work">
+	{
+		entries.map(({ data }) => {
+			const state = data.state === "doing" && over ? "open" : data.state;
+			return (
+				<li class={`ledger__row is-${state}`}>
+					<span class={`ledger__box is-${state}`} aria-hidden="true">
+						{state === "done" ? "✓" : ""}
+					</span>
+					<span class="ledger__text">{data.text}</span>
+					<span class="ledger__state">{WORDS[state]}</span>
+				</li>
+			);
+		})
+	}
+</ul>

@@ -14,6 +14,7 @@
 		"embeddings": "node scripts/build-embeddings.mjs",
 		"portrait:render": "node scripts/render-portrait.mjs",
 		"trails:import": "node scripts/parse-gpx.mjs",
+		"test": "node --test scripts/*.test.mjs \"src/utils/**/*.test.ts\"",
 		"sync:obsidian": "node scripts/sync-obsidian.mjs",
 		"desk:frozen": "DESK_FROZEN=1 astro build && pagefind --site dist && rm -f desk-frozen.zip && (cd dist && zip -qr ../desk-frozen.zip .)"
 	},
