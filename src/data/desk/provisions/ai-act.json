@@ -11152,41 +11152,7 @@
          "The Commission is empowered to adopt delegated acts in accordance with Article 73 to amend the list in Annex III by removing high-risk AI systems where both of the following conditions are fulfilled:"
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "5c21cade4e7e13e2",
-        "share": 0.94,
-        "ops": [
-         [
-          "eq",
-          "The Commission is empowered to adopt delegated acts in accordance with Article 73 to "
-         ],
-         [
-          "del",
-          "update"
-         ],
-         [
-          "ins",
-          "amend"
-         ],
-         [
-          "eq",
-          " the list in Annex III by "
-         ],
-         [
-          "del",
-          "adding"
-         ],
-         [
-          "ins",
-          "removing"
-         ],
-         [
-          "eq",
-          " high-risk AI systems where both of the following conditions are fulfilled:"
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -31231,25 +31197,7 @@
          "In the event of restriction, suspension or withdrawal of a designation, the notifying authority shall:"
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "06ec5a68d5a4d73e",
-        "share": 0.87,
-        "ops": [
-         [
-          "eq",
-          "In the event of restriction, suspension or withdrawal of "
-         ],
-         [
-          "del",
-          "notification, or where the notified body has ceased its activity, the notifying authority shall take appropriate steps to ensure that the files of that notified body are either taken over by another notified body or kept available for the responsible notifying authorities at their request."
-         ],
-         [
-          "ins",
-          "a designation, the notifying authority shall:"
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -83225,29 +83173,7 @@
          "1. The name, address and contact details of the provider;"
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "c0cd6822cf4facf4",
-        "share": 0.9,
-        "ops": [
-         [
-          "eq",
-          "1. "
-         ],
-         [
-          "del",
-          "Name,"
-         ],
-         [
-          "ins",
-          "The name,"
-         ],
-         [
-          "eq",
-          " address and contact details of the provider;"
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -83259,29 +83185,7 @@
          "2. Where submission of information is carried out by another person on behalf of the provider, the name, address and contact details of that person;"
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "5a50dfe190c5774c",
-        "share": 0.96,
-        "ops": [
-         [
-          "eq",
-          "2. Where submission of information is carried out by another person on behalf of the "
-         ],
-         [
-          "del",
-          "operator,"
-         ],
-         [
-          "ins",
-          "provider,"
-         ],
-         [
-          "eq",
-          " the name, address and contact details of that person;"
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -83293,25 +83197,7 @@
          "3. The name, address and contact details of the authorised representative, where applicable;"
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "7aba1882aae0c617",
-        "share": 0.85,
-        "ops": [
-         [
-          "del",
-          "2. Name,"
-         ],
-         [
-          "ins",
-          "3. The name,"
-         ],
-         [
-          "eq",
-          " address and contact details of the authorised representative, where applicable;"
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -83323,33 +83209,7 @@
          "4. The AI system trade name and any additional unambiguous reference allowing the identification and traceability of the AI system;"
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "91c00f6e6b99499b",
-        "share": 0.85,
-        "ops": [
-         [
-          "del",
-          "3."
-         ],
-         [
-          "ins",
-          "4. The"
-         ],
-         [
-          "eq",
-          " AI system trade name and any additional unambiguous reference allowing "
-         ],
-         [
-          "ins",
-          "the "
-         ],
-         [
-          "eq",
-          "identification and traceability of the AI system;"
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -83361,25 +83221,7 @@
          "5. A description of the intended purpose of the AI system;"
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "8cef2c58e70ca7fb",
-        "share": 0.82,
-        "ops": [
-         [
-          "del",
-          "4. Description"
-         ],
-         [
-          "ins",
-          "5. A description"
-         ],
-         [
-          "eq",
-          " of the intended purpose of the AI system;"
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -83415,25 +83257,7 @@
          "8. The status of the AI system (on the market, or in service; no longer placed on the market/in service, recalled);"
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "74f7f28ba9e4b602",
-        "share": 0.91,
-        "ops": [
-         [
-          "del",
-          "5. Status"
-         ],
-         [
-          "ins",
-          "8. The status"
-         ],
-         [
-          "eq",
-          " of the AI system (on the market, or in service; no longer placed on the market/in service, recalled);"
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -83445,41 +83269,7 @@
          "9. Any Member States in which the AI system has been placed on the market, put into service or made available in the Union."
         ]
        ],
-       "tags": [],
-       "from_hint": {
-        "unit": "fa9763b3b7c4e97a",
-        "share": 0.92,
-        "ops": [
-         [
-          "del",
-          "8."
-         ],
-         [
-          "ins",
-          "9. Any"
-         ],
-         [
-          "eq",
-          " Member States in which the AI system"
-         ],
-         [
-          "del",
-          " is or"
-         ],
-         [
-          "eq",
-          " has been placed on the market, put into service or made available in the "
-         ],
-         [
-          "del",
-          "Union;"
-         ],
-         [
-          "ins",
-          "Union."
-         ]
-        ]
-       }
+       "tags": []
       },
       {
        "from_unit": null,
@@ -83642,11 +83432,7 @@
          "1. Name, address and contact details of the provider"
         ]
        ],
-       "tags": [],
-       "to_hint": {
-        "unit": "73f57927a52516c4",
-        "share": 1.0
-       }
+       "tags": []
       }
      ]
     },
@@ -84068,11 +83854,7 @@
          "9. Any Member States in which the AI system has been placed on the market, put into service or made available in the Union."
         ]
        ],
-       "tags": [],
-       "to_hint": {
-        "unit": "96772d2d8bfc3e66",
-        "share": 0.96
-       }
+       "tags": []
       }
      ]
     }
