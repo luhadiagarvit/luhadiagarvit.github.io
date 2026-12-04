@@ -1,0 +1,50 @@
+---
+import { documentById, getUnit } from "@/utils/desk/data";
+import { DELETED_LABEL, isPlaceholder, pointDepth } from "@/utils/desk/display";
+import { formatDate } from "@/utils/desk/dates";
+import { heldNames, heldShade, heldUnits } from "@/utils/desk/held";
+import type { Provision } from "@/utils/desk/types";
+
+interface Props {
+	provision: Provision;
+	/** The documents with text for this provision, oldest first (three or more). */
+	versions: string[];
+}
+const { provision, versions } = Astro.props;
+const names = heldNames(versions.map((id) => documentById(id)?.date ?? ""), formatDate);
+const units = heldUnits(provision, versions, (id) => getUnit(id)?.text ?? "").flatMap(({ id, runs }) => {
+	const unit = getUnit(id);
+	return unit ? [{ unit, runs }] : [];
+});
+// Each run carries its shade as --held (0 to 1); the CSS turns it into a wash behind the words.
+const shade = (since: number) => {
+	const s = heldShade(since, versions.length);
+	return s > 0 ? `--held: ${s}` : undefined;
+};
+// Runs and their screen-reader names stay on one line: a line break between tags would render
+// as a space inside the text.
+---
+
+<section class="desk-panel desk-held" data-desk-panel="held" aria-labelledby="desk-h-held" data-pagefind-ignore>
+	<h2 id="desk-h-held" class="desk-h2">What lasted</h2>
+	<p class="desk-legend">
+		The newest text. The stronger the shading behind a word, the longer that word has stayed the same. Removed words
+		are not shown here; see Changes.
+	</p>
+	<ul class="desk-held__key" aria-label="Shading key">
+		{names.map((name, i) => <li><span class="desk-held__run" style={shade(i)}>{name}</span></li>)}
+	</ul>
+	{
+		units.map(({ unit, runs }) => (
+			<div
+				class:list={["desk-unit", { "desk-unit--heading": unit.kind === "article" || unit.kind === "annex" }]}
+				style={pointDepth(unit) > 0 ? `--desk-depth: ${pointDepth(unit)}` : undefined}
+			>
+				<cite class="desk-cite">{unit.locator}</cite>
+				{unit.text.trim() !== "" && (
+					<p class="desk-unit__text">{isPlaceholder(unit.text) ? <span class="desk-deleted">{DELETED_LABEL}</span> : runs.map((r) => <span class="desk-held__run" style={shade(r.since)}><span class="sr-only">{`${names[r.since]}: `}</span>{r.text}</span>)}</p>
+				)}
+			</div>
+		))
+	}
+</section>

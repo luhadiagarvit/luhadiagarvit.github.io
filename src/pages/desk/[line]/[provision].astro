@@ -3,6 +3,7 @@ import ChangePair from "@/components/desk/ChangePair.astro";
 import Cite from "@/components/desk/Cite.astro";
 import UnitText from "@/components/desk/UnitText.astro";
 import VersionSwitcher from "@/components/desk/VersionSwitcher.astro";
+import WhatHeld from "@/components/desk/WhatHeld.astro";
 import PageLayout from "@/layouts/Base.astro";
 import { documentById, getCorpus, getLinks, getProvisions, getUnit, unitHref } from "@/utils/desk/data";
 import {
@@ -40,9 +41,12 @@ const lastComparison = provision.comparisons[provision.comparisons.length - 1];
 const hasChanges = !!lastComparison?.pairs.some((p) => p.status !== "unchanged");
 const newest = versionIds[versionIds.length - 1];
 const selected = hasChanges ? "changes" : (newest ?? "");
+// With three or more versions, "What lasted" shades the newest text by how long each word has stood.
+const showHeld = versionIds.length >= 3;
 // Short labels in the switcher ("As adopted" on the AI Act page), each with its date.
 const options = [
 	...(provision.comparisons.length > 0 ? [{ value: "changes", label: "Changes" }] : []),
+	...(showHeld ? [{ value: "held", label: "What lasted" }] : []),
 	...versionIds.map((id) => {
 		const detail = dateNote(id);
 		return { value: id, label: shortDocLabel(label(id), line.title), ...(detail ? { detail } : {}) };
@@ -121,6 +125,8 @@ const meta = {
 				</section>
 			)
 		}
+
+		{showHeld && <WhatHeld provision={provision} versions={versionIds} />}
 
 		{
 			versionIds.map((id) => (

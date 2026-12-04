@@ -998,6 +998,17 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 .desk-fold > summary:focus-visible, .desk-reuse > summary:focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; }
 .desk-fold[open] > summary { margin-bottom: 1rem; }
 
+/* What lasted: the newest text, each word shaded by how long it has stayed the same (--held, 0 to
+   1, set on each run). Only the shading changes; the text keeps its full contrast. */
+.desk-held { --desk-held-max: 32%; }
+[data-theme="dark"] .desk-held { --desk-held-max: 18%; }
+.desk-held__run { background: color-mix(in oklch, var(--color-global-text) calc(var(--held, 0) * var(--desk-held-max)), transparent); }
+.desk-held > .desk-legend { margin-bottom: 0.75rem; }
+.desk-held__key { display: flex; flex-wrap: wrap; gap: 0.375rem 0.75rem; margin: 0 0 2rem; padding: 0; list-style: none; font-size: 0.8125rem; }
+.desk-held__key .desk-held__run { padding: 0 0.375rem; border: 1px solid var(--color-rule); }
+/* Copied text leaves out the screen-reader names of the runs. */
+.desk-held .sr-only { -webkit-user-select: none; user-select: none; }
+
 /* Version text. The cite line names each passage above it. */
 .desk-unit:target { border-left-color: var(--color-link); background: var(--color-card); }
 .desk-unit--quote { border-left-color: var(--color-rule); }
@@ -1175,6 +1186,8 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 
 @media print {
 	.desk-switcher, .js .desk-switcher { display: none; }
+	/* The shading is a screen aid, and every version prints in full anyway. */
+	.desk-held, .js .desk-panel.desk-held:not([data-current]) { display: none; }
 	.js .desk-panel:not([data-current]) { display: block; }
 	.js .desk-panel + .desk-panel { margin-top: 3.5rem; }
 	/* Folded passages print in full. A script in the provision page also opens closed folds
