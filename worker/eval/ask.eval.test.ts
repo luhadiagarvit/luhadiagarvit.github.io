@@ -2,7 +2,7 @@
 // Run it with `pnpm eval` after setting GEMINI_API_KEY in your terminal. Not part of `pnpm test`.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { handleDeskAsk } from "../src/desk-ask";
+import { handleDeskAsk, type Trace } from "../src/desk-ask";
 // @ts-expect-error plain JS helper
 import { localD1, siteDocuments } from "./local-env.mjs";
 
@@ -32,12 +32,24 @@ describe.skipIf(!process.env.GEMINI_API_KEY)("question test set", () => {
 		let right = 0;
 		for (const { q, any, none } of QUESTIONS) {
 			const started = Date.now();
-			const res = await handleDeskAsk(new Request("https://x/api/desk/ask", { method: "POST", body: JSON.stringify({ question: q }) }), env);
+			const steps: string[] = [];
+			const trace: Trace = (event) => {
+				if (event.step === "articles") return void steps.push(`articles: ${event.ids.join(", ") || "none"}`);
+				// A pick is dropped when it names no clause, names a heading, or repeats a clause.
+				const seen = new Set<unknown>();
+				const picks = event.picks.map((p) => {
+					const dropped = !p.key || !p.key.includes("/") || seen.has(p.clause);
+					seen.add(p.clause);
+					return `${p.key ?? `no clause ${String(p.clause)}`} (${String(p.shows)})${dropped ? " DROPPED" : ""}`;
+				});
+				steps.push(`picks: ${picks.join(", ") || "none"}`);
+			};
+			const res = await handleDeskAsk(new Request("https://x/api/desk/ask", { method: "POST", body: JSON.stringify({ question: q }) }), env, fetch, trace);
 			const { passages = [], error } = (await res.json()) as { passages?: Shown[]; error?: string };
 			const ok = !error && (none ? passages.length === 0 : passages.some((p) => any!.some((key) => reads(p, key))));
 			const summary = passages.map((p) => `${p.shows.join("+")}: ${p.locator} (${p.lines.filter((l) => !l.dim).length} lines)`);
 			if (ok) right++;
-			lines.push(`${ok ? "right" : "WRONG"}  ${q}  (${Date.now() - started} ms)\n       ${error ?? (summary.join(", ") || "no passages")}`);
+			lines.push(`${ok ? "right" : "WRONG"}  ${q}  (${Date.now() - started} ms)\n       ${error ?? (summary.join(", ") || "no passages")}${steps.map((l) => `\n       ${l}`).join("")}`);
 		}
 		console.log(`${lines.join("\n")}\n\n${MODEL}: ${right} of ${QUESTIONS.length} right`);
 		expect(right).toBe(QUESTIONS.length);

@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 // @ts-expect-error plain JS helper
 import { localD1 } from "../eval/local-env.mjs";
-import { handleDeskAsk, readArticles, readPicks, toPassages } from "./desk-ask";
+import { articleLine, handleDeskAsk, readArticles, readPicks, toPassages } from "./desk-ask";
 
 describe("readArticles", () => {
 	const known = ["art-1", "art-2", "art-3", "art-4", "art-5", "art-6", "anx-iii"];
@@ -13,6 +13,30 @@ describe("readArticles", () => {
 	});
 	it("throws on a reply that is not the agreed shape", () => {
 		for (const raw of ["", "not json", "[]", "null", '{"articles":"art-5"}']) expect(() => readArticles(raw, known)).toThrow();
+	});
+});
+
+describe("articleLine", () => {
+	it("is the heading and how the article starts", () => {
+		expect(articleLine("art-63", "Derogations", "Micro enterprises may comply.")).toBe("art-63: Derogations \u2014 Micro enterprises may comply.");
+	});
+	it("is the heading alone when nothing follows it", () => {
+		expect(articleLine("art-63", "Derogations", undefined)).toBe("art-63: Derogations");
+		expect(articleLine("art-63", "Derogations", "  ")).toBe("art-63: Derogations");
+	});
+	it("does not cut a start of 100 characters or fewer", () => {
+		const exact = `${"word ".repeat(19)}wordy`;
+		expect(exact).toHaveLength(100);
+		expect(articleLine("a", "H", exact)).toBe(`a: H \u2014 ${exact}`);
+	});
+	it("cuts a longer start at a word end and says so", () => {
+		const long = `${"word ".repeat(19)}wordy tail`;
+		expect(articleLine("a", "H", long)).toBe(`a: H \u2014 ${"word ".repeat(19)}wordy\u2026`);
+		// A cut inside a word backs up to the word before.
+		const inside = `${"word ".repeat(19)}wordsmith`;
+		expect(articleLine("a", "H", inside)).toBe(`a: H \u2014 ${"word ".repeat(19).trimEnd()}\u2026`);
+		// One word longer than the limit is cut where it stands.
+		expect(articleLine("a", "H", "x".repeat(150))).toBe(`a: H \u2014 ${"x".repeat(100)}\u2026`);
 	});
 });
 
@@ -294,11 +318,13 @@ describe("handleDeskAsk", () => {
 	it("shows the model the headings of the newest text, then the chosen articles with the dates and the fines", async () => {
 		const s = setup();
 		await ask(s);
-		expect(promptOf(s, 0)).toContain("art-5: Prohibited AI practices\nart-7: Other");
+		expect(promptOf(s, 0)).toContain("art-5: Prohibited AI practices \u2014 The following AI practices shall be prohibited:\nart-7: Other \u2014 unrelated matter");
 		expect(promptOf(s, 0)).not.toContain("art-5/1");
 		// Annex XIV has no heading of its own: its first line stands in.
-		expect(promptOf(s, 0)).toContain("anx-xiv: List of codes for notification");
-		expect(promptOf(s, 0)).not.toContain("Introduction");
+		expect(promptOf(s, 0)).toContain("anx-xiv: List of codes for notification \u2014 1. Introduction");
+		// A provision with nothing after its heading keeps the heading alone.
+		expect(promptOf(s, 0)).toContain("art-113: Entry into force and application \u2014 It shall apply from 2 August 2026.");
+		expect(promptOf(s, 0)).not.toContain("inferring emotions");
 		const clauses = promptOf(s, 1);
 		// The numbers the model answers with are the ones the answer is built from.
 		expect(clauses).toContain("[3] art-5/1/f: inferring emotions at work;");
@@ -306,6 +332,34 @@ describe("handleDeskAsk", () => {
 		expect(clauses).toContain("fines of up to EUR 35 000 000");
 		expect(clauses).not.toContain("wording");
 		expect(clauses).not.toContain("unrelated matter");
+	});
+	it("tells the trace the chosen articles and the model's raw picks, dropped ones too", async () => {
+		const s = setup({ articles: '{"articles":["art-5","art-999"]}', picks: reply(pick(3, "rule"), pick(1, "rule"), pick(99, "rule"), pick(3, "when"), pick(2, "advice")) });
+		const trace = vi.fn();
+		const res = await handleDeskAsk(post({ question: "Can my boss read my emotions?" }), s.env, s.fetcher as never, trace);
+		expect(res.status).toBe(200);
+		expect(trace.mock.calls).toEqual([
+			[{ step: "articles", ids: ["art-5"] }],
+			[
+				{
+					step: "picks",
+					picks: [
+						{ clause: 3, key: "art-5/1/f", shows: "rule" },
+						{ clause: 1, key: "art-5", shows: "rule" },
+						{ clause: 99, key: undefined, shows: "rule" },
+						{ clause: 3, key: "art-5/1/f", shows: "when" },
+						{ clause: 2, key: "art-5/1", shows: "advice" },
+					],
+				},
+			],
+		]);
+		const { passages: shown } = (await res.json()) as { passages: unknown[] };
+		expect(shown).toHaveLength(1);
+	});
+	it("gives the same answer with or without a trace", async () => {
+		const plain = await (await ask(setup())).json();
+		const traced = await (await handleDeskAsk(post({ question: "Can my boss read my emotions?" }), setup().env, setup().fetcher as never, () => {})).json();
+		expect(traced).toEqual(plain);
 	});
 	it("can choose an annex that has no heading", async () => {
 		const res = await ask(setup({ articles: '{"articles":["anx-xiv"]}', picks: reply(pick(5, "rule")) }));

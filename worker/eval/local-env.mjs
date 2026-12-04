@@ -1,6 +1,6 @@
 // A local stand-in for the Worker's D1 binding: real SQLite with the engine's tables. Used by the
 // tests and by the question test set.
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 
 const SCHEMA = [
@@ -33,4 +33,22 @@ export function siteDocuments(root) {
 	return corpus.documents
 		.filter((d) => d.parsed)
 		.map((d) => ({ ...d, units: JSON.parse(readFileSync(`${root}/units/${d.id}.json`, "utf8")).units }));
+}
+
+/** The keys of the current text of the AI Act: the latest 02024R1689-* document on the site. */
+export function currentKeys() {
+	const root = new URL("../../src/data/desk", import.meta.url).pathname;
+	const now = siteDocuments(root)
+		.filter((d) => d.id.startsWith("02024R1689-"))
+		.sort((x, y) => x.id.localeCompare(y.id))
+		.at(-1);
+	return new Set(now.units.map((u) => u.key));
+}
+
+/** Every question set in this folder: { file, questions }. */
+export function questionSets() {
+	const dir = new URL("./", import.meta.url);
+	return readdirSync(dir)
+		.filter((f) => /^questions.*\.json$/.test(f))
+		.map((file) => ({ file, questions: JSON.parse(readFileSync(new URL(file, dir), "utf8")) }));
 }
