@@ -72,6 +72,13 @@
 			"name": "DESK_ASK_LIMIT",
 			"namespace_id": "1001",
 			"simple": { "limit": 5, "period": 60 }
+		},
+		// Search costs nothing per call; this only keeps one visitor from hammering it. The box waits 250 ms
+		// between letters, so a person typing cannot send more than 240 a minute.
+		{
+			"name": "DESK_SEARCH_LIMIT",
+			"namespace_id": "1002",
+			"simple": { "limit": 240, "period": 60 }
 		}
 	],
 	// GEMINI_API_KEY is a secret: `wrangler secret put GEMINI_API_KEY`. Without it, /api/desk/ask says it is unavailable.

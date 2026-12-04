@@ -119,6 +119,48 @@ describe("toPassages", () => {
 		];
 		expect(toPassages([pick(2, "rule")] as never, law)[0]!.readWith.map((p) => p.locator)).toEqual(["art-86/2", "art-86/4"]);
 	});
+	it("reads numbers in round brackets, as the law writes them in two places", () => {
+		const law = [
+			clause("art-36", "Notification"),
+			clause("art-36/2", "Notified bodies."),
+			clause("art-36/2/s2", "The procedures in paragraphs (3) to (9) shall apply."),
+			clause("art-36/5", "A procedure."),
+			clause("art-36/10", "Another."),
+			clause("art-75", "Penalties"),
+			clause("art-75/1", "Comply."),
+			clause("art-75/5", "Rules."),
+			clause("art-75/5/g", "to comply with a decision pursuant to the paragraph (1) of this Article."),
+		];
+		const from = (n: number) => toPassages([pick(n, "rule")] as never, law)[0]!.readWith.map((p) => p.locator);
+		expect(from(4)).toEqual(["art-36/2"]);
+		expect(from(5)).toEqual([]);
+		expect(from(7)).toEqual(["art-75/5"]);
+		// Not a paragraph of another act.
+		const other = [clause("art-9", "Rules"), clause("art-9/1", "A."), clause("art-9/2", "As in paragraph (1) of Article 3.")];
+		expect(toPassages([pick(2, "rule")] as never, other)[0]!.readWith).toEqual([]);
+	});
+	it("points to a paragraph that names this one inside a span of numbers", () => {
+		const law = [
+			clause("art-40", "Rules"),
+			clause("art-40/4", "Middle."),
+			clause("art-40/8", "Outside."),
+			clause("art-40/9", "The checks in paragraphs 1 to 7 shall apply."),
+		];
+		const from = (n: number) => toPassages([pick(n, "rule")] as never, law)[0]!.readWith.map((p) => p.locator);
+		expect(from(2)).toEqual(["art-40/9"]);
+		expect(from(3)).toEqual([]);
+	});
+	it("does not point from another article, whatever number it names", () => {
+		const law = [
+			clause("art-40", "Rules"),
+			clause("art-40/1", "First."),
+			clause("art-41", "Other rules"),
+			clause("art-41/1", "Second."),
+			clause("art-41/2", "Paragraph 1 shall not apply."),
+		];
+		expect(toPassages([pick(2, "rule")] as never, law)[0]!.readWith).toEqual([]);
+		expect(toPassages([pick(4, "rule")] as never, law)[0]!.readWith.map((p) => p.locator)).toEqual(["art-41/2"]);
+	});
 	it("names the pick that holds every line shown, and else the whole block", () => {
 		const locators = (...keys: string[]) => passages(...keys.map((k) => [k, "rule"] as [string, string])).map((p) => p.locator);
 		expect(locators("art-113/s3")).toEqual(["Art. 113, third paragraph"]);
@@ -126,6 +168,8 @@ describe("toPassages", () => {
 		expect(locators("art-113/s2", "art-113/s3/a")).toEqual(["Art. 113"]);
 		expect(locators("art-5/1/h/i", "art-5/1/h")).toEqual(["Art. 5(1)(h)"]);
 		expect(locators("art-5/1/b", "art-5/1/f")).toEqual(["Art. 5(1)"]);
+		// The link goes with the name: to paragraph 1, not to the top of the page.
+		expect(passages(["art-5/1/b", "rule"], ["art-5/1/f", "rule"])[0]!.url).toBe("/desk/ai-act/art-5/#u-art-5/1");
 	});
 	it("never shows a date without the \"However\" that changes it", () => {
 		const [p] = passages(["art-113/s2", "when"]);
@@ -141,6 +185,16 @@ describe("toPassages", () => {
 	it("shows what an opening line opens, up to the next section", () => {
 		expect(seen(passages(["anx-iii/s1", "rule"])[0]!)).toEqual(["High-risk AI systems are those in the following areas:", "1. Biometrics:", "4. Employment:", "  (a) hiring;"]);
 	});
+	it("stops what an opening line opens at the next section", () => {
+		const annex = [
+			clause("anx-vii", "Procedures"),
+			clause("anx-vii/s1", "The following apply:"),
+			clause("anx-vii/s2", "1. First."),
+			clause("anx-vii/s3", "Section 2"),
+			clause("anx-vii/s4", "2. Second."),
+		];
+		expect(seen(toPassages([pick(2, "rule")] as never, annex)[0]!)).toEqual(["The following apply:", "1. First.", "<[…]>"]);
+	});
 	it("names the place as the law does", () => {
 		expect(passages(["art-85/s1", "rule"])[0]!.locator).toBe("Art. 85");
 	});
@@ -149,6 +203,29 @@ describe("toPassages", () => {
 		const [p] = toPassages([pick(2, "meaning")] as never, long);
 		expect(p!.lines).toHaveLength(40);
 		expect(p!.more).toBe(6);
+	});
+	it("shows only the opening line of a long list when a later item is picked with it", () => {
+		const long = [clause("art-3", "Definitions"), clause("art-3/s1", "Definitions apply:"), ...Array.from({ length: 82 }, (_, i) => clause(`art-3/s1/${i + 1}`, `word ${i + 1};`))];
+		const both = toPassages([pick(2, "meaning"), pick(62, "meaning")] as never, long);
+		expect(both.map(seen)).toEqual([["<Definitions apply:>", "<[…]>", "  (60) word 60;", "<[…]>"]]);
+		expect(both[0]!.more).toBe(0);
+		// Alone, it is still everything under it, cut at the limit.
+		const alone = toPassages([pick(2, "meaning")] as never, long);
+		expect(alone[0]!.lines).toHaveLength(40);
+		expect(alone[0]!.more).toBe(43);
+		// A short list inside the long one, picked with one of its own items, is still shown whole.
+		const nested = [...long.slice(0, 2), ...long.slice(2, 51), clause("art-3/s1/49/a", "(a);"), clause("art-3/s1/49/b", "(b);"), clause("art-3/s1/49/c", "(c);"), ...long.slice(51)];
+		const [inner] = toPassages([pick(2 + 49, "meaning"), pick(2 + 49 + 1, "meaning")] as never, nested);
+		expect(inner!.lines.filter((l) => !l.dim && /^\(?[abc]\)/.test(l.text) || l.text === "word 49;").length).toBe(4);
+		// A short list picked with one of its items is still shown whole.
+		expect(seen(passages(["art-5/1/h", "rule"], ["art-5/1/h/i", "rule"])[0]!)).toContain("    (ii) preventing a threat;");
+	});
+	it("links an annex with no heading of its own to the top of its page when picks are spread", () => {
+		const law = [clause("anx-xiv/s1", "List of codes", "Annex XIV, subpara. 1"), clause("anx-xiv/s2", "1. Introduction", "Annex XIV, subpara. 2"), clause("anx-xiv/s3", "2. Codes", "Annex XIV, subpara. 3")];
+		const [p] = toPassages([pick(2, "rule"), pick(3, "meaning")] as never, law);
+		expect(p).toMatchObject({ locator: "Annex XIV", url: "/desk/ai-act/anx-xiv/" });
+		// One pick still links to its own line.
+		expect(toPassages([pick(2, "rule")] as never, law)[0]!.url).toBe("/desk/ai-act/anx-xiv/#u-anx-xiv/s2");
 	});
 	it("never shows a bare heading as an answer", () => {
 		expect(passages(["art-113", "when"])).toEqual([]);
@@ -234,6 +311,11 @@ describe("handleDeskAsk", () => {
 		const res = await ask(setup({ articles: '{"articles":["anx-xiv"]}', picks: reply(pick(5, "rule")) }));
 		const { passages: shown } = (await res.json()) as { passages: { lines: { text: string }[]; heading: string }[] };
 		expect(shown).toMatchObject([{ lines: [{ text: "List of codes for notification" }, { text: "[…]" }], heading: "" }]);
+	});
+	it("is unavailable while the annexes are missing from a loaded law", async () => {
+		const s = setup({ documents: [OLD, { ...NOW, units: NOW.units.filter((u) => !u.key.startsWith("anx-")) }] });
+		expect((await ask(s)).status).toBe(503);
+		expect(s.fetcher).not.toHaveBeenCalled();
 	});
 	it("asks the model once when no article fits", async () => {
 		const s = setup({ articles: '{"articles":[]}' });

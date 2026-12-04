@@ -106,12 +106,14 @@ export function readPicks(raw: string, clauses: number): Pick[] {
 function readWith(block: string, clauses: Clause[], byKey: Map<string, Clause>): Place[] {
 	const [article, number] = block.split("/");
 	if (!number) return [];
+	// The law writes "paragraph 2" and, in two places, "paragraphs (3) to (9)": brackets are dropped.
 	const names = (text: string) =>
-		[...text.matchAll(/\bparagraphs?\s+(\d+[a-z]?(?:(?:,| and| or| to|, and|, or)\s+\d+[a-z]?)*)/gi)].some((m) => {
+		[...text.matchAll(/\bparagraphs?\s+(\(?\d+[a-z]?\)?(?:(?:,| and| or| to|, and|, or)\s+\(?\d+[a-z]?\)?)*)/gi)].some((m) => {
 			// "paragraph 1 of Article 9" is a paragraph of something else.
 			if (/^[^.;]{0,40}\bof (that |those )?(Article|Annex|Regulation|Directive|Decision)/i.test(text.slice(m.index + m[0].length))) return false;
-			const spans = [...m[1]!.matchAll(/(\d+) to (\d+)/g)];
-			return m[1]!.split(/[\s,]+/).includes(number) || spans.some((s) => Number(s[1]) < Number(number) && Number(number) < Number(s[2]));
+			const numbers = m[1]!.replace(/[()]/g, "");
+			const spans = [...numbers.matchAll(/(\d+) to (\d+)/g)];
+			return numbers.split(/[\s,]+/).includes(number) || spans.some((s) => Number(s[1]) < Number(number) && Number(number) < Number(s[2]));
 		});
 	return clauses
 		.filter((c) => isTop(c) && c.key !== block && provisionOf(c.key) === article && !isUnnumbered(c.key))
@@ -128,7 +130,9 @@ function blockLines(block: string, picked: Clause[], clauses: Clause[]): Line[] 
 	const context = (c: Clause) => !shown.has(c.key) && shown.set(c.key, "context");
 
 	for (const p of picked) {
-		show(p.key);
+		// A long list picked with one of its own items would hide that item past the limit: its opening line stands alone.
+		const holdsPick = picked.some((q) => isUnder(q.key, p.key));
+		if (!holdsPick || lines.filter((c) => isWithin(c.key, p.key)).length <= MAX_LINES) show(p.key);
 		for (const c of lines) if (isUnder(p.key, c.key)) context(c);
 		if (!isUnnumbered(p.key)) continue;
 		const at = tops.findIndex((c) => isWithin(p.key, c.key));
@@ -170,8 +174,11 @@ export function toPassages(picks: Pick[], clauses: Clause[]): Passage[] {
 		// Named after the pick that holds every line shown, and else after the whole block.
 		const inFull = lines.filter((l) => !l.dim).length;
 		const holder = picked.find((p) => clauses.filter((c) => isWithin(c.key, p.key)).length === inFull);
+		const place = placeOf(holder ?? byKey.get(key) ?? picked[0]!, byKey);
+		// With no heading to link to, the first picked line would be a guess: link the top of the page.
+		if (!holder && !byKey.has(key)) place.url = place.url.split("#")[0]!;
 		return {
-			...placeOf(holder ?? byKey.get(key) ?? picked[0]!, byKey),
+			...place,
 			shows: SHOWS.filter((label) => shows.has(label)),
 			heading: byKey.get(provisionOf(key))?.text ?? "",
 			lines: lines.slice(0, MAX_LINES),

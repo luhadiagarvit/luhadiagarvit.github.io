@@ -2,6 +2,7 @@ export interface DeskSearchEnv {
 	DESK_DB: D1Database;
 	DESK_VEC: VectorizeIndex;
 	AI: Ai;
+	DESK_SEARCH_LIMIT: RateLimit;
 }
 
 const ALLOWED_ORIGINS = ["https://luhadiagarvit.me", "http://localhost:4321"];
@@ -65,9 +66,9 @@ export function dedupeByHash<T extends { unit_id: string; text_hash: string }>(r
 	});
 }
 
+// Only the name: an error message could quote the words searched.
 function logErr(where: string, e: unknown): void {
-	const err = e as { name?: string; message?: string };
-	console.error(`desk-search ${where}: ${err?.name ?? "Error"}: ${err?.message ?? ""}`);
+	console.error(`desk-search ${where}: ${(e as { name?: string })?.name ?? "Error"}`);
 }
 
 export function deskCorsHeaders(origin: string | null): Record<string, string> {
@@ -154,6 +155,14 @@ export async function handleDeskSearch(request: Request, env: DeskSearchEnv): Pr
 	const q = (new URL(request.url).searchParams.get("q") ?? "").trim();
 	if (q.length > MAX_QUERY_CHARS) return respond({ error: "query too long" }, 400, origin, false);
 	if (q === "") return respond({ results: [] }, 200, origin, true);
+
+	// Search costs nothing per call, so a broken limiter lets searches through (the chatbot's does not).
+	try {
+		const { success } = await env.DESK_SEARCH_LIMIT.limit({ key: request.headers.get("CF-Connecting-IP") ?? "unknown" });
+		if (!success) return respond({ error: "too fast" }, 429, origin, false);
+	} catch (e) {
+		logErr("limiter", e);
+	}
 
 	const [keyword, semantic] = await Promise.all([
 		keywordSearch(env, q).catch((e) => (logErr("keyword", e), [] as string[])),

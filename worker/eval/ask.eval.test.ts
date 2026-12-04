@@ -8,19 +8,20 @@ import { localD1, siteDocuments } from "./local-env.mjs";
 
 type Question = { q: string; any?: string[]; none?: true };
 type Unit = { id: string; key: string; text: string };
+type Doc = { id: string; units: Unit[] };
 type Shown = { shows: string[]; locator: string; url: string; lines: { text: string; dim: boolean }[] };
-const QUESTIONS = JSON.parse(readFileSync(new URL("./questions.json", import.meta.url), "utf8")) as Question[];
+// QUESTIONS=questions-fresh.json names another set in this folder.
+const QUESTIONS = JSON.parse(readFileSync(new URL(`./${process.env.QUESTIONS ?? "questions.json"}`, import.meta.url), "utf8")) as Question[];
 const MODEL = process.env.DESK_ASK_MODEL ?? "gemini-3.1-flash-lite";
 
 describe.skipIf(!process.env.GEMINI_API_KEY)("question test set", () => {
 	it("picks the right passages", { timeout: 900_000 }, async () => {
-		const documents = siteDocuments(new URL("../../src/data/desk", import.meta.url).pathname) as { units: Unit[] }[];
-		const unitOf = new Map(documents.flatMap((d) => d.units.map((u) => [u.id, u])));
-		const textOf = (shown: Shown, key: string) => documents.find((d) => d.units.some((u) => u.id === shown.url.split("#u-")[1]))!.units.find((u) => u.key === key)!.text;
+		const documents = siteDocuments(new URL("../../src/data/desk", import.meta.url).pathname) as Doc[];
+		// The law as it stands now: the answer is built from it. A link's page is its fourth path part, and an annex link may have no spot on the page.
+		const now = documents.filter((d) => d.id.startsWith("02024R1689-")).sort((x, y) => x.id.localeCompare(y.id)).at(-1)!;
 		// Right when the expected clause is there to read, word for word, and not as a dimmed context line.
 		const reads = (shown: Shown, key: string) =>
-			unitOf.get(shown.url.split("#u-")[1]!)!.key.split("/")[0] === key.split("/")[0] &&
-			shown.lines.some((l) => !l.dim && l.text === textOf(shown, key));
+			shown.url.split("/")[3] === key.split("/")[0] && shown.lines.some((l) => !l.dim && l.text === now.units.find((u) => u.key === key)!.text);
 		const env = {
 			DESK_DB: localD1(documents),
 			GEMINI_API_KEY: process.env.GEMINI_API_KEY,

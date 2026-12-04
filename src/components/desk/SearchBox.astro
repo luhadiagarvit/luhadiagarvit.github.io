@@ -45,6 +45,7 @@ const lines = getCorpus().lines;
 			? "https://luhadiagarvit.me/api/desk/search"
 			: "/api/desk/search";
 		const UNAVAILABLE = "Search is unavailable right now.";
+		const TOO_FAST = "Too many searches in a short time. Wait a minute, then try again.";
 		const BUSY = "Searching…";
 		let timer: ReturnType<typeof setTimeout> | undefined;
 		let ctrl: AbortController | undefined;
@@ -147,7 +148,7 @@ const lines = getCorpus().lines;
 				status.textContent = count(items.length);
 			} catch (e) {
 				if ((e as Error).name === "AbortError" || mySeq !== seq) return;
-				clear(UNAVAILABLE);
+				clear((e as Error).message === "429" ? TOO_FAST : UNAVAILABLE);
 			}
 		};
 
@@ -156,8 +157,16 @@ const lines = getCorpus().lines;
 			const q = input.value.trim();
 			seq++;
 			ctrl?.abort();
-			if (q.length < 2) return clear();
-			if (q.length > 200) return clear("That query is too long. Use 200 characters or fewer.");
+			const tooLong = q.length > 200;
+			if (q.length < 2 || tooLong) {
+				// A reload must not run a search that was cleared or is too long to run.
+				const here = new URL(location.href);
+				if (here.searchParams.has("q")) {
+					here.searchParams.delete("q");
+					history.replaceState(history.state, "", here);
+				}
+				return clear(tooLong ? "That query is too long. Use 200 characters or fewer." : undefined);
+			}
 			const mySeq = seq;
 			timer = setTimeout(() => run(q, mySeq), 250);
 		});

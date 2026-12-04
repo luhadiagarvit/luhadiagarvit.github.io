@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { SEMANTIC_MIN_SCORE, dedupeByHash, deskCorsHeaders, handleDeskSearch, newestUnitPerHash, resolveNewestIds, rrfMerge, sanitizeFtsQuery } from "./desk-search";
 
 describe("sanitizeFtsQuery", () => {
@@ -88,6 +88,8 @@ function fakeEnv(opts: {
 	matches?: { id: string; score: number }[];
 	aiThrows?: boolean;
 	vecThrows?: boolean;
+	dbThrows?: string;
+	limit?: "ok" | "over" | "throws" | "missing";
 }) {
 	const ftsIds = opts.ftsIds ?? [];
 	const db = {
@@ -95,6 +97,7 @@ function fakeEnv(opts: {
 			return {
 				bind: (...args: string[]) => ({
 					all: async () => {
+						if (opts.dbThrows && sql.includes(opts.dbThrows)) throw new Error("database down");
 						if (sql.includes("units_fts")) return { results: ftsIds.map((unit_id) => ({ unit_id })) };
 						if (sql.includes("SELECT unit_id, text_hash FROM units WHERE unit_id IN"))
 							return { results: args.map((id) => UNITS[id]).filter(Boolean).map((r) => ({ unit_id: r.unit_id, text_hash: r.text_hash })) };
@@ -112,7 +115,12 @@ function fakeEnv(opts: {
 			};
 		},
 	};
+	const limit = vi.fn(async (_: { key: string }) => {
+		if (opts.limit === "throws") throw new Error("limiter down");
+		return { success: opts.limit !== "over" };
+	});
 	return {
+		DESK_SEARCH_LIMIT: opts.limit === "missing" ? undefined : { limit },
 		DESK_DB: db,
 		DESK_VEC: {
 			query: async () => {
@@ -128,6 +136,7 @@ function fakeEnv(opts: {
 		},
 	} as never;
 }
+const limitOf = (env: never) => (env as { DESK_SEARCH_LIMIT: { limit: ReturnType<typeof vi.fn> } }).DESK_SEARCH_LIMIT.limit;
 
 const get = (q: string, env: never) =>
 	handleDeskSearch(new Request(`https://luhadiagarvit.me/api/desk/search?q=${encodeURIComponent(q)}`), env);
@@ -175,5 +184,56 @@ describe("handleDeskSearch", () => {
 	it("rejects an over-long query with 400", async () => {
 		const res = await get("a".repeat(201), fakeEnv({}));
 		expect(res.status).toBe(400);
+	});
+
+	it("stops a visitor who searches too fast, and does not cache that", async () => {
+		const res = await get("keyword", fakeEnv({ ftsIds: ["kw1"], limit: "over" }));
+		expect(res.status).toBe(429);
+		expect(await res.json()).toEqual({ error: "too fast" });
+		expect(res.headers.get("Cache-Control")).toBeNull();
+	});
+
+	it("refuses before any search work, and still answers the site that asked", async () => {
+		const env = fakeEnv({ ftsIds: ["kw1"], limit: "over" });
+		const e = env as unknown as { DESK_DB: { prepare: () => unknown }; DESK_VEC: { query: () => unknown }; AI: { run: () => unknown } };
+		const spies = [vi.spyOn(e.DESK_DB, "prepare"), vi.spyOn(e.DESK_VEC, "query"), vi.spyOn(e.AI, "run")];
+		const res = await handleDeskSearch(new Request("https://luhadiagarvit.me/api/desk/search?q=ai", { headers: { Origin: "http://localhost:4321" } }), env);
+		expect(res.status).toBe(429);
+		expect(res.headers.get("Access-Control-Allow-Origin")).toBe("http://localhost:4321");
+		for (const spy of spies) expect(spy).not.toHaveBeenCalled();
+	});
+
+	it("counts each visitor on their own, by address", async () => {
+		const env = fakeEnv({});
+		await handleDeskSearch(new Request("https://luhadiagarvit.me/api/desk/search?q=ai", { headers: { "CF-Connecting-IP": "1.2.3.4" } }), env);
+		expect(limitOf(env)).toHaveBeenCalledWith({ key: "1.2.3.4" });
+	});
+
+	it("counts real searches only", async () => {
+		const env = fakeEnv({});
+		await handleDeskSearch(new Request("https://luhadiagarvit.me/api/desk/search", { method: "OPTIONS" }), env);
+		await get("", env);
+		await get("a".repeat(201), env);
+		expect(limitOf(env)).not.toHaveBeenCalled();
+	});
+
+	it.each([["fails", "throws"], ["is missing", "missing"]] as const)("goes on searching when the limiter %s, and logs only a name", async (_n, limit) => {
+		const spy = vi.spyOn(console, "error").mockImplementation(() => {});
+		const res = await get("keyword", fakeEnv({ ftsIds: ["kw1"], limit }));
+		expect(res.status).toBe(200);
+		expect(await idsOf(res)).toEqual(["kw1"]);
+		expect(spy.mock.calls).toEqual([[`desk-search limiter: ${limit === "throws" ? "Error" : "TypeError"}`]]);
+		spy.mockRestore();
+	});
+
+	it.each([
+		["keyword", { dbThrows: "units_fts" }],
+		["semantic", { aiThrows: true }],
+		["hydrate", { ftsIds: ["kw1"], dbThrows: "locator" }],
+	])("logs only a name when the %s step fails: a message can quote the words searched", async (step, opts) => {
+		const spy = vi.spyOn(console, "error").mockImplementation(() => {});
+		await get("keyword", fakeEnv(opts));
+		expect(spy.mock.calls).toEqual([[`desk-search ${step}: Error`]]);
+		spy.mockRestore();
 	});
 });
