@@ -13,6 +13,7 @@ import type {
 	Unit,
 	UnitsFile,
 } from "./types";
+import { hideSeparators, hideSeparatorsInDigestItems, isSeparator } from "./separator";
 
 const ROOT = resolve("./src/data/desk");
 
@@ -42,23 +43,34 @@ export const getCorpus = (): Corpus => load<Corpus>("corpus.json");
 export const getUnits = (docId: string): Unit[] => {
 	const rel = `units/${docId}.json`;
 	if (!existsSync(resolve(ROOT, rel))) return [];
-	return load<UnitsFile>(rel).units;
+	return load<UnitsFile>(rel).units.filter((u) => !isSeparator(u.text));
 };
 
 export function getUnit(id: string): Unit | undefined {
 	if (!unitIndex) {
 		unitIndex = new Map();
 		for (const rel of jsonIn("units")) {
-			for (const u of load<UnitsFile>(rel).units) unitIndex.set(u.id, u);
+			for (const u of load<UnitsFile>(rel).units) unitIndex.set(u.id, u); // raw: separators included
 		}
 	}
 	return unitIndex.get(id);
 }
 
+// Separator lines (see separator.ts) are layout. They are left out of every provision's versions
+// and comparisons here, so no page, feed or count sees them. The data files are not changed.
+const rawText = (id: string): string | undefined => getUnit(id)?.text;
+
+const shownProvisions = new Map<string, Provision[]>();
+
 export const getProvisions = (lineId: string): Provision[] => {
 	const rel = `provisions/${lineId}.json`;
 	if (!existsSync(resolve(ROOT, rel))) return [];
-	return load<{ provisions: Provision[] }>(rel).provisions;
+	let out = shownProvisions.get(lineId);
+	if (!out) {
+		out = load<{ provisions: Provision[] }>(rel).provisions.map((p) => hideSeparators(p, rawText));
+		shownProvisions.set(lineId, out);
+	}
+	return out;
 };
 
 export const getLinks = (): AmendmentLink[] => load<{ links: AmendmentLink[] }>("links.json").links;
@@ -77,6 +89,7 @@ const REVIEWED_SUMMARIES: string[] = [];
 export const getDigests = (): Digest[] =>
 	jsonIn("digests")
 		.map((rel) => load<Digest>(rel))
+		.map((d) => ({ ...d, items: hideSeparatorsInDigestItems(d.items, rawText) }))
 		.map((d) =>
 			d.prose.status === "ok" && !REVIEWED_SUMMARIES.includes(d.id)
 				? { ...d, prose: { ...d.prose, status: "skipped" as const, sentences: [], withheld: {} } }
