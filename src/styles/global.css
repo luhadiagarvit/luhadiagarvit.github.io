@@ -625,19 +625,6 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 	.hikes__earlier::details-content, .work__earlier::details-content { content-visibility: visible; }
 }
 
-/* now — mood (v3.1 step 6: 5-tone valence palette + outline empty state) */
-.mood-grid { display: grid; grid-template-columns: repeat(15, 1fr); gap: 4px; max-width: 480px; }
-.mood-cell { aspect-ratio: 1; border-radius: 2px; background: var(--color-card); border: 1px solid var(--color-rule); display: block; cursor: default; transition: transform 120ms; }
-.mood-cell:hover { transform: scale(1.4); z-index: 2; box-shadow: 0 4px 12px oklch(0% 0 0 / 0.15); position: relative; }
-.mood-cell--good        { background: var(--color-accent);       border-color: var(--color-accent); }
-.mood-cell--ok-positive { background: var(--color-accent-2);     border-color: var(--color-accent-2); opacity: 0.85; }
-.mood-cell--neutral     { background: var(--color-global-text);  border-color: var(--color-global-text); opacity: 0.4; }
-.mood-cell--ok-negative { background: var(--color-muted);        border-color: var(--color-muted);     opacity: 0.6; }
-.mood-cell--rough       { background: var(--color-muted);        border-color: var(--color-muted);     opacity: 0.3; }
-.mood-cell--empty       { background: transparent; border: 1px solid var(--color-rule); border-style: dashed; }
-.mood-legend { display: flex; gap: 6px; align-items: center; font-size: 10.5px; color: var(--color-muted); margin-top: 14px; letter-spacing: 0.08em; text-transform: uppercase; }
-.mood-swatch { width: 12px; height: 12px; border-radius: 2px; border: 1px solid var(--color-rule); display: inline-block; }
-
 /* now — ASCII portrait */
 .portrait { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: start; padding: 18px 20px; border: 1px dashed var(--color-rule); border-radius: 3px; margin-top: 18px; background: var(--color-card); }
 .portrait__art { font-family: inherit; font-size: 8.5px; line-height: 1; color: var(--color-accent-2); white-space: pre; letter-spacing: 0; user-select: none; }
@@ -653,29 +640,6 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 .portrait__density .step { width: 18px; height: 5px; background: var(--color-rule); border-radius: 1px; }
 .portrait__density .step.is-on { background: var(--color-accent); }
 .portrait__density .lbl { width: 54px; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); }
-
-/* now — strava */
-.strava { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; padding: 12px 0; border-bottom: 1px dashed var(--color-rule); }
-.strava__head { display: flex; gap: 14px; align-items: baseline; font-size: 12.5px; flex-wrap: wrap; }
-.strava__head .verb { color: var(--color-accent); text-transform: uppercase; letter-spacing: 0.1em; font-size: 10.5px; }
-.strava__head .ago { color: var(--color-muted); font-size: 11.5px; }
-.strava__bars { display: flex; align-items: flex-end; gap: 3px; height: 26px; }
-.strava__bars span { width: 6px; background: var(--color-accent); opacity: 0.8; border-radius: 1px; }
-.strava__bars span.empty { background: var(--color-rule); opacity: 1; }
-.strava__week { font-size: 10.5px; color: var(--color-muted); margin-top: 6px; letter-spacing: 0.06em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
-.strava__legend { font-size: 10.5px; color: var(--color-muted); letter-spacing: 0.06em; text-transform: uppercase; }
-
-/* now — listening */
-.listening { padding: 14px 16px; border: 1px solid var(--color-rule); border-radius: 3px; background: var(--color-card); display: grid; grid-template-columns: 56px 1fr auto; gap: 14px; align-items: center; }
-.listening__art { width: 56px; height: 56px; border-radius: 2px; background: linear-gradient(135deg, oklch(72% 0.13 25), oklch(58% 0.18 320)); position: relative; overflow: hidden; }
-.listening__art::after { content: ""; position: absolute; inset: 30%; border-radius: 50%; background: var(--color-global-bg); }
-.listening__art::before { content: ""; position: absolute; inset: 44%; border-radius: 50%; background: var(--color-accent-2); z-index: 2; }
-.listening__state { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 4px; display: flex; align-items: center; gap: 6px; }
-.listening__state .pulse { width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent); animation: pulse 1.6s infinite ease-in-out; }
-@keyframes pulse { 50% { opacity: 0.3; } }
-.listening__title { font-size: 13px; color: var(--color-accent-2); margin-bottom: 2px; }
-.listening__artist { font-size: 11.5px; color: var(--color-muted); }
-.listening__platform { font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-muted); writing-mode: vertical-rl; transform: rotate(180deg); }
 
 /* cv */
 .cv-actions { display: flex; gap: 8px; margin-bottom: 28px; flex-wrap: wrap; }
@@ -824,116 +788,6 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 	.uvsync .cur::after { animation: none; }
 }
 
-/* v3 step 8 — AllTrails /now module. Three most-recent trails; the
- * featured (top) row gets a slope-paced ASCII reveal driven by JS. */
-.alltrails__row {
-	display: flex;
-	flex-direction: column;
-	gap: 4px;
-	padding: 8px 0;
-	border-bottom: 1px dashed var(--color-rule);
-}
-.alltrails__row:last-child { border-bottom: none; }
-.alltrails__head {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 12px;
-	align-items: baseline;
-}
-.alltrails__name { color: var(--color-global-text); font-weight: 500; }
-.alltrails__meta {
-	color: var(--color-muted);
-	font-size: 11.5px;
-	letter-spacing: 0.04em;
-}
-.alltrails__bar-wrap {
-	display: flex;
-	gap: 12px;
-	align-items: baseline;
-}
-.alltrails__bar {
-	font-family: inherit;
-	font-size: clamp(7px, 1.7vw, 14px);
-	line-height: 1;
-	color: var(--color-accent);
-	background: transparent;
-	margin: 0;
-	white-space: nowrap;
-	overflow: hidden;
-	min-height: 1em;
-}
-.alltrails__row.is-featured .alltrails__bar { color: var(--color-accent-2); }
-.alltrails__alt {
-	color: var(--color-muted);
-	font-size: 11.5px;
-	min-width: 5em;
-	font-variant-numeric: tabular-nums;
-}
-@media (max-width: 640px) {
-	.alltrails__bar-wrap {
-		flex-direction: column;
-		gap: 2px;
-		align-items: stretch;
-	}
-	.alltrails__alt { min-width: 0; }
-}
-
-/* retired in v3.1 — Portrait replaced by PowerUps */
-/* .portrait-l1 — retired */
-/* .portrait-l2 — retired */
-/* .portrait-l3 — retired */
-/* .portrait-l4 — retired */
-/* .portrait-l5 — retired */
-
-/* v3.1 — power-ups module. 4 ASCII habit indicators, decay-driven by 30-day completion. */
-.powerups__grid {
-	display: grid;
-	grid-template-columns: repeat(4, 1fr);
-	gap: 16px;
-	align-items: start;
-}
-@media (max-width: 640px) {
-	.powerups__grid { grid-template-columns: repeat(2, 1fr); }
-}
-.powerup {
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	gap: 6px;
-	padding: 10px 8px;
-	border: 1px dashed var(--color-rule);
-	border-radius: 4px;
-	background: var(--color-card);
-}
-.powerup__art {
-	font-family: inherit;
-	font-size: clamp(8px, 1.4vw, 11px);
-	line-height: 1.05;
-	color: var(--color-muted);
-	margin: 0;
-	white-space: pre;
-	overflow: hidden;
-}
-/* higher levels render in the accent color */
-.powerup--l5 .powerup__art { color: var(--color-accent); }
-.powerup--l4 .powerup__art { color: var(--color-accent-2); }
-.powerup--l3 .powerup__art { color: var(--color-global-text); }
-/* l2 and l1 stay --color-muted (default) */
-.powerup__meta {
-	display: flex;
-	gap: 8px;
-	align-items: baseline;
-	font-size: 11.5px;
-}
-.powerup__label {
-	color: var(--color-global-text);
-	font-weight: 500;
-}
-.powerup__ratio {
-	color: var(--color-muted);
-	letter-spacing: 0.04em;
-}
-
 /* note neighborhood — v3 step 4. desktop two-column with sticky right rail
  * at >=1024px; collapses to a footer block below. */
 .note-with-rail { display: block; }
@@ -1040,16 +894,15 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 
 /* v3 step 10 — hide interactive v3 components in print.
  * The /cv print block above (lines 645–686) handles base typography + chrome;
- * this block layers on hides for the install transcript, ask UI, AllTrails,
+ * this block layers on hides for the install transcript, ask UI,
  * graph canvas, stubs list, and note neighborhood rail. Static modules
- * (Portrait, MoodGrid, Listening, Strava, Commitments) stay visible — they
+ * (Portrait, Commitments) stay visible — they
  * read fine on paper. */
 @media print {
 	.uvsync,
 	.uvsync__ask,
 	.uvsync__chips,
 	.uvsync__results,
-	.alltrails,
 	.graph-canvas-wrap,
 	.graph-legend,
 	.graph-empty,
