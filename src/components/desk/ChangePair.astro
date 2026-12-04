@@ -1,6 +1,7 @@
 ---
 import { getUnit } from "@/utils/desk/data";
 import { pointDepth } from "@/utils/desk/display";
+import { hintNote } from "@/utils/desk/hint-note";
 import type { PairChange } from "@/utils/desk/types";
 import Redline from "./Redline.astro";
 
@@ -15,6 +16,7 @@ const main = to ?? from;
 const was = from && to && from.locator !== to.locator ? from.locator : "";
 const STATUS: Record<string, string> = { modified: "Changed", added: "Added", deleted: "Removed" };
 const status = STATUS[pair.status];
+const note = hintNote(pair, (id) => getUnit(id)?.locator);
 const depth = main ? pointDepth(main) : 0;
 const heading = main?.kind === "article" || main?.kind === "annex";
 ---
@@ -26,7 +28,7 @@ const heading = main?.kind === "article" || main?.kind === "annex";
 	<p class="desk-pair__head">
 		{main && <span class="desk-pair__loc">{main.locator}</span>}
 		{was && <span class="desk-pair__was">was {was}</span>}
-		{status && <span class="desk-badge">{status}</span>}
+		{status && <span class="desk-badge">{status}</span>}{note && <span class="desk-pair__hint" data-pagefind-ignore>{note}</span>}
 	</p>
 	<Redline ops={pair.ops} />
 </div>

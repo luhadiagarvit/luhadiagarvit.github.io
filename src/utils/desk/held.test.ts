@@ -174,3 +174,49 @@ test("heldNames: 'since' a year, 'new in' for the newest; a repeated year shows 
 		"new on 24 July 2026",
 	]);
 });
+
+// Clause c2 was split off p1 between p and c: most of its words stood in p1, which c1 kept only in part.
+const SPLIT_TEXT: Record<string, string> = {
+	p1: "The provider shall keep logs and tell the office.",
+	c1: "The provider shall keep logs.",
+	c2: "tell the office now.",
+};
+const HINT_OPS: DiffOp[] = [["del", "The provider shall keep logs and "], ["eq", "tell the office"], ["del", "."], ["ins", " now."]];
+const splitProvision = (hintOps: DiffOp[] = HINT_OPS, hintUnit = "p1"): Provision => ({
+	key: "art-5",
+	title: "",
+	versions: { p: ["p1"], c: ["c1", "c2"] },
+	comparisons: [
+		{
+			from_doc: "p",
+			to_doc: "c",
+			pairs: [
+				pair("p1", "c1", [["eq", "The provider shall keep logs"], ["del", " and tell the office"], ["eq", "."]]),
+				{ ...pair(null, "c2", [["ins", "tell the office now."]]), from_hint: { unit: hintUnit, share: 0.75, ops: hintOps } },
+			],
+		},
+	],
+});
+const splitText = (id: string) => SPLIT_TEXT[id] ?? "";
+
+test("heldUnits: follows a from_hint; words taken from the older clause keep its age, the rest are new", () => {
+	const out = heldUnits(splitProvision(), ["p", "c"], splitText);
+	assert.deepEqual(out[1], {
+		id: "c2",
+		runs: [
+			{ text: "tell the office", since: 0 },
+			{ text: " now.", since: 1 },
+		],
+	});
+});
+
+test("heldUnits: fails loudly when a hint's ops do not rebuild both texts", () => {
+	const wrongNew: DiffOp[] = [["del", "The provider shall keep logs and "], ["eq", "tell the office"], ["del", "."], ["ins", " soon."]];
+	assert.throws(() => heldUnits(splitProvision(wrongNew), ["p", "c"], splitText), /does not rebuild/);
+	const wrongOld: DiffOp[] = [["del", "The provider keeps logs and "], ["eq", "tell the office"], ["del", "."], ["ins", " now."]];
+	assert.throws(() => heldUnits(splitProvision(wrongOld), ["p", "c"], splitText), /does not rebuild/);
+});
+
+test("heldUnits: fails loudly when the hinted unit is not in the older document", () => {
+	assert.throws(() => heldUnits(splitProvision(HINT_OPS, "q9"), ["p", "c"], (id) => (id === "q9" ? SPLIT_TEXT.p1 ?? "" : splitText(id))), /not in p/);
+});

@@ -1,6 +1,6 @@
 // "What lasted": the newest text of a provision, word by word, with the oldest version since which
-// each word has stood unchanged. It follows the published pairs back one comparison at a time and
-// uses no other diff. One difference from the Changes view: a word that only gained or lost
+// each word has stood unchanged. It follows the published pairs back one comparison at a time, and
+// a clause with no older twin through the note the engine gave it (`from_hint`), and uses no other diff. One difference from the Changes view: a word that only gained or lost
 // punctuation keeps its age.
 // No runtime imports: the tests run this file directly under Node.
 import type { DiffOp, Provision } from "./types";
@@ -99,15 +99,20 @@ export function heldUnits(
 			if (!step) break;
 			const pair = step.pairs.find((p) => p.to_unit === unit);
 			if (!pair) throw new Error(`What lasted: no pair leads to ${unit} in ${provision.key}`);
-			const from = pair.from_unit;
+			// A clause split off another has no older twin; its note says which clause held most of its words.
+			const hint = pair.from_unit ? undefined : pair.from_hint;
+			const from = pair.from_unit ?? hint?.unit;
 			if (!from) break;
-			const side = (drop: "del" | "ins") => pair.ops.filter(([k]) => k !== drop).map(([, t]) => t).join("");
+			const ops = hint ? hint.ops : pair.ops;
+			const side = (drop: "del" | "ins") => ops.filter(([k]) => k !== drop).map(([, t]) => t).join("");
 			if (side("del") !== textOf(unit) || side("ins") !== textOf(from))
 				throw new Error(`What lasted: the published change from ${from} to ${unit} does not rebuild its texts`);
 			const k = versions.indexOf(step.from_doc);
 			if (k < 0) throw new Error(`What lasted: ${from} is in ${step.from_doc}, which is not a version of ${provision.key}`);
 			if (k >= here) throw new Error(`What lasted: ${step.from_doc} is not older than ${doc} in ${provision.key}`);
-			const origin = charOrigins(pair.ops);
+			if (hint && !(provision.versions[step.from_doc] ?? []).includes(from))
+				throw new Error(`What lasted: ${from} is not in ${step.from_doc} for ${provision.key}`);
+			const origin = charOrigins(ops);
 			let alive = false;
 			at.forEach((pos, i) => {
 				if (pos < 0) return;

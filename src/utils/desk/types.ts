@@ -51,6 +51,10 @@ export interface PairChange {
 	status: "unchanged" | "modified" | "added" | "deleted";
 	ops: DiffOp[];
 	tags: string[];
+	/** On an added clause: the older clause that held most of its words, and the diff from it. */
+	from_hint?: { unit: string; share: number; ops: DiffOp[] };
+	/** On a removed clause: the newer clause that holds most of its words. */
+	to_hint?: { unit: string; share: number };
 }
 
 export interface Comparison {
