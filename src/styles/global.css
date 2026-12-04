@@ -764,10 +764,11 @@ circle.hike__walker { fill: var(--color-accent); stroke: var(--color-global-bg);
 .uvsync .ln .dim { color: var(--color-muted); }
 .uvsync .ln .ver { color: var(--color-muted); }
 .uvsync .ln .bar { color: oklch(60% 0.14 145); letter-spacing: -1px; }
+@media (max-width: 340px) { .uvsync .ln .bar { min-width: 0; overflow: hidden; } }
 .uvsync .ln .bar.partial { color: var(--color-accent); }
 .uvsync .ln .bar.empty { color: var(--color-rule); }
 .uvsync .cur::after { content: "▮"; color: var(--color-accent); animation: blink 1s steps(2) infinite; margin-left: 2px; }
-.uvsync .summary { color: oklch(55% 0.13 145); }
+.uvsync .summary { color: oklch(55% 0.13 145); white-space: normal; }
 [data-theme="dark"] .uvsync .summary { color: oklch(72% 0.12 145); }
 [data-theme="dark"] .uvsync .ln .bar { color: oklch(72% 0.12 145); }
 
