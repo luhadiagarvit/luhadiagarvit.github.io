@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-03T20:46:40.664728Z",
- "code_rev": "d188d2ece508b22354bcd0c6ee4982d3cf729682",
+ "generated": "2026-12-04T05:09:44.147236Z",
+ "code_rev": "7a1b6a22fa1125a6a4467451153f1fba664808f3",
  "documents": {
   "52021PC0206": "e0e76ebf23c9d5fe28e2445e4269fbe0d9a2d0dfe905633699036d5dfd9a5f8b",
   "ST-15698-2022-INIT": "338ab4d8a3c1e1288469787e87d8d3662ffb0054d1a6e756b4f90d37dd2eaa68",
@@ -10,7 +10,7 @@
   "52025PC0836": "fde2732cba2a925d18ee778e6a18e5d42ace878270bfddeb3d2b371a696f0a5b",
   "32026R1744": "9d754652b867722807e4219c85912ce354233e58a1b4eb8c7752b4d1922993db"
  },
- "model": "gemini-4-hydrogen",
+ "model": null,
  "coverage_gaps": [
   {
    "source": "52021PC0206",

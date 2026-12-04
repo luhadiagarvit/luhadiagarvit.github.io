@@ -8,18 +8,6 @@
    "score": 0.5263
   },
   {
-   "from_unit": "cb3453e23c774874",
-   "to_unit": "8175de6afc24833f",
-   "type": "reuse-close",
-   "score": 0.5926
-  },
-  {
-   "from_unit": "cb3453e23c774874",
-   "to_unit": "a970411eec621c0c",
-   "type": "reuse-close",
-   "score": 0.5926
-  },
-  {
    "from_unit": "c1ad2dcd05f43eee",
    "to_unit": "17f6a638af43116b",
    "type": "reuse-close",
@@ -86,22 +74,16 @@
    "score": 0.6667
   },
   {
-   "from_unit": "ac01799ff426d06f",
-   "to_unit": "3fd5d69fecd5d384",
+   "from_unit": "f2c7f2fbb7d3c480",
+   "to_unit": "4f9b227fdf25d577",
    "type": "reuse-verbatim",
    "score": 1.0
   },
   {
-   "from_unit": "6f1ded376e6888dd",
-   "to_unit": "188862bec1638fc4",
-   "type": "reuse-close",
-   "score": 0.6712
-  },
-  {
-   "from_unit": "6f1ded376e6888dd",
-   "to_unit": "e0e5a71f5919664a",
-   "type": "reuse-close",
-   "score": 0.6712
+   "from_unit": "ac01799ff426d06f",
+   "to_unit": "3fd5d69fecd5d384",
+   "type": "reuse-verbatim",
+   "score": 1.0
   },
   {
    "from_unit": "d8476732fa409338",
@@ -254,18 +236,6 @@
    "score": 0.5339
   },
   {
-   "from_unit": "f29a887f95a553c3",
-   "to_unit": "8175de6afc24833f",
-   "type": "reuse-close",
-   "score": 0.5926
-  },
-  {
-   "from_unit": "f29a887f95a553c3",
-   "to_unit": "a970411eec621c0c",
-   "type": "reuse-close",
-   "score": 0.5926
-  },
-  {
    "from_unit": "38db7cb0de4f1251",
    "to_unit": "e9d34fc652ca6cc0",
    "type": "reuse-close",
@@ -302,18 +272,6 @@
    "score": 0.6667
   },
   {
-   "from_unit": "cd66efc4a5f353ea",
-   "to_unit": "188862bec1638fc4",
-   "type": "reuse-close",
-   "score": 0.6712
-  },
-  {
-   "from_unit": "cd66efc4a5f353ea",
-   "to_unit": "e0e5a71f5919664a",
-   "type": "reuse-close",
-   "score": 0.6712
-  },
-  {
    "from_unit": "12dfcd69729cc91c",
    "to_unit": "e1d7c974c3c4900f",
    "type": "reuse-close",
@@ -345,13 +303,13 @@
   },
   {
    "from_unit": "9bd59c75997ddf24",
-   "to_unit": "f5816cb197d7bdd0",
+   "to_unit": "441cd346dd45bfe8",
    "type": "reuse-close",
    "score": 0.6667
   },
   {
    "from_unit": "9bd59c75997ddf24",
-   "to_unit": "f6f46455e63ac8a5",
+   "to_unit": "d291dc1a43ec2df2",
    "type": "reuse-close",
    "score": 0.6667
   },
