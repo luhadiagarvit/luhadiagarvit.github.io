@@ -53,71 +53,11 @@
         ],
         [
          "del",
-         "Its"
+         "Its provisions enter into application in a staggered manner,"
         ],
         [
          "ins",
-         "The"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "provisions enter"
-        ],
-        [
-         "ins",
-         "entry"
-        ],
-        [
-         "eq",
-         " into application "
-        ],
-        [
-         "del",
-         "in"
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "a"
-        ],
-        [
-         "ins",
-         "its"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "staggered"
-        ],
-        [
-         "ins",
-         "provisions"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "manner,"
-        ],
-        [
-         "ins",
-         "is staggered,"
+         "The entry into application of its provisions is staggered,"
         ],
         [
          "eq",
@@ -157,23 +97,11 @@
         ],
         [
          "del",
-         "in"
+         "in implementing"
         ],
         [
          "ins",
-         "from"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "implementing"
-        ],
-        [
-         "ins",
-         "the implementation of"
+         "from the implementation of"
         ],
         [
          "eq",
@@ -412,35 +340,11 @@
         ],
         [
          "del",
-         "('SME')"
+         "('SME') definition -"
         ],
         [
          "ins",
-         "(SMEs)"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "definition"
-        ],
-        [
-         "ins",
-         "definition,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "-"
-        ],
-        [
-         "ins",
-         "namely"
+         "(SMEs) definition, namely"
         ],
         [
          "eq",
@@ -504,23 +408,11 @@
         ],
         [
          "del",
-         "outgrow"
+         "outgrow the segment of SMEs"
         ],
         [
          "ins",
-         "become"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the segment of SMEs"
-        ],
-        [
-         "ins",
-         "SMCs"
+         "become SMCs"
         ],
         [
          "eq",
@@ -689,35 +581,11 @@
         ],
         [
          "del",
-         "Discrimination"
+         "Discrimination might result from the bias in AI models and AI systems other than high-risk AI systems for which of"
         ],
         [
          "ins",
-         "For"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "might"
-        ],
-        [
-         "ins",
-         "that"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "result from the bias in AI models and AI systems other than high-risk AI systems for which of"
-        ],
-        [
-         "ins",
-         "reason,"
+         "For that reason,"
         ],
         [
          "eq",
@@ -777,163 +645,11 @@
         ],
         [
          "del",
-         "Council"
+         "Council provides a legal basis allowing, where necessary for the detection and removal of bias, the processing of special categories of personal data by providers and deployers of all AI systems and models, subject to appropriate safeguards that complement Regulations (EU) 2016/679, Regulation (EU) 2018/1725 and Directive (EU) 2016/680, as applicable."
         ],
         [
          "ins",
-         "Council."
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "provides"
-        ],
-        [
-         "ins",
-         "Furthermore,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "a"
-        ],
-        [
-         "ins",
-         "to enable providers of high-risk AI systems to lawfully undertake bias detection and correction activities in preparation for compliance with the requirements for high-risk AI systems, including Article 10(2), points (f) and (g), of Regulation (EU) 2024/1689, the"
-        ],
-        [
-         "eq",
-         " legal basis "
-        ],
-        [
-         "del",
-         "allowing, where necessary for the detection and removal of bias, the processing of special categories of personal data"
-        ],
-        [
-         "ins",
-         "established"
-        ],
-        [
-         "eq",
-         " by "
-        ],
-        [
-         "del",
-         "providers"
-        ],
-        [
-         "ins",
-         "Article"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "and deployers"
-        ],
-        [
-         "ins",
-         "4a"
-        ],
-        [
-         "eq",
-         " of"
-        ],
-        [
-         "del",
-         " all AI systems and models, subject to appropriate safeguards that complement Regulations (EU) 2016/679,"
-        ],
-        [
-         "eq",
-         " Regulation (EU) "
-        ],
-        [
-         "del",
-         "2018/1725"
-        ],
-        [
-         "ins",
-         "2024/1689"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "and"
-        ],
-        [
-         "ins",
-         "should"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Directive"
-        ],
-        [
-         "ins",
-         "apply"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "(EU)"
-        ],
-        [
-         "ins",
-         "from"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "2016/680,"
-        ],
-        [
-         "ins",
-         "the"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "as"
-        ],
-        [
-         "ins",
-         "date"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "applicable."
-        ],
-        [
-         "ins",
-         "of entry into application of that Regulation."
+         "Council. Furthermore, to enable providers of high-risk AI systems to lawfully undertake bias detection and correction activities in preparation for compliance with the requirements for high-risk AI systems, including Article 10(2), points (f) and (g), of Regulation (EU) 2024/1689, the legal basis established by Article 4a of Regulation (EU) 2024/1689 should apply from the date of entry into application of that Regulation."
         ]
        ],
        "tags": [
@@ -1263,47 +979,11 @@
         ],
         [
          "del",
-         "at"
+         "at facilitating, supporting and expediting"
         ],
         [
          "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "facilitating,"
-        ],
-        [
-         "ins",
-         "facilitate,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "supporting"
-        ],
-        [
-         "ins",
-         "support"
-        ],
-        [
-         "eq",
-         " and "
-        ],
-        [
-         "del",
-         "expediting"
-        ],
-        [
-         "ins",
-         "expedite"
+         "to facilitate, support and expedite"
         ],
         [
          "eq",
@@ -1449,143 +1129,11 @@
         ],
         [
          "del",
-         "apply for"
+         "apply for the designation as a notified body under that Regulation within 18 months from [the entry into application of this Regulation]."
         ],
         [
          "ins",
-         "have"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "designation"
-        ],
-        [
-         "ins",
-         "power"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "as"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "a"
-        ],
-        [
-         "ins",
-         "assess"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "notified"
-        ],
-        [
-         "ins",
-         "the"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "body"
-        ],
-        [
-         "ins",
-         "conformity of high-risk AI systems"
-        ],
-        [
-         "eq",
-         " under "
-        ],
-        [
-         "del",
-         "that"
-        ],
-        [
-         "ins",
-         "certain"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Regulation"
-        ],
-        [
-         "ins",
-         "conditions"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "within"
-        ],
-        [
-         "ins",
-         "for"
-        ],
-        [
-         "eq",
-         " 18 months from "
-        ],
-        [
-         "del",
-         "[the"
-        ],
-        [
-         "ins",
-         "27"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "entry"
-        ],
-        [
-         "ins",
-         "July"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "into application of this Regulation]."
-        ],
-        [
-         "ins",
-         "2026."
+         "have the power to assess the conformity of high-risk AI systems under certain conditions for 18 months from 27 July 2026."
         ],
         [
          "eq",
@@ -1736,47 +1284,23 @@
         ],
         [
          "del",
-         "providers"
+         "providers of AI systems should not be required to register"
         ],
         [
          "ins",
-         "the registration"
-        ],
-        [
-         "eq",
-         " of"
-        ],
-        [
-         "del",
-         " AI systems should not be required to register"
+         "the registration of"
         ],
         [
          "eq",
          " AI systems referred to in Article 6(3) of Regulation (EU) 2024/1689 in the EU database pursuant to Article 49(2) of that "
         ],
         [
-         "ins",
-         "Regulation should be simplified by streamlining the content required under Annex VIII to that "
-        ],
-        [
-         "eq",
-         "Regulation. "
-        ],
-        [
          "del",
-         "Given"
+         "Regulation. Given that such"
         ],
         [
          "ins",
-         "While it remains crucial for effective market surveillance and public accountability"
-        ],
-        [
-         "eq",
-         " that such"
-        ],
-        [
-         "ins",
-         " AI systems are registered in the EU database, the registration requirements should be simplified and made more proportionate. This simplification would strike a better balance without undermining the protection laid down by Regulation (EU) 2024/1689. Such AI"
+         "Regulation should be simplified by streamlining the content required under Annex VIII to that Regulation. While it remains crucial for effective market surveillance and public accountability that such AI systems are registered in the EU database, the registration requirements should be simplified and made more proportionate. This simplification would strike a better balance without undermining the protection laid down by Regulation (EU) 2024/1689. Such AI"
         ],
         [
          "eq",
@@ -1804,43 +1328,11 @@
         ],
         [
          "del",
-         "persons,"
+         "persons, imposing registration requirements would constitute a disproportionate compliance burden. Nevertheless, a provider who considers that an AI system falls under Article 6(3)"
         ],
         [
          "ins",
-         "persons."
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "imposing registration requirements would constitute a disproportionate compliance burden. Nevertheless,"
-        ],
-        [
-         "ins",
-         "Furthermore,"
-        ],
-        [
-         "eq",
-         " a provider "
-        ],
-        [
-         "del",
-         "who considers that an AI system falls under"
-        ],
-        [
-         "ins",
-         "applying"
-        ],
-        [
-         "eq",
-         " Article 6(3)"
-        ],
-        [
-         "ins",
-         " of Regulation (EU) 2024/1689"
+         "persons. Furthermore, a provider applying Article 6(3) of Regulation (EU) 2024/1689"
         ],
         [
          "eq",
@@ -1856,95 +1348,11 @@
         ],
         [
          "del",
-         "This"
+         "This assessment may be requested by national competent authorities."
         ],
         [
          "ins",
-         "National"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "assessment"
-        ],
-        [
-         "ins",
-         "competent"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "may"
-        ],
-        [
-         "ins",
-         "authorities should"
-        ],
-        [
-         "eq",
-         " be "
-        ],
-        [
-         "del",
-         "requested"
-        ],
-        [
-         "ins",
-         "able"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "by"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "national"
-        ],
-        [
-         "ins",
-         "request"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "competent"
-        ],
-        [
-         "ins",
-         "that"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "authorities."
-        ],
-        [
-         "ins",
-         "assessment."
+         "National competent authorities should be able to request that assessment."
         ]
        ],
        "tags": [
@@ -2365,35 +1773,11 @@
         ],
         [
          "del",
-         "within"
+         "within the meaning of"
         ],
         [
          "ins",
-         "in"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "accordance"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "meaning of"
-        ],
-        [
-         "ins",
-         "with"
+         "in accordance with"
         ],
         [
          "eq",
@@ -2441,87 +1825,7 @@
         ],
         [
          "del",
-         "this"
-        ],
-        [
-         "ins",
-         "Regulation"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Regulation."
-        ],
-        [
-         "ins",
-         "(EU) 2024/1689."
-        ],
-        [
-         "eq",
-         " In the context of the analysis of this risk assessment, mitigating measures and audits, the Commission services responsible for the enforcement of Regulation (EU) 2022/2065 may seek the opinion of the AI Office on the outcome of a potential earlier or parallel risk assessment carried out "
-        ],
-        [
-         "del",
-         "under"
-        ],
-        [
-         "ins",
-         "in"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "this"
-        ],
-        [
-         "ins",
-         "accordance with"
-        ],
-        [
-         "eq",
-         " Regulation"
-        ],
-        [
-         "ins",
-         " (EU) 2024/1689"
-        ],
-        [
-         "eq",
-         " and the applicability of prohibitions "
-        ],
-        [
-         "del",
-         "under"
-        ],
-        [
-         "ins",
-         "pursuant"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "this"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Regulation."
+         "this Regulation."
         ],
         [
          "ins",
@@ -2529,27 +1833,39 @@
         ],
         [
          "eq",
+         " In the context of the analysis of this risk assessment, mitigating measures and audits, the Commission services responsible for the enforcement of Regulation (EU) 2022/2065 may seek the opinion of the AI Office on the outcome of a potential earlier or parallel risk assessment carried out "
+        ],
+        [
+         "del",
+         "under this Regulation"
+        ],
+        [
+         "ins",
+         "in accordance with Regulation (EU) 2024/1689"
+        ],
+        [
+         "eq",
+         " and the applicability of prohibitions "
+        ],
+        [
+         "del",
+         "under this Regulation."
+        ],
+        [
+         "ins",
+         "pursuant to Regulation (EU) 2024/1689."
+        ],
+        [
+         "eq",
          " In addition, the AI Office and the competent national authorities "
         ],
         [
          "del",
-         "under"
+         "under (EU) 2024/1689 should"
         ],
         [
          "ins",
-         "should, in accordance with Regulation"
-        ],
-        [
-         "eq",
-         " (EU) "
-        ],
-        [
-         "del",
-         "2024/1689 should"
-        ],
-        [
-         "ins",
-         "2024/1689,"
+         "should, in accordance with Regulation (EU) 2024/1689,"
         ],
         [
          "eq",
@@ -2569,35 +1885,11 @@
         ],
         [
          "del",
-         "under"
+         "under the respective other"
         ],
         [
          "ins",
-         "pursuant"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "respective other"
-        ],
-        [
-         "ins",
-         "one"
+         "pursuant to one"
         ],
         [
          "eq",
@@ -2762,35 +2054,11 @@
         ],
         [
          "del",
-         "enabled"
+         "enabled to carry out"
         ],
         [
          "ins",
-         "responsible"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "to"
-        ],
-        [
-         "ins",
-         "for"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "carry out"
-        ],
-        [
-         "ins",
-         "the"
+         "responsible for the"
         ],
         [
          "eq",
@@ -3078,23 +2346,11 @@
         ],
         [
          "del",
-         "to"
+         "to a"
         ],
         [
          "ins",
-         "where"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "a"
-        ],
-        [
-         "ins",
-         "the"
+         "where the"
         ],
         [
          "eq",
@@ -3149,16 +2405,12 @@
          " application of the grace period provided in Article 111(2), the decisive factor is the date on which the first unit of that type and model of high-risk AI system was placed on the market or put into service on the Union market for the first time. Any significant change to the design of that AI system after the date specified in Article 111(2) should trigger the obligation of the provider to "
         ],
         [
-         "ins",
-         "fully "
-        ],
-        [
-         "eq",
-         "comply"
-        ],
-        [
          "del",
-         " fully"
+         "comply fully"
+        ],
+        [
+         "ins",
+         "fully comply"
         ],
         [
          "eq",
@@ -3235,32 +2487,12 @@
          " effective entry into application "
         ],
         [
-         "ins",
-         "of those obligations "
-        ],
-        [
-         "eq",
-         "and that risk "
-        ],
-        [
          "del",
-         "to"
+         "and that risk to significantly"
         ],
         [
          "ins",
-         "a"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "significantly"
-        ],
-        [
-         "ins",
-         "significant"
+         "of those obligations and that risk a significant"
         ],
         [
          "eq",
@@ -3276,187 +2508,11 @@
         ],
         [
          "del",
-         "Building on experience,"
+         "Building on experience, it is appropriate to put in place a mechanism that links the entry into application to the availability of measures in support of compliance with Chapter III, which may include harmonised standards, common specifications, and Commission guidelines. This should be confirmed by the Commission by decision, following which the rules obligations for high-risk AI systems should apply after 6 months as regards"
         ],
         [
          "ins",
-         "Therefore,"
-        ],
-        [
-         "eq",
-         " it is appropriate "
-        ],
-        [
-         "del",
-         "to put in place a mechanism "
-        ],
-        [
-         "eq",
-         "that"
-        ],
-        [
-         "del",
-         " links"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "entry"
-        ],
-        [
-         "ins",
-         "date"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "into"
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " application "
-        ],
-        [
-         "del",
-         "to"
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Sections"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "availability"
-        ],
-        [
-         "ins",
-         "1, 2 and 3"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "measures in support of compliance with "
-        ],
-        [
-         "eq",
-         "Chapter "
-        ],
-        [
-         "del",
-         "III,"
-        ],
-        [
-         "ins",
-         "III"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "which"
-        ],
-        [
-         "ins",
-         "is"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "may"
-        ],
-        [
-         "ins",
-         "set"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "include"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "harmonised"
-        ],
-        [
-         "ins",
-         "2"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "standards,"
-        ],
-        [
-         "ins",
-         "December"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "common specifications, and Commission guidelines. This should be confirmed by the Commission by decision, following which the rules obligations"
-        ],
-        [
-         "ins",
-         "2027"
-        ],
-        [
-         "eq",
-         " for"
-        ],
-        [
-         "del",
-         " high-risk AI systems should apply after 6 months as regards"
+         "Therefore, it is appropriate that the date of application of Sections 1, 2 and 3 of Chapter III is set to 2 December 2027 for"
         ],
         [
          "eq",
@@ -3476,59 +2532,11 @@
         ],
         [
          "del",
-         "after"
+         "after 12 months as regards"
         ],
         [
          "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "12"
-        ],
-        [
-         "ins",
-         "2"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "months"
-        ],
-        [
-         "ins",
-         "August"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "as"
-        ],
-        [
-         "ins",
-         "2028"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "regards"
-        ],
-        [
-         "ins",
-         "for"
+         "to 2 August 2028 for"
         ],
         [
          "eq",
@@ -3587,35 +2595,11 @@
         ],
         [
          "del",
-         "those"
+         "those conditions are not met."
         ],
         [
          "ins",
-         "that"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "conditions are"
-        ],
-        [
-         "ins",
-         "is"
-        ],
-        [
-         "eq",
-         " not "
-        ],
-        [
-         "del",
-         "met."
-        ],
-        [
-         "ins",
-         "the case. Article 50(7), Article 56(6), and Article 72(3) of"
+         "that is not the case. Article 50(7), Article 56(6), and Article 72(3) of"
         ],
         [
          "eq",
@@ -3651,23 +2635,11 @@
         ],
         [
          "del",
-         "that"
+         "that it will offer"
         ],
         [
          "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "it will offer"
-        ],
-        [
-         "ins",
-         "offering"
+         "of offering"
         ],
         [
          "eq",
@@ -3892,35 +2864,11 @@
         ],
         [
          "del",
-         "of"
+         "of Regulation (EU) 2024/1689,"
         ],
         [
          "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Regulation"
-        ],
-        [
-         "ins",
-         "that"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "(EU) 2024/1689,"
-        ],
-        [
-         "ins",
-         "Regulation,"
+         "to that Regulation,"
         ],
         [
          "eq",
@@ -3963,32 +2911,12 @@
          " identify biometric AI systems referred "
         ],
         [
-         "ins",
-         "to "
-        ],
-        [
-         "eq",
-         "in "
-        ],
-        [
          "del",
-         "paragraph"
+         "in paragraph 1"
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "1"
-        ],
-        [
-         "ins",
-         "(1)"
+         "to in point (1)"
         ],
         [
          "eq",
@@ -4114,47 +3042,11 @@
         ],
         [
          "del",
-         "2024/1689 when adopting any relevant delegated or implementing acts on the basis of that act."
+         "2024/1689 when adopting any relevant delegated or implementing acts on the basis of that act. A technical correction extending specific articles"
         ],
         [
          "ins",
-         "2024/1689."
-        ],
-        [
-         "eq",
-         " A technical correction "
-        ],
-        [
-         "del",
-         "extending"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "specific"
-        ],
-        [
-         "ins",
-         "amend"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "articles"
-        ],
-        [
-         "ins",
-         "additional Articles"
+         "2024/1689. A technical correction to amend additional Articles"
         ],
         [
          "eq",
@@ -4174,23 +3066,11 @@
         ],
         [
          "del",
-         "on"
+         "on the basis of"
         ],
         [
          "ins",
-         "pursuant"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the basis of"
-        ],
-        [
-         "ins",
-         "to"
+         "pursuant to"
         ],
         [
          "eq",
@@ -4262,23 +3142,11 @@
         ],
         [
          "del",
-         "as"
+         "as soon as possible,"
         ],
         [
          "ins",
-         "without"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "soon as possible,"
-        ],
-        [
-         "ins",
-         "delay,"
+         "without delay,"
         ],
         [
          "eq",
@@ -4769,23 +3637,11 @@
         ],
         [
          "del",
-         "Such"
+         "Such an"
         ],
         [
          "ins",
-         "For"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "an"
-        ],
-        [
-         "ins",
-         "this purpose, references to national competent authorities in this Chapter shall be construed, where relevant, as references to the AI Office. That"
+         "For this purpose, references to national competent authorities in this Chapter shall be construed, where relevant, as references to the AI Office. That"
         ],
         [
          "eq",
@@ -4928,23 +3784,11 @@
         ],
         [
          "del",
-         "authorities"
+         "authorities shall"
         ],
         [
          "ins",
-         "authorities,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "shall"
-        ],
-        [
-         "ins",
-         "the European Data Protection Supervisor and the AI Office, shall, as appropriate and within their respective competences,"
+         "authorities, the European Data Protection Supervisor and the AI Office, shall, as appropriate and within their respective competences,"
         ],
         [
          "eq",
@@ -5211,23 +4055,11 @@
         ],
         [
          "del",
-         "necessary.'"
+         "necessary.' '1b."
         ],
         [
          "ins",
-         "necessary"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "'1b."
-        ],
-        [
-         "ins",
-         "and without undue delay. 1b."
+         "necessary and without undue delay. 1b."
         ],
         [
          "eq",
@@ -5243,23 +4075,11 @@
         ],
         [
          "del",
-         "for"
+         "for fulfilling"
         ],
         [
          "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "fulfilling"
-        ],
-        [
-         "ins",
-         "fulfil"
+         "to fulfil"
         ],
         [
          "eq",
@@ -5436,23 +4256,11 @@
         ],
         [
          "del",
-         "replaced"
+         "replaced by the following: '6."
         ],
         [
          "ins",
-         "inserted:"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "by the following: '6."
-        ],
-        [
-         "ins",
-         "'6a."
+         "inserted: '6a."
         ],
         [
          "eq",
@@ -5472,23 +4280,11 @@
         ],
         [
          "del",
-         "this"
+         "this Article"
         ],
         [
          "ins",
-         "paragraphs"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Article"
-        ],
-        [
-         "ins",
-         "4 and 5"
+         "paragraphs 4 and 5"
         ],
         [
          "eq",
@@ -5574,23 +4370,11 @@
         ],
         [
          "del",
-         "February"
+         "February 2027.';"
         ],
         [
          "ins",
-         "December"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "2027.';"
-        ],
-        [
-         "ins",
-         "2026.';"
+         "December 2026.';"
         ]
        ],
        "tags": [
@@ -5618,63 +4402,23 @@
        "ops": [
         [
          "del",
-         "in"
+         "in the third paragraph, point (d) is added: '(d)"
         ],
         [
          "ins",
-         "point (c) is replaced by"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "third"
-        ],
-        [
-         "ins",
-         "following:"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "paragraph, point (d) is added: '(d)"
-        ],
-        [
-         "ins",
-         "'(c)"
+         "point (c) is replaced by the following: '(c)"
         ],
         [
          "eq",
          " Chapter III, Sections 1, 2, and 3, "
         ],
         [
-         "ins",
-         "with the exception of Article 6(5), "
-        ],
-        [
-         "eq",
-         "shall apply "
-        ],
-        [
          "del",
-         "following the adoption of a decision of the Commission confirming that adequate measures in support of compliance with Chapter III are available, from the following dates:"
+         "shall apply following the adoption of a decision of the Commission confirming that adequate measures in support of compliance with Chapter III are available, from the following dates: (i) 6 months after the adoption of that decision as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and (ii) 12 months after the adoption of the decision as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I. In the absence of the adoption of the decision within the meaning of subparagraph 1, or where the dates below are earlier than those that follow the adoption of that decision, Chapter III, Sections 1, 2, and 3, shall apply: (i) on"
         ],
         [
          "ins",
-         "from:"
-        ],
-        [
-         "eq",
-         " (i)"
-        ],
-        [
-         "del",
-         " 6 months after the adoption of that decision as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III, and (ii) 12 months after the adoption of the decision as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I. In the absence of the adoption of the decision within the meaning of subparagraph 1, or where the dates below are earlier than those that follow the adoption of that decision, Chapter III, Sections 1, 2, and 3, shall apply: (i) on"
+         "with the exception of Article 6(5), shall apply from: (i)"
         ],
         [
          "eq",
@@ -5873,115 +4617,11 @@
         ],
         [
          "del",
-         "replaced"
+         "replaced by the following: '2. For AI systems classified as high-risk AI systems in accordance with Article 6(1) related to products covered by the"
         ],
         [
          "ins",
-         "added:"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "by the following: '2."
-        ],
-        [
-         "ins",
-         "'13."
-        ],
-        [
-         "eq",
-         " For"
-        ],
-        [
-         "del",
-         " AI systems classified as"
-        ],
-        [
-         "eq",
-         " high-risk AI systems "
-        ],
-        [
-         "ins",
-         "referred to "
-        ],
-        [
-         "eq",
-         "in"
-        ],
-        [
-         "del",
-         " accordance with"
-        ],
-        [
-         "eq",
-         " Article "
-        ],
-        [
-         "del",
-         "6(1)"
-        ],
-        [
-         "ins",
-         "6(1),"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "related"
-        ],
-        [
-         "ins",
-         "the application of specific requirements or obligations laid down in Articles 9"
-        ],
-        [
-         "eq",
-         " to "
-        ],
-        [
-         "del",
-         "products"
-        ],
-        [
-         "ins",
-         "15"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "covered"
-        ],
-        [
-         "ins",
-         "and"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "by"
-        ],
-        [
-         "ins",
-         "17 to 25 may be limited, where and to"
-        ],
-        [
-         "eq",
-         " the"
-        ],
-        [
-         "ins",
-         " extent that: (a)"
+         "added: '13. For high-risk AI systems referred to in Article 6(1), the application of specific requirements or obligations laid down in Articles 9 to 15 and 17 to 25 may be limited, where and to the extent that: (a)"
         ],
         [
          "eq",
@@ -6001,355 +4641,11 @@
         ],
         [
          "del",
-         "I,"
+         "I, only Article 6(1), Article 60a, Articles 102 to 109 and Articles 111 and 112 shall apply. Article 57 shall apply only in so far as the requirements for high-risk AI systems under this Regulation have been integrated in that Union harmonisation legislation.;"
         ],
         [
          "ins",
-         "I"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "only"
-        ],
-        [
-         "ins",
-         "lays"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Article"
-        ],
-        [
-         "ins",
-         "down"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "6(1),"
-        ],
-        [
-         "ins",
-         "requirements"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Article"
-        ],
-        [
-         "ins",
-         "or"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "60a,"
-        ],
-        [
-         "ins",
-         "obligations"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Articles"
-        ],
-        [
-         "ins",
-         "providing"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "102"
-        ],
-        [
-         "ins",
-         "an"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "to"
-        ],
-        [
-         "ins",
-         "equivalent"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "109"
-        ],
-        [
-         "ins",
-         "or"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "and"
-        ],
-        [
-         "ins",
-         "higher"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Articles"
-        ],
-        [
-         "ins",
-         "level"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "111"
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "and"
-        ],
-        [
-         "ins",
-         "protection"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "112"
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "shall"
-        ],
-        [
-         "ins",
-         "health,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "apply."
-        ],
-        [
-         "ins",
-         "safety"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Article"
-        ],
-        [
-         "ins",
-         "or"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "57"
-        ],
-        [
-         "ins",
-         "fundamental"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "shall apply only in so far"
-        ],
-        [
-         "ins",
-         "rights"
-        ],
-        [
-         "eq",
-         " as the "
-        ],
-        [
-         "del",
-         "requirements"
-        ],
-        [
-         "ins",
-         "requirement or obligation concerned; and (b) such limitation does not reduce the overall level of protection provided"
-        ],
-        [
-         "eq",
-         " for"
-        ],
-        [
-         "ins",
-         " by this Regulation. By 2 August 2027, the Commission shall adopt delegated acts in accordance with Article 97 in order to supplement this Regulation by specifying the"
-        ],
-        [
-         "eq",
-         " high-risk AI systems "
-        ],
-        [
-         "del",
-         "under"
-        ],
-        [
-         "ins",
-         "concerned,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "this"
-        ],
-        [
-         "ins",
-         "the"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Regulation"
-        ],
-        [
-         "ins",
-         "requirements"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "have"
-        ],
-        [
-         "ins",
-         "or"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "been integrated in"
-        ],
-        [
-         "ins",
-         "obligations"
-        ],
-        [
-         "eq",
-         " that "
-        ],
-        [
-         "del",
-         "Union"
-        ],
-        [
-         "ins",
-         "may"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "harmonisation"
-        ],
-        [
-         "ins",
-         "be"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "legislation.;"
-        ],
-        [
-         "ins",
-         "limited, the conditions under which such limitation applies, and the scope of the limitation.';"
+         "I lays down requirements or obligations providing an equivalent or higher level of protection of health, safety or fundamental rights as the requirement or obligation concerned; and (b) such limitation does not reduce the overall level of protection provided for by this Regulation. By 2 August 2027, the Commission shall adopt delegated acts in accordance with Article 97 in order to supplement this Regulation by specifying the high-risk AI systems concerned, the requirements or obligations that may be limited, the conditions under which such limitation applies, and the scope of the limitation.';"
         ]
        ],
        "tags": [
@@ -6372,47 +4668,11 @@
         ],
         [
          "del",
-         "3,"
+         "3, the following points (14a) and (14b) are inserted: '(14a) micro, small and medium-sized enterprise ('SME') means a micro, small or medium-sized enterprise as defined in Article 2 of the Annex to Commission Recommendation 2003/361/EC; (14b) small mid-cap enterprise ('SMC') means a small mid-cap enterprise as defined in point (2) of the Annex to Commission Recommendation (EU) 2025/1099';"
         ],
         [
          "ins",
-         "3"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "is"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "following points (14a) and (14b) are inserted: '(14a) micro, small and medium-sized enterprise ('SME') means a micro, small or medium-sized enterprise"
-        ],
-        [
-         "ins",
-         "amended"
-        ],
-        [
-         "eq",
-         " as "
-        ],
-        [
-         "del",
-         "defined in Article 2 of the Annex to Commission Recommendation 2003/361/EC; (14b) small mid-cap enterprise ('SMC') means a small mid-cap enterprise as defined in point (2) of the Annex to Commission Recommendation (EU) 2025/1099';"
-        ],
-        [
-         "ins",
-         "follows:"
+         "3 is amended as follows:"
         ]
        ],
        "tags": [
@@ -6442,23 +4702,11 @@
         ],
         [
          "del",
-         "'The"
+         "'The Commission and Member States shall encourage providers"
         ],
         [
          "ins",
-         "1."
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Commission and Member States shall encourage providers"
-        ],
-        [
-         "ins",
-         "Providers"
+         "1. Providers"
         ],
         [
          "eq",
@@ -6478,35 +4726,11 @@
         ],
         [
          "del",
-         "ensure"
+         "ensure a sufficient level"
         ],
         [
          "ins",
-         "support"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "a"
-        ],
-        [
-         "ins",
-         "the"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "sufficient level"
-        ],
-        [
-         "ins",
-         "development"
+         "support the development"
         ],
         [
          "eq",
@@ -6544,19 +4768,11 @@
         ],
         [
          "del",
-         "4a "
-        ],
-        [
-         "eq",
-         "is "
-        ],
-        [
-         "del",
-         "inserted in Chapter I:"
+         "4a is inserted in Chapter I:"
         ],
         [
          "ins",
-         "inserted:"
+         "is inserted:"
         ],
         [
          "eq",
@@ -6664,127 +4880,11 @@
         ],
         [
          "del",
-         "where"
+         "where necessary and proportionate if the processing occurs for the purposes set out therein and provided that the conditions set out under the"
         ],
         [
          "ins",
-         "may exceptionally process special categories of personal data to the extent that: (a) such processing is strictly"
-        ],
-        [
-         "eq",
-         " necessary "
-        ],
-        [
-         "ins",
-         "to ensure bias detection "
-        ],
-        [
-         "eq",
-         "and "
-        ],
-        [
-         "del",
-         "proportionate"
-        ],
-        [
-         "ins",
-         "correction"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "if"
-        ],
-        [
-         "ins",
-         "in view of possible biases that are likely to affect"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "processing"
-        ],
-        [
-         "ins",
-         "health"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "occurs"
-        ],
-        [
-         "ins",
-         "and safety of persons, have a negative impact on fundamental rights or lead to discrimination prohibited pursuant to Union law, especially where data outputs influence inputs"
-        ],
-        [
-         "eq",
-         " for "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "future"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "purposes set out therein"
-        ],
-        [
-         "ins",
-         "operations;"
-        ],
-        [
-         "eq",
-         " and "
-        ],
-        [
-         "del",
-         "provided"
-        ],
-        [
-         "ins",
-         "(b)"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "that"
-        ],
-        [
-         "ins",
-         "all of"
-        ],
-        [
-         "eq",
-         " the conditions "
-        ],
-        [
-         "del",
-         "set out under the"
-        ],
-        [
-         "ins",
-         "and"
+         "may exceptionally process special categories of personal data to the extent that: (a) such processing is strictly necessary to ensure bias detection and correction in view of possible biases that are likely to affect the health and safety of persons, have a negative impact on fundamental rights or lead to discrimination prohibited pursuant to Union law, especially where data outputs influence inputs for future operations; and (b) all of the conditions and"
         ],
         [
          "eq",
@@ -6792,23 +4892,11 @@
         ],
         [
          "del",
-         "this"
+         "this paragraph.;"
         ],
         [
          "ins",
-         "paragraph"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "paragraph.;"
-        ],
-        [
-         "ins",
-         "1 are applied. This paragraph does not create any obligation to conduct such bias detection and correction.';"
+         "paragraph 1 are applied. This paragraph does not create any obligation to conduct such bias detection and correction.';"
         ]
        ],
        "tags": [
@@ -6838,227 +4926,11 @@
         ],
         [
          "del",
-         "6(4),"
+         "6(4), paragraph 4 is replaced by the following: '4. A provider who considers that an AI system referred to in Annex III is not high-risk shall document its assessment before that system is placed on the market or put into service. Upon request of national competent authorities, the provider shall provide the documentation of the assessment.';"
         ],
         [
          "ins",
-         "6, the following paragraphs are inserted: '1a. For the purposes of this Regulation, including"
-        ],
-        [
-         "eq",
-         " paragraph "
-        ],
-        [
-         "del",
-         "4"
-        ],
-        [
-         "ins",
-         "1 of this Article, AI systems that are solely used for non-safety related aspects of user assistance, performance optimisation, service efficiency, automation or convenience or quality control shall not qualify as safety components. 1b. Notwithstanding paragraph 1a, AI systems the failure or malfunctioning of which would endanger health and safety shall qualify as safety components. 1c. A product that"
-        ],
-        [
-         "eq",
-         " is "
-        ],
-        [
-         "del",
-         "replaced"
-        ],
-        [
-         "ins",
-         "required"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "by"
-        ],
-        [
-         "ins",
-         "to undergo a third-party conformity assessment solely due to risks other than risks to health and safety, in particular risks relating to"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "following:"
-        ],
-        [
-         "ins",
-         "distribution"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "'4."
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "A"
-        ],
-        [
-         "ins",
-         "radio"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "provider"
-        ],
-        [
-         "ins",
-         "spectrum"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "who"
-        ],
-        [
-         "ins",
-         "or"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "considers"
-        ],
-        [
-         "ins",
-         "electromagnetic interference"
-        ],
-        [
-         "eq",
-         " that "
-        ],
-        [
-         "del",
-         "an"
-        ],
-        [
-         "ins",
-         "do"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "not"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "system"
-        ],
-        [
-         "ins",
-         "affect"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "referred"
-        ],
-        [
-         "ins",
-         "health"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "to"
-        ],
-        [
-         "ins",
-         "and safety, shall not be considered as fulfilling the condition"
-        ],
-        [
-         "eq",
-         " in "
-        ],
-        [
-         "del",
-         "Annex"
-        ],
-        [
-         "ins",
-         "paragraph"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "III"
-        ],
-        [
-         "ins",
-         "1,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "is"
-        ],
-        [
-         "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "not high-risk shall document its assessment before that system is placed on the market or put into service. Upon request of national competent authorities, the provider shall provide the documentation of the assessment.';"
-        ],
-        [
-         "ins",
-         "(b).';"
+         "6, the following paragraphs are inserted: '1a. For the purposes of this Regulation, including paragraph 1 of this Article, AI systems that are solely used for non-safety related aspects of user assistance, performance optimisation, service efficiency, automation or convenience or quality control shall not qualify as safety components. 1b. Notwithstanding paragraph 1a, AI systems the failure or malfunctioning of which would endanger health and safety shall qualify as safety components. 1c. A product that is required to undergo a third-party conformity assessment solely due to risks other than risks to health and safety, in particular risks relating to the distribution of radio spectrum or electromagnetic interference that do not affect health and safety, shall not be considered as fulfilling the condition in paragraph 1, point (b).';"
         ]
        ],
        "tags": [
@@ -7208,23 +5080,11 @@
         ],
         [
          "del",
-         "paragraph"
+         "paragraph 8 is"
         ],
         [
          "ins",
-         "paragraphs"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "8 is"
-        ],
-        [
-         "ins",
-         "are"
+         "paragraphs are"
         ],
         [
          "eq",
@@ -7288,23 +5148,11 @@
         ],
         [
          "del",
-         "undergo"
+         "undergo a single"
         ],
         [
          "ins",
-         "undergoes"
-        ],
-        [
-         "eq",
-         " a "
-        ],
-        [
-         "del",
-         "single"
-        ],
-        [
-         "ins",
-         "unified"
+         "undergoes a unified"
         ],
         [
          "eq",
@@ -7478,23 +5326,11 @@
         ],
         [
          "del",
-         "apply for"
+         "apply for the single"
         ],
         [
          "ins",
-         "undergo"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "single"
-        ],
-        [
-         "ins",
-         "unified"
+         "undergo the unified"
         ],
         [
          "eq",
@@ -7510,23 +5346,11 @@
         ],
         [
          "del",
-         "in"
+         "in accordance with"
         ],
         [
          "ins",
-         "pursuant"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "accordance with"
-        ],
-        [
-         "ins",
-         "to"
+         "pursuant to"
         ],
         [
          "eq",
@@ -7682,19 +5506,11 @@
         ],
         [
          "del",
-         "at the latest [18 months from the entry into application "
-        ],
-        [
-         "eq",
-         "of this "
-        ],
-        [
-         "del",
-         "Regulation]."
+         "at the latest [18 months from the entry into application of this Regulation]."
         ],
         [
          "ins",
-         "Chapter by 28 January 2028."
+         "of this Chapter by 28 January 2028."
         ],
         [
          "eq",
@@ -7702,43 +5518,11 @@
         ],
         [
          "del",
-         "opt"
+         "opt out from a third-party conformity assessment,"
         ],
         [
          "ins",
-         "rely"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "out from"
-        ],
-        [
-         "ins",
-         "on"
-        ],
-        [
-         "eq",
-         " a "
-        ],
-        [
-         "del",
-         "third-party "
-        ],
-        [
-         "eq",
-         "conformity "
-        ],
-        [
-         "del",
-         "assessment,"
-        ],
-        [
-         "ins",
-         "assessment that does not involve a third-party,"
+         "rely on a conformity assessment that does not involve a third-party,"
         ],
         [
          "eq",
@@ -7817,23 +5601,11 @@
         ],
         [
          "del",
-         "Commission"
+         "Commission may"
         ],
         [
          "ins",
-         "Commission,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "may"
-        ],
-        [
-         "ins",
-         "taking utmost account of the opinion of the Board, shall"
+         "Commission, taking utmost account of the opinion of the Board, shall"
         ],
         [
          "eq",
@@ -7853,23 +5625,11 @@
         ],
         [
          "del",
-         "paragraph"
+         "paragraph 2,"
         ],
         [
          "ins",
-         "paragraphs"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "2,"
-        ],
-        [
-         "ins",
-         "2 and 4 of this Article,"
+         "paragraphs 2 and 4 of this Article,"
         ],
         [
          "eq",
@@ -7889,35 +5649,11 @@
         ],
         [
          "del",
-         "is"
+         "is not adequate,"
         ],
         [
          "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "not"
-        ],
-        [
-         "ins",
-         "practice"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "adequate,"
-        ],
-        [
-         "ins",
-         "to be inadequate,"
+         "of practice to be inadequate,"
         ],
         [
          "eq",
@@ -7940,35 +5676,11 @@
         ],
         [
          "del",
-         "56(6),"
+         "56(6), the first subparagraph"
         ],
         [
          "ins",
-         "56,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "paragraph"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "first subparagraph"
-        ],
-        [
-         "ins",
-         "6"
+         "56, paragraph 6"
         ],
         [
          "eq",
@@ -8004,59 +5716,11 @@
         ],
         [
          "del",
-         "58,"
+         "58, paragraph 1, is replaced by the following: '1. In order to avoid fragmentation across the Union, the Commission shall adopt implementing acts specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes. The implementing acts shall include common principles on the following issues: (a) eligibility and selection criteria for participation in the AI regulatory sandbox; (b) procedures for the application, participation, monitoring, exiting from and termination of the AI regulatory sandbox, including the sandbox plan and the exit report; (c) the terms and conditions applicable to the participants; (d) the detailed rules applicable to the governance of AI regulatory sandboxes covered under Article 57, including as regards the exercise of the tasks of the competent authorities and the coordination and cooperation at national and EU level.';"
         ],
         [
          "ins",
-         "58(1),"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "paragraph"
-        ],
-        [
-         "ins",
-         "the"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "1,"
-        ],
-        [
-         "ins",
-         "first subparagraph"
-        ],
-        [
-         "eq",
-         " is "
-        ],
-        [
-         "del",
-         "replaced by the following: '1. In order to avoid fragmentation across the Union, the Commission shall adopt implementing acts specifying the detailed arrangements for the establishment, development, implementation, operation, governance, and supervision of the AI regulatory sandboxes. The implementing acts shall include common principles on the following issues: (a) eligibility and selection criteria for participation in the AI regulatory sandbox; (b) procedures for the application, participation, monitoring, exiting from and termination of the AI regulatory sandbox, including the sandbox plan and the exit report; (c) the terms and conditions applicable to the participants; (d) the detailed rules applicable to the governance of AI regulatory sandboxes covered under Article 57, including"
-        ],
-        [
-         "ins",
-         "amended"
-        ],
-        [
-         "eq",
-         " as "
-        ],
-        [
-         "del",
-         "regards the exercise of the tasks of the competent authorities and the coordination and cooperation at national and EU level.';"
-        ],
-        [
-         "ins",
-         "follows:"
+         "58(1), the first subparagraph is amended as follows:"
         ]
        ],
        "tags": [
@@ -8122,107 +5786,11 @@
         ],
         [
          "del",
-         "in"
+         "in accordance with this Article and a voluntary real-world testing agreement, without prejudice to the prohibitions under Article 5. 2. The voluntary real-world testing agreement"
         ],
         [
          "ins",
-         "with"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "accordance"
-        ],
-        [
-         "ins",
-         "a view to assessing and verifying the conformity of those systems"
-        ],
-        [
-         "eq",
-         " with "
-        ],
-        [
-         "del",
-         "this"
-        ],
-        [
-         "ins",
-         "the"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Article"
-        ],
-        [
-         "ins",
-         "requirements"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "and"
-        ],
-        [
-         "ins",
-         "laid"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "a"
-        ],
-        [
-         "ins",
-         "down"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "voluntary"
-        ],
-        [
-         "ins",
-         "in"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "real-world"
-        ],
-        [
-         "ins",
-         "Articles 8 to 15. 2. Member States that choose to allow"
-        ],
-        [
-         "eq",
-         " testing "
-        ],
-        [
-         "del",
-         "agreement, without prejudice to the prohibitions under Article 5. 2. The voluntary real-world testing agreement"
-        ],
-        [
-         "ins",
-         "as"
+         "with a view to assessing and verifying the conformity of those systems with the requirements laid down in Articles 8 to 15. 2. Member States that choose to allow testing as"
         ],
         [
          "eq",
@@ -8230,203 +5798,11 @@
         ],
         [
          "del",
-         "shall"
+         "shall be concluded in writing between interested Member States and the Commission. It shall set the requirements for the testing of those AI-enabled products covered by"
         ],
         [
          "ins",
-         "shall,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "be"
-        ],
-        [
-         "ins",
-         "individually"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "concluded"
-        ],
-        [
-         "ins",
-         "or"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "in"
-        ],
-        [
-         "ins",
-         "jointly,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "writing"
-        ],
-        [
-         "ins",
-         "adopt"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "between"
-        ],
-        [
-         "ins",
-         "frameworks"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "interested"
-        ],
-        [
-         "ins",
-         "for real-world testing. 3. Each"
-        ],
-        [
-         "eq",
-         " Member "
-        ],
-        [
-         "del",
-         "States"
-        ],
-        [
-         "ins",
-         "State"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "and"
-        ],
-        [
-         "ins",
-         "shall notify"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "Commission."
-        ],
-        [
-         "ins",
-         "Commission"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "It"
-        ],
-        [
-         "ins",
-         "of any real-world testing framework it adopts before implementing it. This"
-        ],
-        [
-         "eq",
-         " shall "
-        ],
-        [
-         "del",
-         "set"
-        ],
-        [
-         "ins",
-         "not affect"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "requirements"
-        ],
-        [
-         "ins",
-         "competences"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "for"
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "testing"
-        ],
-        [
-         "ins",
-         "Commission"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "of"
-        ],
-        [
-         "ins",
-         "under"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "those AI-enabled products covered by"
-        ],
-        [
-         "ins",
-         "the"
+         "shall, individually or jointly, adopt frameworks for real-world testing. 3. Each Member State shall notify the Commission of any real-world testing framework it adopts before implementing it. This shall not affect the competences of the Commission under the"
         ],
         [
          "eq",
@@ -8434,107 +5810,11 @@
         ],
         [
          "del",
-         "I"
+         "I in real-world conditions. 3. Member States, the Commission, market surveillance"
         ],
         [
          "ins",
-         "I."
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "in"
-        ],
-        [
-         "ins",
-         "4. Member States that have adopted"
-        ],
-        [
-         "eq",
-         " real-world "
-        ],
-        [
-         "del",
-         "conditions."
-        ],
-        [
-         "ins",
-         "testing"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "3."
-        ],
-        [
-         "ins",
-         "frameworks"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Member"
-        ],
-        [
-         "ins",
-         "shall"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "States,"
-        ],
-        [
-         "ins",
-         "ensure that"
-        ],
-        [
-         "eq",
-         " the "
-        ],
-        [
-         "del",
-         "Commission,"
-        ],
-        [
-         "ins",
-         "relevant"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "market"
-        ],
-        [
-         "ins",
-         "national"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "surveillance"
-        ],
-        [
-         "ins",
-         "competent authorities, relevant"
+         "I. 4. Member States that have adopted real-world testing frameworks shall ensure that the relevant national competent authorities, relevant"
         ],
         [
          "eq",
@@ -8558,19 +5838,11 @@
         ],
         [
          "del",
-         "faith,"
+         "faith, and shall"
         ],
         [
          "ins",
-         "faith"
-        ],
-        [
-         "eq",
-         " and"
-        ],
-        [
-         "del",
-         " shall"
+         "faith and"
         ],
         [
          "eq",
@@ -8602,87 +5874,11 @@
         ],
         [
          "del",
-         "Annex."
+         "Annex. 4. The signatories of the voluntary real-world testing agreement, shall specify conditions of the"
         ],
         [
          "ins",
-         "Annex"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "4."
-        ],
-        [
-         "ins",
-         "I. 5."
-        ],
-        [
-         "eq",
-         " The "
-        ],
-        [
-         "del",
-         "signatories"
-        ],
-        [
-         "ins",
-         "frameworks"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "of the voluntary"
-        ],
-        [
-         "ins",
-         "for"
-        ],
-        [
-         "eq",
-         " real-world testing "
-        ],
-        [
-         "del",
-         "agreement, "
-        ],
-        [
-         "eq",
-         "shall "
-        ],
-        [
-         "del",
-         "specify"
-        ],
-        [
-         "ins",
-         "lay"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "conditions of"
-        ],
-        [
-         "ins",
-         "down"
-        ],
-        [
-         "eq",
-         " the"
-        ],
-        [
-         "ins",
-         " requirements under which"
+         "Annex I. 5. The frameworks for real-world testing shall lay down the requirements under which"
         ],
         [
          "eq",
@@ -8702,119 +5898,11 @@
         ],
         [
          "del",
-         "and"
+         "and establish detailed elements of the real-world testing plan for AI systems covered by"
         ],
         [
          "ins",
-         "shall"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "establish"
-        ],
-        [
-         "ins",
-         "occur."
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "detailed"
-        ],
-        [
-         "ins",
-         "Those"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "elements"
-        ],
-        [
-         "ins",
-         "frameworks shall: (a) include the provision"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "a mandatory"
-        ],
-        [
-         "eq",
-         " real-world testing plan "
-        ],
-        [
-         "del",
-         "for"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "be"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "systems"
-        ],
-        [
-         "ins",
-         "agreed"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "covered"
-        ],
-        [
-         "ins",
-         "between"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "by"
-        ],
-        [
-         "ins",
-         "the provider or prospective provider and the national competent authority or relevant authority in accordance with the Union harmonisation legislation listed in Section B of Annex I; (b) ensure compliance with the requirements laid down in Article 60(2), (3), (4)(d)-(j) and (5)-(9), where any reference to market surveillance authorities in those provisions shall be read as a reference to the national competent authority or relevant authority, as appropriate in accordance with the Union harmonisation legislation listed in Section B of Annex I; (c) include effective governance and accountability arrangements; (d) ensure a high level of protection of health safety and fundamental rights. 6. The real-world testing shall comply with the applicable provisions laid down in the"
+         "shall occur. Those frameworks shall: (a) include the provision of a mandatory real-world testing plan to be agreed between the provider or prospective provider and the national competent authority or relevant authority in accordance with the Union harmonisation legislation listed in Section B of Annex I; (b) ensure compliance with the requirements laid down in Article 60(2), (3), (4)(d)-(j) and (5)-(9), where any reference to market surveillance authorities in those provisions shall be read as a reference to the national competent authority or relevant authority, as appropriate in accordance with the Union harmonisation legislation listed in Section B of Annex I; (c) include effective governance and accountability arrangements; (d) ensure a high level of protection of health safety and fundamental rights. 6. The real-world testing shall comply with the applicable provisions laid down in the"
         ],
         [
          "eq",
@@ -8822,83 +5910,11 @@
         ],
         [
          "del",
-         "5."
+         "5. Article 60(2), (5) and (9) shall apply.';"
         ],
         [
          "ins",
-         "Any requirements laid down in those provisions shall not affect the application of this"
-        ],
-        [
-         "eq",
-         " Article "
-        ],
-        [
-         "del",
-         "60(2),"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "(5)"
-        ],
-        [
-         "ins",
-         "the"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "and"
-        ],
-        [
-         "ins",
-         "extent"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "(9)"
-        ],
-        [
-         "ins",
-         "necessary"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "shall"
-        ],
-        [
-         "ins",
-         "to"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "apply.';"
-        ],
-        [
-         "ins",
-         "enable the testing referred to in paragraph 1.';"
+         "Any requirements laid down in those provisions shall not affect the application of this Article to the extent necessary to enable the testing referred to in paragraph 1.';"
         ]
        ],
        "tags": [
@@ -8974,47 +5990,11 @@
         ],
         [
          "del",
-         "69"
+         "69 is amended as follows:"
         ],
         [
          "ins",
-         "69, paragraph 2"
-        ],
-        [
-         "eq",
-         " is "
-        ],
-        [
-         "del",
-         "amended"
-        ],
-        [
-         "ins",
-         "replaced"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "as"
-        ],
-        [
-         "ins",
-         "by"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "follows:"
-        ],
-        [
-         "ins",
-         "the following: '2. The Member States may be required to pay fees for the advice and support provided by the experts at a rate equivalent to the remuneration fees applicable to the Commission pursuant to the implementing act referred to in Article 68(1).';"
+         "69, paragraph 2 is replaced by the following: '2. The Member States may be required to pay fees for the advice and support provided by the experts at a rate equivalent to the remuneration fees applicable to the Commission pursuant to the implementing act referred to in Article 68(1).';"
         ]
        ],
        "tags": [
@@ -9060,23 +6040,11 @@
         ],
         [
          "del",
-         "Commission"
+         "Commission shall adopt guidance"
         ],
         [
          "ins",
-         "Commission, taking utmost account of the opinion of the Board,"
-        ],
-        [
-         "eq",
-         " shall adopt "
-        ],
-        [
-         "del",
-         "guidance"
-        ],
-        [
-         "ins",
-         "guidance, including a template,"
+         "Commission, taking utmost account of the opinion of the Board, shall adopt guidance, including a template,"
         ],
         [
          "eq",
@@ -9186,71 +6154,11 @@
         ],
         [
          "del",
-         "96(1),"
+         "96(1), the second subparagraph is replaced by the following: 'When issuing such guidelines, the Commission shall pay particular attention to the needs of SMCs and SMEs including start-ups, of local public authorities and of the sectors most likely to be affected by this Regulation.';"
         ],
         [
          "ins",
-         "96,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "paragraph"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "second subparagraph"
-        ],
-        [
-         "ins",
-         "1"
-        ],
-        [
-         "eq",
-         " is "
-        ],
-        [
-         "del",
-         "replaced"
-        ],
-        [
-         "ins",
-         "amended"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "by"
-        ],
-        [
-         "ins",
-         "as"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "the following: 'When issuing such guidelines, the Commission shall pay particular attention to the needs of SMCs and SMEs including start-ups, of local public authorities and of the sectors most likely to be affected by this Regulation.';"
-        ],
-        [
-         "ins",
-         "follows:"
+         "96, paragraph 1 is amended as follows:"
         ]
        ],
        "tags": []
@@ -9342,23 +6250,11 @@
         ],
         [
          "del",
-         "B"
+         "B is"
         ],
         [
          "ins",
-         "B,"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "is"
-        ],
-        [
-         "ins",
-         "points 7 and 9 are"
+         "B, points 7 and 9 are"
         ],
         [
          "eq",
@@ -9448,59 +6344,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.2. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.2."
-        ],
-        [
-         "ins",
-         "2"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 2 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9508,59 +6356,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.3. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.3."
-        ],
-        [
-         "ins",
-         "3"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 3 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9568,59 +6368,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.4. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.4."
-        ],
-        [
-         "ins",
-         "4"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 4 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9628,59 +6380,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.5. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.5."
-        ],
-        [
-         "ins",
-         "5"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 5 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9688,59 +6392,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.6. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.6."
-        ],
-        [
-         "ins",
-         "6"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 6 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9748,59 +6404,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.7. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.7."
-        ],
-        [
-         "ins",
-         "7"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 7 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9808,59 +6416,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.8. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.8."
-        ],
-        [
-         "ins",
-         "8"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 8 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9868,59 +6428,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.9. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.9."
-        ],
-        [
-         "ins",
-         "9"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 9 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9928,59 +6440,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.10. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.10."
-        ],
-        [
-         "ins",
-         "10"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 10 of Section A of Annex I"
         ],
         [
          "eq",
@@ -9988,59 +6452,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.11. of the AI Act."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.11."
-        ],
-        [
-         "ins",
-         "11"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of Annex I"
+         "point 11 of Section A of Annex I"
         ],
         [
          "eq",
@@ -10048,71 +6464,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex I.A.12. of the AI Act. 2."
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "I.A.12."
-        ],
-        [
-         "ins",
-         "12"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Section"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI"
-        ],
-        [
-         "ins",
-         "A"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Act."
-        ],
-        [
-         "ins",
-         "of"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "2."
-        ],
-        [
-         "ins",
-         "Annex I b."
+         "point 12 of Section A of Annex I b."
         ],
         [
          "eq",
@@ -10120,47 +6476,11 @@
         ],
         [
          "del",
-         "Annex"
+         "Annex III.1 of the AI Act"
         ],
         [
          "ins",
-         "point"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "III.1"
-        ],
-        [
-         "ins",
-         "1"
-        ],
-        [
-         "eq",
-         " of "
-        ],
-        [
-         "del",
-         "the"
-        ],
-        [
-         "ins",
-         "Annex"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "AI Act"
-        ],
-        [
-         "ins",
-         "III"
+         "point 1 of Annex III"
         ],
         [
          "eq",
@@ -10224,123 +6544,11 @@
         ],
         [
          "del",
-         "Logic-"
+         "Logic- and knowledge-based AI systems that infer from encoded knowledge or symbolic representation, expert systems AIH 0102 Logic-based AI systems, excluding basic data processing b) Machine learning, excluding GPAI and single modality generative AI"
         ],
         [
          "ins",
-         "AI systems based on symbolic AI, expert"
-        ],
-        [
-         "eq",
-         " and knowledge-based "
-        ],
-        [
-         "ins",
-         "systems, and "
-        ],
-        [
-         "eq",
-         "AI systems "
-        ],
-        [
-         "del",
-         "that"
-        ],
-        [
-         "ins",
-         "based"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "infer"
-        ],
-        [
-         "ins",
-         "on"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "from"
-        ],
-        [
-         "ins",
-         "search"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "encoded"
-        ],
-        [
-         "ins",
-         "and"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "knowledge"
-        ],
-        [
-         "ins",
-         "optimisation"
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "or symbolic representation, expert systems AIH 0102 Logic-based AI systems, excluding basic data processing b)"
-        ],
-        [
-         "ins",
-         "b."
-        ],
-        [
-         "eq",
-         " Machine learning, excluding "
-        ],
-        [
-         "del",
-         "GPAI"
-        ],
-        [
-         "ins",
-         "generative AI"
-        ],
-        [
-         "eq",
-         " and "
-        ],
-        [
-         "del",
-         "single modality generative"
-        ],
-        [
-         "ins",
-         "general-purpose"
-        ],
-        [
-         "eq",
-         " AI"
-        ],
-        [
-         "ins",
-         " systems"
+         "AI systems based on symbolic AI, expert and knowledge-based systems, and AI systems based on search and optimisation b. Machine learning, excluding generative AI and general-purpose AI systems"
         ],
         [
          "eq",
@@ -10348,19 +6556,11 @@
         ],
         [
          "del",
-         "agentic "
-        ],
-        [
-         "eq",
-         "AI "
-        ],
-        [
-         "del",
-         "c)"
+         "agentic AI c)"
         ],
         [
          "ins",
-         "systems covered under AIH 0401 c."
+         "AI systems covered under AIH 0401 c."
         ],
         [
          "eq",
@@ -10368,19 +6568,11 @@
         ],
         [
          "del",
-         "GPAI"
+         "GPAI or single modality"
         ],
         [
          "ins",
-         "general-purpose AI models"
-        ],
-        [
-         "eq",
-         " or"
-        ],
-        [
-         "del",
-         " single modality"
+         "general-purpose AI models or"
         ],
         [
          "eq",
@@ -10396,43 +6588,11 @@
         ],
         [
          "del",
-         "GPAI"
+         "GPAI models d) Agentic AI"
         ],
         [
          "ins",
-         "general-purpose AI"
-        ],
-        [
-         "eq",
-         " models "
-        ],
-        [
-         "del",
-         "d)"
-        ],
-        [
-         "ins",
-         "d."
-        ],
-        [
-         "eq",
-         " "
-        ],
-        [
-         "del",
-         "Agentic"
-        ],
-        [
-         "ins",
-         "Emerging"
-        ],
-        [
-         "eq",
-         " AI"
-        ],
-        [
-         "ins",
-         " technologies"
+         "general-purpose AI models d. Emerging AI technologies"
         ],
         [
          "eq",
