@@ -1,7 +1,7 @@
 // "What lasted": the newest text of a provision, word by word, with the oldest version since which
-// each word has stood unchanged. It follows the published pairs back one comparison at a time, and
-// a clause with no older twin through the note the engine gave it (`from_hint`), and uses no other diff. One difference from the Changes view: a word that only gained or lost
-// punctuation keeps its age.
+// each word has stood unchanged. It follows the published pairs back one comparison at a time. A
+// clause with no older twin continues through the engine's from_hint. It uses no other diff. One
+// difference from the Changes view: a word that only gained or lost punctuation keeps its age.
 // No runtime imports: the tests run this file directly under Node.
 import type { DiffOp, Provision } from "./types";
 

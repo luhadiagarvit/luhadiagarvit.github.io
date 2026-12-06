@@ -16,7 +16,9 @@ const main = to ?? from;
 const was = from && to && from.locator !== to.locator ? from.locator : "";
 const STATUS: Record<string, string> = { modified: "Changed", added: "Added", deleted: "Removed" };
 const status = STATUS[pair.status];
-const note = hintNote(pair, (id) => getUnit(id)?.locator);
+// The badge and the note share one source line in the template: a line break between them would add a
+// space to every pair's HTML.
+const note = hintNote(pair, (id) => getUnit(id)?.locator, main?.locator);
 const depth = main ? pointDepth(main) : 0;
 const heading = main?.kind === "article" || main?.kind === "annex";
 ---

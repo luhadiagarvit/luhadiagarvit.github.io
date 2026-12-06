@@ -322,7 +322,7 @@ describe("handleDeskAsk", () => {
 		expect(promptOf(s, 0)).not.toContain("art-5/1");
 		// Annex XIV has no heading of its own: its first line stands in.
 		expect(promptOf(s, 0)).toContain("anx-xiv: List of codes for notification \u2014 1. Introduction");
-		// A provision with nothing after its heading keeps the heading alone.
+		// Article 113's first clause follows its heading.
 		expect(promptOf(s, 0)).toContain("art-113: Entry into force and application \u2014 It shall apply from 2 August 2026.");
 		expect(promptOf(s, 0)).not.toContain("inferring emotions");
 		const clauses = promptOf(s, 1);
