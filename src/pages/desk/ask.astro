@@ -7,6 +7,12 @@ const examples = [
 	"When do the rules for high-risk AI start?",
 	"Can my boss use AI to read my emotions?",
 	"Do deepfakes need a label?",
+	"Is software that watches students for cheating during exams considered high risk?",
+	"Does a high risk AI need a stop button?",
+	"What do makers of big AI models have to publish about what they trained on?",
+	"Can makers use sensitive personal data to look for bias in their AI?",
+	"I use a chatbot at home for my own hobby. Does the AI law cover me?",
+	"I work at an AI company and want to report law-breaking. Am I protected?",
 ];
 const meta = { title: "Ask the law", description: "Ask about the EU AI Act and get the passages that answer, word for word." };
 ---
@@ -35,9 +41,6 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 					<input class="desk-search__input" id="desk-ask" type="text" maxlength="300" placeholder="your question" autocomplete="off" required />
 					<button class="desk-find__go" type="submit">ask</button>
 				</form>
-				<ul class="desk-ask__examples" aria-label="Questions to try">
-					{examples.map((q) => <li><button type="button" class="desk-ask__example">{q}</button></li>)}
-				</ul>
 				<noscript>
 					<style is:inline>
 						.desk-ask > :not(noscript) {
@@ -48,6 +51,9 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 				</noscript>
 				<p class="desk-search__status" role="status"></p>
 				<div class="desk-ask__answer"></div>
+				<ul class="desk-ask__examples" aria-label="Questions to try">
+					{examples.map((q) => <li><button type="button" class="desk-ask__example">{q}</button></li>)}
+				</ul>
 				<p class="desk-note desk-ask__note">
 					The AI picks and labels the passages. It can pick the wrong one or miss one, so read the whole linked
 					article. This is not legal advice. Your question is sent to Google's Gemini. This site does not save it,
@@ -126,6 +132,8 @@ const meta = { title: "Ask the law", description: "Ask about the EU AI Act and g
 			current = mine;
 			answer.replaceChildren();
 			status.textContent = "Reading the law…";
+			// The answer goes above the questions to try, so asking from further down must bring it into view.
+			status.scrollIntoView({ block: "nearest" });
 			try {
 				const res = await fetch(endpoint, {
 					method: "POST",
