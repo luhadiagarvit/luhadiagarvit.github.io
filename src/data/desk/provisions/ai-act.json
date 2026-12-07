@@ -7521,7 +7521,61 @@
          "the special categories of personal data are subject to technical limitations on the re-use of the personal data, and state-of-the-art security and privacy-preserving measures, including pseudonymisation;"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "70500d87044d47f6",
+        "share": 0.81,
+        "ops": [
+         [
+          "del",
+          "To "
+         ],
+         [
+          "eq",
+          "the"
+         ],
+         [
+          "del",
+          " extent that it is strictly necessary for the purposes of ensuring bias monitoring, detection and correction in relation to the high-risk AI systems, the providers of such systems may process"
+         ],
+         [
+          "eq",
+          " special categories of personal data "
+         ],
+         [
+          "del",
+          "referred to in Article 9(1) of Regulation (EU) 2016/679, Article 10 of Directive (EU) 2016/680 and Article 10(1) of Regulation (EU) 2018/1725, subject to appropriate safeguards for the fundamental rights and freedoms of natural persons, including"
+         ],
+         [
+          "ins",
+          "are subject to"
+         ],
+         [
+          "eq",
+          " technical limitations on the re-use "
+         ],
+         [
+          "del",
+          "and use of"
+         ],
+         [
+          "ins",
+          "of the personal data, and"
+         ],
+         [
+          "eq",
+          " state-of-the-art security and privacy-preserving measures, "
+         ],
+         [
+          "del",
+          "such as pseudonymisation, or encryption where anonymisation may significantly affect the purpose pursued."
+         ],
+         [
+          "ins",
+          "including pseudonymisation;"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -12228,7 +12282,11 @@
          "The intended purpose of the high-risk AI system and the risk management system referred to in Article 9 shall be taken into account when ensuring compliance with those requirements."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "2dbec7b3a73c7c9b",
+        "share": 0.8
+       }
       }
      ]
     },
@@ -15406,7 +15464,33 @@
          "facilitation of the post-market monitoring referred to in Article 61; and"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "10a1e2e8be127c42",
+        "share": 0.83,
+        "ops": [
+         [
+          "del",
+          "In particular, logging capabilities shall enable the monitoring of the operation of the high-risk AI system with respect to the occurrence of situations that may result in the AI system presenting a risk within the meaning of Article 65(1) or lead to a substantial modification, and facilitate"
+         ],
+         [
+          "ins",
+          "facilitation of"
+         ],
+         [
+          "eq",
+          " the post-market monitoring referred to in Article "
+         ],
+         [
+          "del",
+          "61."
+         ],
+         [
+          "ins",
+          "61; and"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -17631,7 +17715,53 @@
          "The requirement for a separate verification by at least two natural persons shall not apply to high-risk AI systems used for the purposes of law enforcement, migration, border control or asylum, where Union or national law considers the application of this requirement to be disproportionate."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "81b8cdf6c1314825",
+        "share": 0.98,
+        "ops": [
+         [
+          "del",
+          "For high-risk AI systems referred to in point 1(a) of Annex III, the measures referred to in paragraph 3 shall be such as to ensure that, in addition, no action or decision is taken by the user on the basis of the identification resulting from the system unless this has been separately verified and confirmed by at least two natural persons. "
+         ],
+         [
+          "eq",
+          "The requirement for a separate verification by at least two natural persons shall not apply to "
+         ],
+         [
+          "del",
+          "high risk"
+         ],
+         [
+          "ins",
+          "high-risk"
+         ],
+         [
+          "eq",
+          " AI systems used for the "
+         ],
+         [
+          "del",
+          "purpose"
+         ],
+         [
+          "ins",
+          "purposes"
+         ],
+         [
+          "eq",
+          " of law enforcement, migration, border control or asylum,"
+         ],
+         [
+          "del",
+          " in cases"
+         ],
+         [
+          "eq",
+          " where Union or national law considers the application of this requirement to be disproportionate."
+         ]
+        ]
+       }
       }
      ]
     },
@@ -25286,7 +25416,37 @@
          "That initial provider shall closely cooperate with new providers and shall make available the necessary information and provide the reasonably expected technical access and other assistance that are required for the fulfilment of the obligations set out in this Regulation, in particular with regard to compliance with the conformity assessment of high-risk AI systems."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "644a60554be5e7d8",
+        "share": 0.95,
+        "ops": [
+         [
+          "del",
+          "Where the circumstances referred to in paragraph 1 occur, the provider that initially placed the AI system on the market or put it into service shall no longer be considered to be a provider of that specific AI system for the purposes of this Regulation. "
+         ],
+         [
+          "eq",
+          "That initial provider shall closely cooperate with new providers and shall make available the necessary information and provide the reasonably expected technical access and other assistance that are required for the fulfilment of the obligations set out in this Regulation, in particular "
+         ],
+         [
+          "del",
+          "regarding the"
+         ],
+         [
+          "ins",
+          "with regard to"
+         ],
+         [
+          "eq",
+          " compliance with the conformity assessment of high-risk AI systems."
+         ],
+         [
+          "del",
+          " This paragraph shall not apply in cases where the initial provider has clearly specified that its AI system is not to be changed into a high-risk AI system and therefore does not fall under the obligation to hand over the documentation."
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -25346,7 +25506,29 @@
          "This paragraph shall not apply in cases where the initial provider has clearly specified that its AI system is not to be changed into a high-risk AI system and therefore does not fall under the obligation to cooperate with the new providers and hand over the documentation."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "644a60554be5e7d8",
+        "share": 0.88,
+        "ops": [
+         [
+          "del",
+          "Where the circumstances referred to in paragraph 1 occur, the provider that initially placed the AI system on the market or put it into service shall no longer be considered to be a provider of that specific AI system for the purposes of this Regulation. That initial provider shall closely cooperate with new providers and shall make available the necessary information and provide the reasonably expected technical access and other assistance that are required for the fulfilment of the obligations set out in this Regulation, in particular regarding the compliance with the conformity assessment of high-risk AI systems. "
+         ],
+         [
+          "eq",
+          "This paragraph shall not apply in cases where the initial provider has clearly specified that its AI system is not to be changed into a high-risk AI system and therefore does not fall under the obligation to "
+         ],
+         [
+          "ins",
+          "cooperate with the new providers and "
+         ],
+         [
+          "eq",
+          "hand over the documentation."
+         ]
+        ]
+       }
       },
       {
        "from_unit": "32acbd669fdf8432",
@@ -28020,7 +28202,21 @@
          "Any valid document related to existing designations of the applicant notified body under any other Union harmonisation legislation shall be added."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "a7dd4669e7271eb9",
+        "share": 1.0,
+        "ops": [
+         [
+          "del",
+          "The application for notification shall be accompanied by a description of the conformity assessment activities, the conformity assessment module or modules and the AI systems for which the conformity assessment body claims to be competent, as well as by an accreditation certificate, where one exists, issued by a national accreditation body attesting that the conformity assessment body fulfils the requirements laid down in Article 33. "
+         ],
+         [
+          "eq",
+          "Any valid document related to existing designations of the applicant notified body under any other Union harmonisation legislation shall be added."
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -28032,7 +28228,25 @@
          "Where the conformity assessment body concerned cannot provide an accreditation certificate, it shall provide the notifying authority with all the documentary evidence necessary for the verification, recognition and regular monitoring of its compliance with the requirements laid down in Article 31."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "33cc9c70e3ef691c",
+        "share": 0.98,
+        "ops": [
+         [
+          "eq",
+          "Where the conformity assessment body concerned cannot provide an accreditation certificate, it shall provide the notifying authority with all the documentary evidence necessary for the verification, recognition and regular monitoring of its compliance with the requirements laid down in Article "
+         ],
+         [
+          "del",
+          "33. For notified bodies which are designated under any other Union harmonisation legislation, all documents and certificates linked to those designations may be used to support their designation procedure under this Regulation, as appropriate. The notified body shall update the documentation referred to in paragraph 2 and paragraph 3 whenever relevant changes occur, in order to enable the authority responsible for notified bodies to monitor and verify continuous compliance with all the requirements laid down in Article 33."
+         ],
+         [
+          "ins",
+          "31."
+         ]
+        ]
+       }
       },
       {
        "from_unit": "33cc9c70e3ef691c",
@@ -28199,7 +28413,21 @@
          "The notified body shall update the documentation referred to in paragraphs 2 and 3 of this Article whenever relevant changes occur, in order to enable the authority responsible for notified bodies to monitor and verify continuous compliance with all the requirements laid down in Article 31."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "7e2adbbb6b307d0d",
+        "share": 1.0,
+        "ops": [
+         [
+          "del",
+          "For notified bodies which are designated under any other Union harmonisation legislation, all documents and certificates linked to those designations may be used to support their designation procedure under this Regulation, as appropriate. "
+         ],
+         [
+          "eq",
+          "The notified body shall update the documentation referred to in paragraphs 2 and 3 of this Article whenever relevant changes occur, in order to enable the authority responsible for notified bodies to monitor and verify continuous compliance with all the requirements laid down in Article 31."
+         ]
+        ]
+       }
       }
      ]
     }
@@ -34038,7 +34266,33 @@
          "the request has not been accepted by any of the European standardisation organisations; or"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "36ea7a7db4993987",
+        "share": 1.0,
+        "ops": [
+         [
+          "eq",
+          "the request"
+         ],
+         [
+          "del",
+          " referred to in point (b)"
+         ],
+         [
+          "eq",
+          " has not been accepted by any of the European standardisation "
+         ],
+         [
+          "del",
+          "organisations or the harmonised standards addressing that request are not delivered within the deadline set in accordance with article 10(1) of Regulation 1025/2012 or those standards do not comply with the request."
+         ],
+         [
+          "ins",
+          "organisations; or"
+         ]
+        ]
+       }
       },
       {
        "from_unit": "36ea7a7db4993987",
@@ -35216,7 +35470,11 @@
          "For the purpose of the conformity assessment procedure referred to in Annex VII, the provider may choose any of the notified bodies. However, when the system is intended to be put into service by law enforcement, immigration or asylum authorities as well as EU institutions, bodies or agencies, the market surveillance authority referred to in Article 63(5) or (6), as applicable, shall act as a notified body."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "fdaa9cf22ad2dfbe",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "748cc5e51e5d27f2",
@@ -35350,7 +35608,45 @@
          "In demonstrating the compliance of a high-risk AI system with the requirements set out in Section 2, the provider shall follow the conformity assessment procedure set out in Annex VII where:"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "fdaa9cf22ad2dfbe",
+        "share": 0.94,
+        "ops": [
+         [
+          "del",
+          "Where, in"
+         ],
+         [
+          "ins",
+          "In"
+         ],
+         [
+          "eq",
+          " demonstrating the compliance of a high-risk AI system with the requirements set out in "
+         ],
+         [
+          "del",
+          "Chapter 2 of this Title, the provider has not applied or has applied only in part harmonised standards referred to in Article 40, or where such harmonised standards do not exist and common specifications referred to in Article 41 are not available,"
+         ],
+         [
+          "ins",
+          "Section 2,"
+         ],
+         [
+          "eq",
+          " the provider shall follow the conformity assessment procedure set out in Annex "
+         ],
+         [
+          "del",
+          "VII. For the purpose of the conformity assessment procedure referred to in Annex VII, the provider may choose any of the notified bodies. However, when the system is intended to be put into service by law enforcement, immigration or asylum authorities as well as EU institutions, bodies or agencies, the market surveillance authority referred to in Article 63(5) or (6), as applicable, shall act as a notified body."
+         ],
+         [
+          "ins",
+          "VII where:"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -35362,7 +35658,53 @@
          "harmonised standards referred to in Article 40 do not exist, and common specifications referred to in Article 41 are not available;"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "fdaa9cf22ad2dfbe",
+        "share": 1.0,
+        "ops": [
+         [
+          "del",
+          "Where, in demonstrating the compliance of a high-risk AI system with the requirements set out in Chapter 2 of this Title, the provider has not applied or has applied only in part "
+         ],
+         [
+          "eq",
+          "harmonised standards referred to in Article "
+         ],
+         [
+          "del",
+          "40, or where such harmonised standards"
+         ],
+         [
+          "ins",
+          "40"
+         ],
+         [
+          "eq",
+          " do not "
+         ],
+         [
+          "del",
+          "exist"
+         ],
+         [
+          "ins",
+          "exist,"
+         ],
+         [
+          "eq",
+          " and common specifications referred to in Article 41 are not "
+         ],
+         [
+          "del",
+          "available, the provider shall follow the conformity assessment procedure set out in Annex VII. For the purpose of the conformity assessment procedure referred to in Annex VII, the provider may choose any of the notified bodies. However, when the system is intended to be put into service by law enforcement, immigration or asylum authorities as well as EU institutions, bodies or agencies, the market surveillance authority referred to in Article 63(5) or (6), as applicable, shall act as a notified body."
+         ],
+         [
+          "ins",
+          "available;"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -35374,7 +35716,41 @@
          "the provider has not applied, or has applied only part of, the harmonised standard;"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "fdaa9cf22ad2dfbe",
+        "share": 0.86,
+        "ops": [
+         [
+          "del",
+          "Where, in demonstrating the compliance of a high-risk AI system with the requirements set out in Chapter 2 of this Title, "
+         ],
+         [
+          "eq",
+          "the provider has not "
+         ],
+         [
+          "del",
+          "applied"
+         ],
+         [
+          "ins",
+          "applied,"
+         ],
+         [
+          "eq",
+          " or has applied only "
+         ],
+         [
+          "del",
+          "in part harmonised standards referred to in Article 40, or where such harmonised standards do not exist and common specifications referred to in Article 41 are not available, the provider shall follow the conformity assessment procedure set out in Annex VII. For the purpose of the conformity assessment procedure referred to in Annex VII, the provider may choose any of the notified bodies. However, when the system is intended to be put into service by law enforcement, immigration or asylum authorities as well as EU institutions, bodies or agencies, the market surveillance authority referred to in Article 63(5) or (6), as applicable, shall act as a notified body."
+         ],
+         [
+          "ins",
+          "part of, the harmonised standard;"
+         ]
+        ]
+       }
       },
       {
        "from_unit": null,
@@ -39678,7 +40054,11 @@
          "Users of a biometric categorisation system shall inform of the operation of the system the natural persons exposed thereto. This obligation shall not apply to AI systems used for biometric categorisation, which are permitted by law to detect, prevent and investigate criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "4e871d3e413726b9",
+        "share": 0.89
+       }
       },
       {
        "from_unit": "90bb64900cbcf04d",
@@ -49992,7 +50372,11 @@
          "Other national and Union authorities, bodies or experts may be invited to the meetings by the Board on a case by case basis, where the issues discussed are of relevance for them."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "2050566678209401",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "3be585a30b44281d",
@@ -50004,7 +50388,11 @@
          "The rules of procedure shall, in particular, lay down procedures for the selection process, duration of mandate and specifications of the tasks of the Chair, the voting modalities, and the organisation of the Board's activities and its sub-groups."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "32cd3ea6379a66ae",
+        "share": 0.95
+       }
       }
      ]
     },
@@ -67585,7 +67973,11 @@
          "The delegation of power referred to in Article 7(1), Article 7(3), Article 11(3), Article 43(5) and (6) and Article 48(5) shall be conferred on the Commission for a period of five years from [entering into force of the Regulation]."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "b865b0992f7cd144",
+        "share": 0.82
+       }
       }
      ]
     },
@@ -68475,7 +68867,11 @@
          "non-compliance with the prohibition of the artificial intelligence practices referred to in Article 5;"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "f06e21a130364d79",
+        "share": 0.93
+       }
       },
       {
        "from_unit": "1a18e3a6d9414748",
@@ -70153,7 +70549,11 @@
          "non-compliance with the prohibition of the artificial intelligence practices referred to in Article 5;"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "2089f4917775a9b3",
+        "share": 0.93
+       }
       },
       {
        "from_unit": "177b103f54d8224f",
@@ -73457,7 +73857,11 @@
          "In Article 17, the following paragraph is added:"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "e433b7cd5241f660",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "5ab25ee9b6d8bd53",
@@ -73493,7 +73897,11 @@
          "In Article 19, the following paragraph is added:"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "8d81aa2af24ad98c",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "9c6da553b4d55e5a",
@@ -73505,7 +73913,11 @@
          "In Article 43, the following paragraph is added:"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "fae8141bfe0e8654",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "0174ea095e446855",
@@ -73517,7 +73929,11 @@
          "In Article 47, the following paragraph is added:"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "8e2cdeb3f20cdbfd",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "a2dfc13e71c80147",
@@ -73541,7 +73957,11 @@
          "In Article 58, the following paragraph is added:"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "196ae21feab57cae",
+        "share": 1.0
+       }
       }
      ]
     },
@@ -76413,7 +76833,21 @@
          "Section B. List of other Union harmonisation legislation"
         ]
        ],
-       "tags": []
+       "tags": [],
+       "from_hint": {
+        "unit": "34dfc7ae61307f67",
+        "share": 1.0,
+        "ops": [
+         [
+          "del",
+          "12. Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU (OJ L 117, 5.5.2017, p. 176). "
+         ],
+         [
+          "eq",
+          "Section B. List of other Union harmonisation legislation"
+         ]
+        ]
+       }
       },
       {
        "from_unit": "804b0618203b0d7c",
@@ -81684,7 +82118,11 @@
          "The decision shall be notified to the provider or its authorised representative."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "899f93ab13bad43b",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "ef05b6dda5588f02",
@@ -81696,7 +82134,11 @@
          "The notification shall contain the conclusions of the assessment of the quality management system and the reasoned assessment decision."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "899f93ab13bad43b",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "aac9c12376c89a8b",
@@ -81708,7 +82150,11 @@
          "3.4. Any intended change to the approved quality management system or the list of AI systems covered by the latter shall be brought to the attention of the notified body by the provider."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "3bcbef187c3e250e",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "06f6f5fdb3cf8753",
@@ -81720,7 +82166,11 @@
          "The notified body shall notify the provider of its decision. The notification shall contain the conclusions of the examination of the changes and the reasoned assessment decision."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "3bcbef187c3e250e",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "dbaaa32c36abe0e8",
@@ -81756,7 +82206,11 @@
          "4.6. The decision shall be notified to the provider or its authorised representative. The notification shall contain the conclusions of the assessment of the technical documentation and the reasoned assessment decision."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "fad02c68a8d1c212",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "47d8ac2130b28023",
@@ -81768,7 +82222,11 @@
          "Where the AI system is in conformity with the requirements set out in Title III, Chapter 2, an EU technical documentation assessment certificate shall be issued by the notified body. The certificate shall indicate the name and address of the provider, the conclusions of the examination, the conditions (if any) for its validity and the data necessary for the identification of the AI system."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "fad02c68a8d1c212",
+        "share": 0.83
+       }
       },
       {
        "from_unit": "ab59126a48869411",
@@ -81780,7 +82238,11 @@
          "The certificate and its annexes shall contain all relevant information to allow the conformity of the AI system to be evaluated, and to allow for control of the AI system while in use, where applicable."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "fad02c68a8d1c212",
+        "share": 1.0
+       }
       },
       {
        "from_unit": "d070a9bd66bd0d2a",
@@ -81792,7 +82254,11 @@
          "Where the AI system is not in conformity with the requirements set out in Title III, Chapter 2, the notified body shall refuse to issue an EU technical documentation assessment certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal."
         ]
        ],
-       "tags": []
+       "tags": [],
+       "to_hint": {
+        "unit": "fad02c68a8d1c212",
+        "share": 0.91
+       }
       }
      ]
     },
